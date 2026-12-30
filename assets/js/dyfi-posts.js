@@ -3,7 +3,7 @@
    Graceful fallback: on error/empty, static content on the page remains. */
 (function(){
 "use strict";
-var LABELS={news:"செய்தி",press:"பத்திரிகை அறிக்கை",event:"நிகழ்ச்சி",campaign:"இயக்கம்",video:"காணொளி"};
+var LABELS={news:"செய்தி",press:"பத்திரிகை அறிக்கை",event:"நிகழ்ச்சி",campaign:"இயக்கம்",video:"காணொளி",protest:"போராட்டம்",muzakkam:"இளைஞர் முழக்கம்"};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function safeImg(u){u=String(u||"").trim();return /^(https?:\/\/|\/|\.\/)?[\w\-./%~:?#[\]@!$&'()*+,;=]+$/.test(u)&&!/^javascript:/i.test(u)?u:""}
 function fmtDate(p){
