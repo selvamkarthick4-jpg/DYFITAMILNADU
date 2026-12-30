@@ -52,3 +52,17 @@ body#team .lstats>div{display:flex;flex-direction:column;justify-content:center;
 body{letter-spacing:.002em}
 h1,h2,h3{text-wrap:balance}
 a:hover{color:#d90429}
+
+/* v58 Android */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{overflow-x:hidden;max-width:100%}
+img,video,iframe,table{max-width:100%}
+@media(max-width:760px){
+  body{font-size:16px}
+  .wrap{padding-inline:16px}
+  .menu-btn{min-height:48px;min-width:48px}
+  nav.main{max-height:calc(100dvh - 64px);overflow-y:auto}
+  nav.main a{min-height:48px;display:flex;align-items:center;width:100%}
+  .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+  input,select,textarea{font-size:16px;min-height:48px}
+}
