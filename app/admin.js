@@ -1,6 +1,6 @@
 "use strict";
 /* DYFI website daily-update CMS admin.
-   Login: admin / state-leader only. Posts -> Firestore `posts`,
+   Login: admin / state-leader only. FULL ADMIN-LIKE post access for state-leader: all categories, edit/delete ALL posts (rules: posts create/update/delete = isAdmin() || isStateLeader()). Posts -> Firestore `posts`,
    website (dyfitamilnadu.org) latest section + press page-la theriyum.
    Config empty-na DEMO mode (localStorage, indha browser mattum). */
 const cfg=(window.DYFI_CONFIG||{}).FIREBASE_CONFIG||{};
@@ -117,7 +117,7 @@ $("#btn-login").onclick=async()=>{
   try{
     await login($("#login-user").value.trim(),$("#login-pass").value);
     $("#view-login").hidden=true;$("#view-admin").hidden=false;$("#userbox").hidden=false;
-    $("#who").textContent=me.username+" ("+(me.role==="admin"?"Admin":"மாநில தலைவர்")+")";
+    $("#who").textContent=me.username+" ("+(me.role==="admin"?"Admin":"மாநில நிர்வாகி — Admin access")+")";
     resetForm();await loadPosts();
   }catch(e){$("#login-err").textContent=e.message}
 };
