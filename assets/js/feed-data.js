@@ -1192,6 +1192,30 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "பன்னாட்டு நிறுவனமான ஃபாக்ஸ்கானில் தொழிலாளர்களை காத்திட நடவடிக்கை எடுத்திட வேண்டும் — வாலிபர் சங்கம் வேண்டுகோள்",
+  "date": "19 டிசம்பர் 2021",
+  "iso": "2021-12-19",
+  "img": "assets/images/press/2021-12-19-press-release-foxconn-workers-protection-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02FsZe9U8v7i44TyLctWZEjpHcZo82ezYrtAdoFwRT1XN7Je6GRQHggr1KcL7Y1wkhl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஈரோடு மாவட்டத்தில் வசிக்கக்கூடிய இந்து மலையாளி பிரிவு மக்களுக்கு பழங்குடியினர் சான்றிதழ் வழங்க வேண்டும்",
+  "date": "9 டிசம்பர் 2021",
+  "iso": "2021-12-09",
+  "img": "assets/images/press/2021-12-09-press-release-erode-hindu-malayali-tribal-certificate-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02FTY7vt6VshSxMz2bidzVwo5Pv9NXDVrZ5nyZYSCrANF5TTn8CmeE9GEbo86Gycevl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி: 30.11.2021 — மாநிலக்குழு கூட்டம் / தீர்மானங்கள் (பத்திரிகையாளர் சந்திப்பு)",
   "date": "30 நவம்பர் 2021",
   "iso": "2021-11-30",
@@ -1199,6 +1223,30 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Kmr8ncr78SkK8PmwxRQiqMn81ueQkHJnX7kD13yw8rx4x9S5uSQfHej2Vjd7gahNl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி: 30.11.2021 — மாநிலக்குழு கூட்டம் / தீர்மானங்கள் (பத்திரிகையாளர் சந்திப்பு)\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஜனநாயகத்தை பாதுகாப்போம்! திரிபுராவை பாதுகாப்போம்! (#SaveTripura)",
+  "date": "16 நவம்பர் 2021",
+  "iso": "2021-11-16",
+  "img": "assets/images/press/2021-11-16-press-release-save-tripura-democracy-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0HNVgtnAah9iN7R8Var7PM9uBkmJNbvn93e9ugb789eA5HzZfaTNw83SpS6aN4jEWl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "வெள்ளத்தால் பாதிக்கப்பட்ட மக்களுக்கு உதவிட 24 மணி நேரமும் உதவும் வகையில் உதவி மையம் — வாலிபர் சங்கம் அறிவிப்பு",
+  "date": "8 நவம்பர் 2021",
+  "iso": "2021-11-08",
+  "img": "assets/images/press/2021-11-08-press-release-flood-relief-help-centre-24h-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02zDUpf4cjHyFZWLj7u5w34BjvVJycGRtaVesCJgZ654ZHHzVZDxGzwgGoVCm8f5g5l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "service",
@@ -1213,6 +1261,18 @@ window.DYFI_FEED=[
   "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஒப்பந்த அடிப்படையில் நியமிக்கப்பட்ட செவிலியர்கள் அனைவரையும் பணி நிரந்தரம் செய்திட வேண்டும்",
+  "date": "14 அக்டோபர் 2021",
+  "iso": "2021-10-14",
+  "img": "assets/images/press/2021-10-14-press-release-contract-nurses-permanent-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid08fj71HRMcGCcRFxG5dTdBKE9CEM5zavJaSmCaV1r1buYUK2Rioj1AL1kg7W6uinjl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "வடசென்னை பெரம்பூர் — புரட்சியாளர் சே குவேரா நினைவு நாள் நினைவேந்தல்",
@@ -1221,6 +1281,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2021-10-10-north-chennai-che-guevara-memorial-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid025FjAWdBo3GcfPFhLagTkBcCXWLAFzT2t8PBXjVsSWvKSUpz4XtSZQYjBEhzfzG4Wl",
   "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஒன்றிய அரசே விவசாயிகள் மீதான கொலை வெறி தாக்குதலை நிறுத்திடு",
+  "date": "4 அக்டோபர் 2021",
+  "iso": "2021-10-04",
+  "img": "assets/images/press/2021-10-04-press-release-farmers-attack-stop-union-govt-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02eCuRbK3mWa4Z5iLgJab1thRiGQTCs34QjHGdH4uKt3KdBhfRgU7edXJvGqdD7UnAl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "service",
@@ -1245,6 +1317,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தென்னக ரயில்வேயில் வடகிழக்கு மாநிலத்தவர்களை பணியமர்த்தும் முயற்சி முறியடிப்பு — வாலிபர் சங்க போராட்டம் வெற்றி",
+  "date": "30 செப்டம்பர் 2021",
+  "iso": "2021-09-30",
+  "img": "assets/images/press/2021-09-30-press-release-southern-railway-northeast-recruitment-victory-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02YhuGRKU5jyiUkQRLVQqNh8TZSfXfMK8wLvHnDMQezJ1D5tuurX5tJd51baFMhQVBl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "சேலம் மாவட்டம் — இந்திய சுதந்திர 75வது ஆண்டு / பகத்சிங் பிறந்தநாள் இரத்த தான முகாம்",
@@ -1267,6 +1351,30 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "இரயில்வே துறையில் தமிழக இளைஞர்களின் வேலைவாய்ப்பை பறிக்கும் ஒன்றிய அரசிற்கு வாலிபர் சங்கம் கடும் கண்டனம்",
+  "date": "27 செப்டம்பர் 2021",
+  "iso": "2021-09-27",
+  "img": "assets/images/press/2021-09-27-press-release-railway-jobs-tamil-youth-condemn-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Gm14tAFsDi5tqvqE1PXeWeo5RQK2M775Hs7anSC3AoWj6iqnfsph3LELqYZUGY3Xl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "விவசாயிகளுக்கு ஆதரவாக செப்-27 நடைபெறும் பாரத் பந்த் — DYFI பங்கேற்கிறது",
+  "date": "25 செப்டம்பர் 2021",
+  "iso": "2021-09-25",
+  "img": "assets/images/press/2021-09-25-press-release-bharat-bandh-farmers-sep27-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0334w7c73HmhKJnYkSMn6Z5ZTeEiuv2h9zPWXbS4Ja5hgrt4EAhsE5iVh7kjoYVXFRl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "வடசென்னை மாவட்டம் — இரத்த தான முகாம் பாராட்டு",
@@ -1277,6 +1385,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "டெங்கு பரவலை தடுத்திட போர்க்கால அடிப்படையில் நடவடிக்கை எடுக்கக்கோருதல் — சுகாதார அமைச்சருக்கு கடிதம்",
+  "date": "6 செப்டம்பர் 2021",
+  "iso": "2021-09-06",
+  "img": "assets/images/press/2021-09-06-press-release-dengue-prevention-letter-health-minister-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Vqo2eHR37zcyVuonBMMSpEywLW3UbvDSCkz39uzjHCSVdrWhctFzLqwj558mV4tpl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "memorial",
@@ -1322,6 +1442,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஹாக்கி அணி வீராங்கனை வந்தனா மீது சாதிய வன்மத்துடன் நடந்து கொண்ட சமூக விரோதிகள் மீது கடும் நடவடிக்கை எடுக்க வேண்டும்",
+  "date": "8 ஆகஸ்ட் 2021",
+  "iso": "2021-08-08",
+  "img": "assets/images/press/2021-08-08-press-release-hockey-vandana-caste-abuse-action-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ZJCHXQzaXFL59RYj2cdfhe5uessrS9UTVgJSgSQywuQfwks6pnzLDwK5abjaSCcNl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "தஞ்சாவூர் மருத்துவக் கல்லூரி மருத்துவமனை — DYFI இரத்ததான கிளப் B+ இரத்த தானம்",
@@ -1346,6 +1478,18 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பொதுத்துறை நிறுவனங்களில் கொரோனா தடுப்பூசி உற்பத்தியை துவங்கிட கோரி ஜூலை 29 மாநிலம் தழுவிய போராட்டம்",
+  "date": "21 ஜூலை 2021",
+  "iso": "2021-07-21",
+  "img": "assets/images/press/2021-07-21-press-release-vaccine-production-psu-july29-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vLQ4hN7DvQAGHoSLKFSnKF4umzKAzhqPSTj6oAj33D4c6H8zypdVfZn6sCQzmcoBl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "இடுவாய் — தோழர் என்.சங்கரய்யா 100வது பிறந்தநாள் — 50 மரக்கன்றுகள் நடுதல்",
@@ -1360,6 +1504,18 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "நீட் தேர்வுக்கு எதிர்ப்பு தெரிவித்ததால் நடிகர் சூர்யாவை மிரட்டுவதா? பாஜக இளைஞர் அணிக்கு கடும் கண்டனம்",
+  "date": "5 ஜூலை 2021",
+  "iso": "2021-07-05",
+  "img": "assets/images/press/2021-07-05-press-release-suriya-neet-threat-bjp-condemn-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid08CyEDdWaA8PPpum7V8Upusbh4RttQ4z8JagxCd5zzStRXBXffhNx9jAPJjHMAGKBl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "தீக்கதிர் கட்டுரை — வேலைவாய்ப்பு வீழ்ச்சி மோடி அரசின் படுதோல்வி",
   "date": "2 ஜூலை 2021",
   "iso": "2021-07-02",
@@ -1367,6 +1523,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=4062475957154743",
   "page": "press.html",
   "body": "தீக்கதிர் கட்டுரை — வேலைவாய்ப்பு வீழ்ச்சி மோடி அரசின் படுதோல்வி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "நீதியரசர் ஏ.கே.ராஜன் தலைமையிலான உயர் நிலை குழுவிடம் நீட் தேர்வை ரத்து செய்திட வாலிபர் சங்கம் வேண்டுகோள்",
+  "date": "23 ஜூன் 2021",
+  "iso": "2021-06-23",
+  "img": "assets/images/press/2021-06-23-press-release-neet-cancel-rajan-committee-appeal-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0hPoG9eiNfkyn8ELMxSUp9Y7SjjBNV9egK1iDTAXTvsPJGiaRDq3LdnxH4Ymt3stZl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "press",
@@ -1394,6 +1562,18 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "வேலையின்மை எனும் தொடர் தொற்று — கட்டுரை (எஸ்.பாலா)",
+  "date": "22 மே 2021",
+  "iso": "2021-05-22",
+  "img": "assets/images/press/2021-05-22-press-release-unemployment-continuous-infection-article-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0283MjdLZ9Bqq1R67SCUFCwQ53oWSA4GL44xHQAnWMgZ4CE1ETzmZgqA6kgfWvCUdFl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "சமூக விரோதிகளுக்கு துணைபோகும் பாதிரிமேடு காவல்துறை மீது நடவடிக்கை எடுக்க வாலிபர் சங்கம் வலியுறுத்தல்",
   "date": "8 மே 2021",
   "iso": "2021-05-08",
@@ -1401,6 +1581,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0RWPjRk1r1wPvreAt7fcJDgC7d1XQyvGXa9P5zBk25WGTtvDq79LF5bqJSXcR1Ye4l",
   "page": "press.html",
   "body": "சமூக விரோதிகளுக்கு துணைபோகும் பாதிரிமேடு காவல்துறை மீது நடவடிக்கை எடுக்க வாலிபர் சங்கம் வலியுறுத்தல்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "மருத்துவப் பணியாளர்களை நிரந்தர அடிப்படையில் நியமிக்க வேண்டும்",
+  "date": "6 மே 2021",
+  "iso": "2021-05-06",
+  "img": "assets/images/press/2021-05-06-press-release-medical-staff-permanent-appointment-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0JaAvZKKtqAtto5ebXU8kKPEpGkJtDYZSi6jr1zn4KYPYe1gy5LXv2Jf4563kaBa2l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "memorial",
@@ -1411,6 +1603,30 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2021-04-19-nilakkottai-pallapatti-vivek-memorial-tree-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid06DeJYNsTxaFjCKiamEzQrK3MFYqit6mU9phd96tz9skVnTTJ8gmFZ7wHJ5p6CYKpl",
   "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தலித் இளைஞர்கள் இருவர் படுகொலை — தொடரும் தீண்டாமை கொடுமைக்கு முடிவு கட்டுக",
+  "date": "8 ஏப்ரல் 2021",
+  "iso": "2021-04-08",
+  "img": "assets/images/press/2021-04-08-press-release-dalit-youth-murder-untouchability-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02dPWPTMVabduRB9JMGJ7GwkMpoBAinF9WatDi3a8BKA35Bhz5a5BgmvRyFfswbBpfl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "இளைஞர்களுக்கு துரோகமிழைத்த அதிமுக பிஜேபி கூட்டணியை தமிழகத்தில் இருந்து விரட்டி அடிப்போம் — வாலிபர் சங்கம் அறைகூவல்",
+  "date": "17 மார்ச் 2021",
+  "iso": "2021-03-17",
+  "img": "assets/images/press/2021-03-17-press-release-admk-bjp-alliance-youth-betrayal-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0HzrzoW8dgKDkHtTXZFxcREj3YUqdXJGPaLzxU6F6HujVgdVtDndRLafYrUm4DL27l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "press",
@@ -1433,6 +1649,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0K1BTDjAHRnU7TKnSwLt9hUArEuK9GFo1A3WekYNSXKUVqVTmZ3p31v9h9EpgDKVwl",
   "page": "press.html",
   "body": "தமிழக இளைஞர்களுக்கு துரோகமிழைத்த தமிழக அரசை கண்டித்து வாலிபர் சங்கம் பிரச்சார இயக்கம்.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "கேங்மேன்களுக்கு பணி ஆணை வழங்கிட வேண்டுமென சென்னை உயர் நீதிமன்றம் உத்தரவு — வாலிபர் சங்கத்தின் போராட்டம் வெற்றி",
+  "date": "22 பிப்ரவரி 2021",
+  "iso": "2021-02-22",
+  "img": "assets/images/press/2021-02-22-press-release-gangman-appointment-court-order-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0p4wxC7FRjyXZChtMA13ysUfKxyKbi8rhf4mWWXhC3ju86BmTgs3VFqoioiuGc4tEl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "press",
@@ -1492,6 +1720,18 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "அஞ்சலக கணக்கர் தேர்வு தமிழிலும் எழுதலாம் என மத்திய அரசு அறிவிப்பு — வாலிபர் சங்க போராட்டம் வெற்றி",
+  "date": "15 ஜனவரி 2021",
+  "iso": "2021-01-15",
+  "img": "assets/images/press/2021-01-15-press-release-postal-exam-tamil-victory-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0MXrGKumcE6nU4ajsQR71vBXHtt7kJNcz48NWiQXUKrcDW7GqEeQwbmaLLDFBX6AJl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "ஐஐடி நிறுவனங்களில் இட ஒதுக்கீட்டை சரியான முறையில் அமல்படுத்துவதற்கான அமைக்கப்பட்ட ராம் கோபால் ராவ் குழு அளித்த அறிக்கையை நிராகரித்திடு",
   "date": "12 ஜனவரி 2021",
   "iso": "2021-01-12",
@@ -1503,6 +1743,18 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "ஜல்லிக்கட்டுக்காக போராடியவர்கள் மீது போடப்பட்ட பொய் வழக்குகளை வாபஸ் பெற வாலிபர் சங்கம் வலியுறுத்தல்",
+  "date": "10 ஜனவரி 2021",
+  "iso": "2021-01-10",
+  "img": "assets/images/press/2021-01-10-press-release-jallikattu-false-cases-withdraw-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid04EY6W127J8LxUUFVLAhKK9yizrxAzj8zCoKf8MpoMLRhcjwg7gE9PhCtMgbNGnwil",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "தமிழகத்தை உலுக்கிய பொள்ளாச்சி பாலியல் வன்கொடுமை குறித்த வழக்கில் சிபிஐ மேலும் மூன்று பேரை கைது செய்துள்ளது",
   "date": "8 ஜனவரி 2021",
   "iso": "2021-01-08",
@@ -1510,6 +1762,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02snREzkSbytDXE23ibAQSbnL1aDUn8r3xNB5Nfb7FMRufJ5AoNpEpzfRYiBNPFuRsl",
   "page": "press.html",
   "body": "தமிழகத்தை உலுக்கிய பொள்ளாச்சி பாலியல் வன்கொடுமை குறித்த வழக்கில் சிபிஐ மேலும் மூன்று பேரை கைது செய்துள்ளது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "மாநில செயற்குழு கூட்டம் — 10 ஆயிரம் கேங்க்மேன் (TNEB) பணியிடங்களை நிரப்பக் கோரி ஜன-29 கோட்டை நோக்கி பேரணி",
+  "date": "5 ஜனவரி 2021",
+  "iso": "2021-01-05",
+  "img": "assets/images/press/2021-01-05-press-release-state-executive-gangman-rally-jan29-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid029y5dfuHgkUagKReNsk1g5KNRWzRwmE4CWNP3yYA6fuRzaudZPRYgsAARJTjmnQaQl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "press",
@@ -1544,6 +1808,54 @@ window.DYFI_FEED=[
   "body": "அரசுப் பள்ளிகளில் ஒப்பந்த அடிப்படையில் பணியாற்றும் தொழிற்கல்வி ஆசிரியர்கள் மற்றும் ஒருங்கிணைப்பாளர்களுக்கு ஊதியம் வழங்கிட உடனடி நடவடிக்கை எடு!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "மாணவர்களுக்கான பள்ளிப் பாடத்திட்டம் குறைக்கப்பட்டுள்ள விவரங்களை உடனடியாக வெளியிட வேண்டும்",
+  "date": "26 அக்டோபர் 2020",
+  "iso": "2020-10-26",
+  "img": "assets/images/press/2020-10-26-press-release-reduced-syllabus-details-release-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0jvuSDsyu2La1uv2yxLAAPnAsZm82S5EyBtdRWaEQtBm5KYDD8XnXpyfRsStYkPGvl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "கடந்த ஆண்டு நடைபெற்ற சிவில் சர்வீஸ் தேர்வில் அகில இந்திய அளவில் 286வது இடம் பெற்று வெற்றி பெற்ற பூரணசுந்தரி அவர்களுக்கு ஐஏஎஸ் பணியிடம் ஒதுக்கவேண்டும்",
+  "date": "22 அக்டோபர் 2020",
+  "iso": "2020-10-22",
+  "img": "assets/images/press/2020-10-22-press-release-poornasundari-ias-posting-01.webp",
+  "fb": "https://www.facebook.com/photo?fbid=3375737819161897&set=a.356289196532155",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தமிழகத்தில் உள்ள அரசு நல விடுதி மாணவர்களுக்கு உணவு பொருட்கள் வழங்கிட வேண்டும்",
+  "date": "15 அக்டோபர் 2020",
+  "iso": "2020-10-15",
+  "img": "assets/images/press/2020-10-15-press-release-govt-hostel-students-food-items-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02LbTnDm1gUCuxqHjPthdshVYefTtzd78vPwKKiMLmRXgo86EVhz1BaG5gSMTb5t27l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "மத்திய ரிசர்வ் காவல் படையினருக்கான தேர்வு மையங்களை தமிழகத்தில் அமைத்திடுக",
+  "date": "10 அக்டோபர் 2020",
+  "iso": "2020-10-10",
+  "img": "assets/images/press/2020-10-10-press-release-crpf-exam-centres-tamilnadu-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02XU3NXxrNsdHauQP2Dr9CEJF3g15DeQLRDtk9xWhrE23BVDgWsGvZM2P4YUY3eDEol",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "அதிகம் பேசப்படும் நபர்களில் Mr.மோடியும் ஒருவர்! — டைம் பத்திரிகை கிராஃபிக்",
@@ -1569,6 +1881,30 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "வேளாண் சட்டங்களை திரும்பப் பெறக் கோரி செப்டம்பர் 25 விவசாயிகள் சங்கம் மறியல்; வாலிபர் சங்கம் முழு ஆதரவு",
+  "date": "22 செப்டம்பர் 2020",
+  "iso": "2020-09-22",
+  "img": "assets/images/press/2020-09-22-press-release-farm-laws-withdraw-farmers-picket-support-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0BtUZbr1y7o7JUFCEYgfBoXjm5imZoEVUDpGCpb6fMymZCuHQ1UDtukNBPCXWkvoMl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "நீட் தேர்வு, NEP-2020-ஐ திரும்பப் பெறு — கல்வியை மாநிலப் பட்டியலில் இணைத்திடு, புதிய வேலைவாய்ப்பை உருவாக்கு — நாளை செப்-15 கண்டன போராட்டம்",
+  "date": "14 செப்டம்பர் 2020",
+  "iso": "2020-09-14",
+  "img": "assets/images/press/2020-09-14-press-release-neet-nep-withdraw-sep15-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Z8oThXYhQhWdPCfTUpjEoQWWC7FmhJgg8MWKCmJb7C9zfMdyhwHFitKuDPiByZNsl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "நீட் தேர்வை ரத்து செய்",
   "date": "2 செப்டம்பர் 2020",
   "iso": "2020-09-02",
@@ -1587,6 +1923,78 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02TJo8V318GRddxLUNyACgpp2YbWunQBAKRRMiwoJ4ANv7cjvL1EVLcjbqbjs7VweDl",
   "page": "press.html",
   "body": "நர்சிங் மாணவி நித்தியஸ்ரீ தற்கொலை — ஆன்லைன் வகுப்புகளை நிறுத்து\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "சத்துணவு திட்டத்தை உடனடியாக துவங்கிட வேண்டும் — இந்திய ஜனநாயக வாலிபர் சங்கம் வேண்டுகோள்",
+  "date": "25 ஆகஸ்ட் 2020",
+  "iso": "2020-08-25",
+  "img": "assets/images/press/2020-08-25-press-release-noon-meal-scheme-restart-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02NBkAh1mEwWeoQHs1ju1Fp5mGdViMxA3Kn8GxhXPqmfZHtY7DW2MLFW4uWy7o8JrAl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "சமூக இடைவெளியுடன் அமைதியாகப் போராடியவர்கள் மீது பொய் வழக்குப் போடுவதா? இந்திய ஜனநாயக வாலிபர் சங்கம் கண்டனம்",
+  "date": "20 ஆகஸ்ட் 2020",
+  "iso": "2020-08-20",
+  "img": "assets/images/press/2020-08-20-press-release-false-cases-peaceful-protesters-condemn-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0b3S3x3zZHH9Qj2G16mBaWqe4h8qijdgfX7gHE8qyvi85S64UrcutT34JLDT1pEjkl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஸ்டெர்லைட் தடை நீடிக்கும் என்ற சென்னை உயர்நீதிமன்றத் தீர்ப்பை வரவேற்கிறோம்",
+  "date": "18 ஆகஸ்ட் 2020",
+  "iso": "2020-08-18",
+  "img": "assets/images/press/2020-08-18-press-release-sterlite-ban-verdict-welcome-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02uv3ZmQSajinukXbvG7b5EbjepgaRdh7YE4FwxprfhWEYMVdZ3mVXfmJ4qEzb1chVl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "மருத்துவப் படிப்புக்கான ஓ.பி.சி இட ஒதுக்கீட்டை வழங்க கோரி DYFI–SFI ஆகஸ்ட்-17 மாநிலம் தழுவிய போராட்ட அறைகூவல்",
+  "date": "13 ஆகஸ்ட் 2020",
+  "iso": "2020-08-13",
+  "img": "assets/images/press/2020-08-13-press-release-obc-reservation-medical-dyfi-sfi-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid024Fr54SpLqtPPtuqJLx3iEdAYz65hTDgiorMUiEjSyyM6T2Qysc6Ac7EfLDLqmkW5l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "சுற்றுச்சூழல் தாக்க மதிப்பீடு வரைவு அறிவிக்கை 2020ஐ மத்திய அரசு திரும்பப் பெற கோரி மின்னஞ்சல் அனுப்பும் போராட்டம்",
+  "date": "10 ஆகஸ்ட் 2020",
+  "iso": "2020-08-10",
+  "img": "assets/images/press/2020-08-10-press-release-eia-draft-2020-withdraw-email-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0254Uk5kT1RDW8xAVUdSvCzECiwdgM7tSsHQxFzwrkR1YwRDrddKjbPcBKLyqiksmwl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "இரயில்வேயில் தமிழக இளைஞர்களுக்கு மறுக்கப்பட்டு வரும் வேலைவாய்ப்பு, பிற மாநிலத்தவருக்கு முன்னுரிமை — வாலிபர் சங்கம் கடும் கண்டனம்",
+  "date": "5 ஆகஸ்ட் 2020",
+  "iso": "2020-08-05",
+  "img": "assets/images/press/2020-08-05-press-release-railway-jobs-tamil-youth-denied-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02XqECoHGeyjncydAZcWTFwfetpbkUsZHYAxH7D7G5RjxvTawmKKzvhuxs9ZJNbqg3l",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "press",
@@ -1642,6 +2050,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02qqphKoJxqDkKQW4zkrsGFbtUVjUon9EyD9y6KQche8PUtaXideoiNhpqKb9cvKBFl",
   "page": "press.html",
   "body": "ப்ரண்ட்ஸ் ஆஃப் போலீஸுக்கு தடை — DYFI போராட்டம் வெற்றி, தடை செய்து அரசாணை வெளியீடு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ரயில்வேயை தனியாருக்கு தாரை வார்க்கும் மோடி அரசின் முடிவிற்கு எதிராக தேசிய போராட்டம்",
+  "date": "6 ஜூலை 2020",
+  "iso": "2020-07-06",
+  "img": "assets/images/press/2020-07-06-press-release-railway-privatisation-national-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0328SL9jnegC1yz6KxdVbofKkwvpVEoyxrmsWvk8No6fTfdxxFWMpPzAGW3Yk9exHKl",
+  "page": "press.html",
+  "sub": "press",
+  "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
   "cat": "service",
