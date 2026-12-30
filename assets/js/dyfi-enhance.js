@@ -142,17 +142,19 @@
     var leaders = {};
     ((window.DYFI_DATA && window.DYFI_DATA.districts) || []).forEach(function (x) { leaders[norm(x.name)] = x; });
     function person(p) {
-      if (!p || !p.name) return "விரைவில்";
+      if (!p || (!p.name && !p.phone)) return "விரைவில்";
+      if (!p.name) return p.phone;
       return p.name + (p.phone ? " · " + p.phone : "");
     }
+    function roleLabel(p, fallback) { return (p && p.role) || fallback; }
     function leaderFor(name) { return leaders[norm(name)] || {}; }
     grid.innerHTML = DISTRICTS.map(function (d, i) {
       var code = ("0" + (i + 1)).slice(-2);
       var L = leaderFor(d[0]);
       return '<button type="button" class="district-card" id="d' + (i + 1) + '" data-district="' + esc(d[0]) + '" data-en="' + esc(d[1]) + '" data-code="' + code + '">'
         + "<span>" + code + "</span><b>" + esc(d[0]) + "</b><small>" + esc(d[1]) + "</small>"
-        + '<small class="dc-leader">தலைவர்: ' + esc(person(L.president)) + "</small>"
-        + '<small class="dc-leader">செயலாளர்: ' + esc(person(L.secretary)) + "</small></button>";
+        + '<small class="dc-leader">' + esc(roleLabel(L.president, "தலைவர்")) + ': ' + esc(person(L.president)) + "</small>"
+        + '<small class="dc-leader">' + esc(roleLabel(L.secretary, "செயலாளர்")) + ': ' + esc(person(L.secretary)) + "</small></button>";
     }).join("");
     var filter = document.getElementById("districtFilter");
     if (filter) filter.addEventListener("input", function () {
@@ -172,6 +174,8 @@
       var L = leaderFor(card.dataset.district);
       var dp = document.getElementById("dmPresident"); if (dp) dp.textContent = person(L.president);
       var ds = document.getElementById("dmSecretary"); if (ds) ds.textContent = person(L.secretary);
+      var dpl = document.getElementById("dmPresidentLabel"); if (dpl) dpl.textContent = "மாவட்ட" + (L.president && L.president.role ? " " : "த்") + roleLabel(L.president, "தலைவர்") + ":";
+      var dsl = document.getElementById("dmSecretaryLabel"); if (dsl) dsl.textContent = "மாவட்டச்" + roleLabel(L.secretary, "செயலாளர்") + ":";
       modal.hidden = false;
       document.body.style.overflow = "hidden";
       var close = document.getElementById("dmClose"); if (close) close.focus();

@@ -25,7 +25,7 @@
     var w = el("div", "pp"), av = el("span", "pp-av" + (big ? " big" : "")), b = el("div", "pp-b");
     av.appendChild(img(r.photo, r.name || r.role));
     b.appendChild(el("div", "pp-n" + (r.name ? "" : " pend"), r.name || P)); b.appendChild(el("div", "pp-r", r.role));
-    if (r.name && ok(r.phone)) {
+    if (ok(r.phone)) {
       var c = el("div", "pp-c"), n = el("a", "pp-t", r.phone); n.href = tel(r.phone);
       c.appendChild(n); c.appendChild(act("fa-solid fa-phone", "அழைக்க " + r.phone, tel(r.phone), "call")); c.appendChild(act("fa-brands fa-whatsapp", "WhatsApp " + r.phone, wa(r.phone), "wa")); b.appendChild(c);
     }
@@ -55,8 +55,8 @@
     h.appendChild(el("span", "", d.name + SUF)); h.appendChild(el("small", "", ("0" + (n + 1)).slice(-2)));
     [d.president, d.secretary].forEach(function (p) { if (p.name) filled++; else pend++; });
     a.appendChild(h);
-    a.appendChild(person({ name: d.president.name, role: "மாவட்ட தலைவர்", phone: d.president.phone, photo: d.president.photo }, false));
-    a.appendChild(person({ name: d.secretary.name, role: "மாவட்ட செயலாளர்", phone: d.secretary.phone, photo: d.secretary.photo }, false));
+    a.appendChild(person({ name: d.president.name, role: "மாவட்ட " + (d.president.role || "தலைவர்"), phone: d.president.phone, photo: d.president.photo }, false));
+    a.appendChild(person({ name: d.secretary.name, role: "மாவட்ட " + (d.secretary.role || "செயலாளர்"), phone: d.secretary.phone, photo: d.secretary.photo }, false));
     a._k = (d.name + SUF + " " + d.president.name + " " + d.secretary.name).toLowerCase(); reveal(a, n); g.appendChild(a); return a;
   });
   $("cDist").textContent = cards.length; $("cAvail").textContent = named + filled; $("cPend").textContent = pend;
