@@ -148,15 +148,20 @@
       if (!p.name) return p.phone;
       return p.name + (p.phone ? " · " + p.phone : "");
     }
+    function personHtml(p) {
+      if (!p || (!p.name && !p.phone)) return "விரைவில்";
+      var tel = p.phone ? String(p.phone).replace(/[^0-9+]/g, "") : "";
+      return esc(p.name || "") + (p.phone ? (p.name ? " · " : "") + '<a class="dc-phone" href="tel:' + tel + '">' + esc(p.phone) + "</a>" : "");
+    }
     function roleLabel(p, fallback) { return (p && p.role) || fallback; }
     function leaderFor(name) { return leaders[norm(name)] || {}; }
     grid.innerHTML = DISTRICTS.map(function (d, i) {
       var code = ("0" + (i + 1)).slice(-2);
       var L = leaderFor(d[0]);
-      return '<button type="button" class="district-card" id="d' + (i + 1) + '" data-district="' + esc(d[0]) + '" data-en="' + esc(d[1]) + '" data-code="' + code + '">'
+      return '<article tabindex="0" role="button" class="district-card" id="d' + (i + 1) + '" data-district="' + esc(d[0]) + '" data-en="' + esc(d[1]) + '" data-code="' + code + '">'
         + "<span>" + code + "</span><b>" + esc(d[0]) + "</b><small>" + esc(d[1]) + "</small>"
-        + '<small class="dc-leader">' + esc(roleLabel(L.president, "தலைவர்")) + ': ' + esc(person(L.president)) + "</small>"
-        + '<small class="dc-leader">' + esc(roleLabel(L.secretary, "செயலாளர்")) + ': ' + esc(person(L.secretary)) + "</small></button>";
+        + '<small class="dc-leader">' + esc(roleLabel(L.president, "தலைவர்")) + ': ' + personHtml(L.president) + "</small>"
+        + '<small class="dc-leader">' + esc(roleLabel(L.secretary, "செயலாளர்")) + ': ' + personHtml(L.secretary) + "</small></article>";
     }).join("");
     var filter = document.getElementById("districtFilter");
     if (filter) filter.addEventListener("input", function () {
@@ -174,8 +179,8 @@
       document.getElementById("dmTitle").textContent = card.dataset.district + " · " + card.dataset.en;
       document.getElementById("dmCode").textContent = card.dataset.code + " · மாவட்டக்குழு";
       var L = leaderFor(card.dataset.district);
-      var dp = document.getElementById("dmPresident"); if (dp) dp.textContent = person(L.president);
-      var ds = document.getElementById("dmSecretary"); if (ds) ds.textContent = person(L.secretary);
+      var dp = document.getElementById("dmPresident"); if (dp) dp.innerHTML = personHtml(L.president);
+      var ds = document.getElementById("dmSecretary"); if (ds) ds.innerHTML = personHtml(L.secretary);
       var dpl = document.getElementById("dmPresidentLabel"); if (dpl) dpl.textContent = "மாவட்ட" + (L.president && L.president.role ? " " : "த்") + roleLabel(L.president, "தலைவர்") + ":";
       var dsl = document.getElementById("dmSecretaryLabel"); if (dsl) dsl.textContent = "மாவட்டச்" + roleLabel(L.secretary, "செயலாளர்") + ":";
       modal.hidden = false;
@@ -184,7 +189,7 @@
     }
     function closeModal() { if (modal) { modal.hidden = true; document.body.style.overflow = ""; } }
     grid.addEventListener("click", function (e) {
-      var card = e.target.closest(".district-card"); if (card) open(card);
+      if (e.target.closest("a.dc-phone")) return; var card = e.target.closest(".district-card"); if (card) open(card);
     });
     if (modal) {
       modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
