@@ -479,6 +479,20 @@ function downloadCsv(){
   a.download="dyfi-branches.csv";a.click();URL.revokeObjectURL(a.href);
 }
 
+
+function downloadWhatsAppList(){
+  const seen=new Set(),rows=[["name","mobile","district","branch","position","blood_group"]];
+  branches.forEach(b=>{const t=cur(b);t.members.forEach((m,i)=>{
+    const mob=String(m.mobile||"").replace(/\D/g,"").slice(-10);
+    if(m.name&&mob.length===10&&!seen.has(mob)){seen.add(mob);
+      rows.push([m.name,mob,b.district,b.branch_name,POSITIONS[i],m.blood_group||""]);}});});
+  if(rows.length<2){alert("Mobile number உள்ள உறுப்பினர்கள் இல்லை");return;}
+  const csv="\ufeff"+rows.map(r=>r.map(c=>`"${String(c??"").replace(/"/g,'""')}"`).join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
+  a.download="dyfi-whatsapp-list.csv";a.click();URL.revokeObjectURL(a.href);
+  alert((rows.length-1)+" numbers download ஆனது. WhatsApp broadcast / contact save செய்ய இந்த file பயன்படுத்தவும். Numbers-ஐ வெளியே share செய்ய வேண்டாம்.");
+}
+
 /* ---------- wire ---------- */
 $("#demo-banner").hidden=!DEMO;
 $("#btn-login").onclick=async()=>{try{await login($("#login-user").value.trim(),$("#login-pass").value);
@@ -492,6 +506,7 @@ document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>goTab(b.dataset
 $("#q").oninput=renderList;$("#district-filter").onchange=renderList;
 $("#btn-add").onclick=()=>renderForm(null,false);
 $("#btn-csv").onclick=downloadCsv;
+$("#btn-wa").onclick=downloadWhatsAppList;
 $("#btn-users").onclick=renderUsers;
 $("#btn-pass").onclick=()=>show("pass");
 document.querySelector('#view-pass [data-back]').onclick=()=>goTab(currentTab);
