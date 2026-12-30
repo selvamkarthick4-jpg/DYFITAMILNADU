@@ -579,6 +579,26 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "ராணிப்பேட்டை மாவட்ட 2வது மாவட்ட மாநாடு — மாவட்ட தலைவர் A.கலைவாணன்",
+  "date": "21 செப்டம்பர் 2025",
+  "iso": "2025-09-21",
+  "img": "assets/images/activities/conferences/2025-09-21-ranipet-district-2nd-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023jGUSTrM4b1LQJyvTfU1XVuPky2oGxPUZc8dMnbGi4R9joxLqoWiQ24QdUontEbyl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "புதுக்கோட்டை மாவட்ட 17வது மாநாடு — இளைஞர் எழுச்சி பேரணி (10 புகைப்படங்களில் 6)",
+  "date": "20 செப்டம்பர் 2025",
+  "iso": "2025-09-20",
+  "img": "assets/images/activities/conferences/2025-09-20-pudukkottai-district-17th-conference-rally-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0HxgK9T397LouvUv5GKzTJ9U5FTtiw2dW6ADC1HZWZ4fWYCuEVfjNFQrx7hsyE6yyl",
+  "page": "activities.html"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "மயிலாடுதுறை ஆணவப் படுகொலை கண்டன ஆர்ப்பாட்டம்",
@@ -589,6 +609,26 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "state",
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கடலூர் மாவட்ட 18வது மாவட்ட மாநாடு — மாவட்ட தலைவர் S.வினோத்குமார்",
+  "date": "15 செப்டம்பர் 2025",
+  "iso": "2025-09-15",
+  "img": "assets/images/activities/conferences/2025-09-15-cuddalore-district-18th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023gkndoVXi86f8HrqjZNeDGAptrEWdD8yBeSv6e194kTzaa4otcRSGjQBStXYtUkpl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "திருவள்ளூர் மாவட்ட 16வது மாவட்ட மாநாடு — ஒருங்கிணைப்பாளர் D.மதன்",
+  "date": "8 செப்டம்பர் 2025",
+  "iso": "2025-09-08",
+  "img": "assets/images/activities/conferences/2025-09-08-tiruvallur-district-16th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0KY62Z5kW9xbB8aXeNfDfkBBEo8ngyH3AXGMHwmK3EUEWpAbf2oEywDY1Xm5Zmysvl",
+  "page": "activities.html"
  },
  {
   "cat": "conferences",
@@ -836,6 +876,39 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02XZB5XVKnWHkaUNBjrm9Qhgu6VgMBuN7RTeF64RPE59P9pj4oTBswhg4idL4HatRhl",
   "page": "press.html",
   "body": "பாஜகவின் நவீன ஊழல் கூடாரங்கள் — மறியல் போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தீக்கதிர் உள்ளிட்ட ஊடக நண்பர்களுக்கு நன்றி!",
+  "date": "19 ஜூலை 2023",
+  "iso": "2023-07-19",
+  "img": "assets/images/press/2023-07-19-media-thanks-theekkathir-collage-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid075t44qgtr3aM4LLF4kAYKtpush9HNovT1R16xqJeCFn5UBV2aTLDpGCre8xMJtUCl",
+  "page": "press.html",
+  "body": "தீக்கதிர் உள்ளிட்ட ஊடக நண்பர்களுக்கு நன்றி!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — வட சென்னை மாதவரம் DYFI சார்பாக +2 மாணவர்களுக்கான உயர்கல்வி வழிகாட்டுதல் நிகழ்ச்சி",
+  "date": "30 மே 2023",
+  "iso": "2023-05-30",
+  "img": "assets/images/press/2023-05-30-press-release-madhavaram-plus2-higher-education-guidance-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid021La5iJyfsbA5yrpZf7iaZfcin676mwe1sujkMCSAMpcB9yjTidZcdgDHee2ZcfPhl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — வட சென்னை மாதவரம் DYFI சார்பாக +2 மாணவர்களுக்கான உயர்கல்வி வழிகாட்டுதல் நிகழ்ச்சி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தோழர் சைலஸ் அருள்ராஜ் எழுதிய கட்டுரை இன்றைய தீக்கதிரில் வெளிவந்துள்ளது",
+  "date": "30 ஏப்ரல் 2023",
+  "iso": "2023-04-30",
+  "img": "assets/images/press/2023-04-30-media-theekkathir-silas-arulraj-article-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02REmtDYBupt6d2qHBEnQGTYJtGNh84wR3WBbXmaNarrZVqDNUHC2ex8VzLKPKLroDl",
+  "page": "press.html",
+  "body": "தோழர் சைலஸ் அருள்ராஜ் எழுதிய கட்டுரை இன்றைய தீக்கதிரில் வெளிவந்துள்ளது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "press",
