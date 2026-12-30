@@ -105,7 +105,7 @@
     { t: "படத்தொகுப்பு Gallery", d: "புகைப்படங்கள்", u: "gallery.html", k: "gallery photos" },
     { t: "இளைஞர் முழக்கம்", d: "இதழ்", u: "ilangarmuzhakkam.html", k: "magazine ilangar muzhakkam" },
     { t: "அமைப்பு சட்டம் Constitution", d: "DYFI அமைப்பு சட்டம்", u: "constitution.html", k: "constitution rules" },
-    { t: "கிளை பதிவு App", d: "app.dyfitamilnadu.org", u: "https://app.dyfitamilnadu.org", k: "branch app login" },
+    { t: "கிளை பதிவு App", d: "dyfitamilnadu.org/app", u: "app/", k: "branch app login" },
     { t: "தொடர்புகொள்ள Contact", d: "மாநிலக் குழு அலுவலகம் சென்னை", u: "contact.html", k: "contact address phone" },
     { t: "இரத்ததானம் Blood Donation", d: "இரத்ததான முகாம்", u: "blood-donation.html", k: "blood" },
     { t: "வேலைவாய்ப்பு Employment", d: "வேலை உரிமை", u: "employment.html", k: "employment jobs" },

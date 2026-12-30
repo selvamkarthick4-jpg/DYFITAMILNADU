@@ -1,5 +1,5 @@
 /* DYFI daily updates: reads Firestore `posts` (published only).
-   Admin panel (app.dyfitamilnadu.org/admin.html) writes posts; website shows them.
+   Admin panel (dyfitamilnadu.org/app/admin.html) writes posts; website shows them.
    Graceful fallback: on error/empty, static content on the page remains. */
 (function(){
 "use strict";
