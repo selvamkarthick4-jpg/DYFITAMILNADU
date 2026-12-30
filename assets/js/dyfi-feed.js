@@ -11,14 +11,36 @@ document.querySelectorAll("[data-feed-grid]").forEach(function(g){
 var grid=document.getElementById("feedGrid"); if(!grid)return;
 var shown=12,filter="all";
 function card(p){
+  var idx=window.DYFI_FEED.indexOf(p);
+  var read=p.cat==="press"?'<button class="btn red press-read" type="button" data-press-read="'+idx+'">இங்கேயே முழுவதும் படிக்க</button> ':'';
   return '<article class="feed-card"><a class="feed-img" href="'+esc(p.page)+'#'+esc(p.cat)+'"><img src="'+esc(p.img)+'" alt="'+esc(p.title)+'" loading="lazy"></a>'
   +'<div class="feed-body"><p class="feed-meta"><span class="feed-chip">'+esc(p.label)+'</span>'+esc(p.date)+'</p>'
   +'<h3>'+esc(p.title)+'</h3>'
-  +'<p class="feed-links"><a href="'+esc(p.page)+'#'+esc(p.cat)+'">மேலும் பார்க்க</a>'
+  +'<p class="feed-links">'+read+'<a href="'+esc(p.page)+'#'+esc(p.cat)+'">மேலும் பார்க்க</a>'
   +(p.fb?' · <a href="'+esc(p.fb)+'" target="_blank" rel="noopener">Facebook பதிவு</a>':'')+'</p></div></article>';
 }
+/* protest photo strip */
+var strip=document.querySelector("[data-protest-strip]");
+if(strip)strip.innerHTML=window.DYFI_FEED.filter(function(p){return p.cat==="protests"}).slice(0,8).map(function(p){return '<img src="'+esc(p.img)+'" alt="" loading="lazy">'}).join("");
+/* press modal: full available text onsite */
+var modal=document.getElementById("pressModal");
+function openPress(p){
+  if(!modal)return;
+  document.getElementById("pressModalDate").textContent=p.date+" · "+p.label;
+  document.getElementById("pressModalTitle").textContent=p.title;
+  var im=document.getElementById("pressModalImg"); im.src=p.img; im.alt=p.title;
+  document.getElementById("pressModalText").innerHTML="<p><strong>"+esc(p.date)+"</strong></p><p>"+esc(p.text||p.title)+"</p><p>DYFI தமிழ் மாநிலக் குழுவின் பத்திரிக்கை செய்தி.</p>";
+  document.getElementById("pressModalLinks").innerHTML=(p.fb?'<a href="'+esc(p.fb)+'" target="_blank" rel="noopener">Facebook பதிவு</a> · ':'')+'<a href="press.html">எல்லா பத்திரிக்கை செய்திகளும்</a>';
+  modal.hidden=false; document.body.style.overflow="hidden";
+}
+function closePress(){if(modal){modal.hidden=true;document.body.style.overflow=""}}
+document.addEventListener("click",function(e){
+  var b=e.target.closest("[data-press-read]"); if(b){openPress(window.DYFI_FEED[+b.getAttribute("data-press-read")]);return}
+  if(e.target.id==="pressModalClose"||e.target===modal)closePress();
+});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closePress()});
 function render(){
-  var list=window.DYFI_FEED.filter(function(p){return filter==="all"?(p.cat!=="protests"&&p.cat!=="press"):p.cat===filter});
+  var list=window.DYFI_FEED.filter(function(p){return filter==="all"?(["protests","press","movements","service"].indexOf(p.cat)<0):p.cat===filter});
   grid.innerHTML=list.slice(0,shown).map(card).join("")||'<p class="sub">பதிவுகள் விரைவில்.</p>';
   var more=document.getElementById("feedMore");
   if(more)more.hidden=list.length<=shown;
