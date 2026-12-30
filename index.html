@@ -33,11 +33,14 @@
       <a href="index.html">முகப்பு</a>
       <a href="about.html">அறிமுகம்</a>
       <a href="team.html">நிர்வாகிகள்</a>
-      <a href="index.html#districts">மாவட்டங்கள்</a>
+      <a href="districts.html">மாவட்டங்கள்</a>
       <a href="gallery.html">படத்தொகுப்பு</a>
       <a href="#services">சேவைகள்</a>
-      <a href="activities.html">பணிகள்</a>
+      <a href="activities.html">பணிகள்</a><a href="districts.html">மாவட்டங்கள்</a><a href="search.html">தேடுக</a>
       <a href="press.html">செய்திகள்</a>
+      <a href="index.html#videos">காணொளிகள்</a>
+      <a href="index.html#events">நிகழ்ச்சிகள்</a>
+      <a href="search.html">தேடுக</a>
       <a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a>
       <a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a>
       <a href="constitution.html">அமைப்பு சட்டம்</a>
@@ -366,11 +369,7 @@
           <div><label for="jArea">பகுதி / ஊர்</label><input type="text" id="jArea" name="area"></div>
         </div>
         <p style="margin-top:20px"><button class="btn red" type="submit">இணைய விண்ணப்பிக்க</button></p>
-        <div class="notice" id="joinNotice" hidden role="status">
-          <strong>ஆன்லைன் உறுப்பினர் சேர்க்கை அமைக்கப்பட்டு வருகிறது.</strong><br>
-          இந்தப் படிவம் இன்னும் எங்கும் அனுப்பப்படவில்லை. அதுவரை மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்:
-          <a href="tel:+914425611343">044 - 2561 1343</a> · <a href="mailto:info@tndyfi.com">info@tndyfi.com</a>
-        </div>
+        <div class="notice" id="joinNotice" hidden role="status"></div>
       </form>
       </div>
     </div>
@@ -421,25 +420,28 @@
     </div>
   </section>
 
-  <!-- 11. Events / press rows with date blocks (placeholders) -->
-  <section class="section" id="videos">
+  <!-- 11. Videos + events calendar -->
+  <section class="section" id="videos" data-dyfi-posts-section>
     <div class="wrap">
       <p class="eyebrow reveal">DYFI TAMILNADU</p>
-      <h2 class="reveal">காணொளிகள்</h2>
-      <!-- PLACEHOLDER: add real video embeds/links here -->
-      <div class="press-list">
-        <article class="press-row reveal">
-          <div class="date-block"><b>விரைவில்</b><span>PLACEHOLDER</span></div>
-          <div><h3>காணொளிகள் விரைவில்</h3><p>இயக்கக் காணொளிகள் இங்கே வெளியிடப்படும். (PLACEHOLDER) · <a href="https://youtube.com/@dyfitamilnadu2231?si=nk_zvnuIVfniMyXV" target="_blank" rel="noopener">YouTube</a></p></div>
-        </article>
+      <h2 class="reveal" data-i18n>காணொளிகள்</h2>
+      <p class="sub reveal">இயக்கக் காணொளிகள் — YouTube மற்றும் Facebook-இல் காணலாம். புதிய காணொளிகள் Admin panel வழியாக இங்கேயும் வரும்.</p>
+      <div class="press-grid" data-dyfi-posts data-categories="video" data-limit="6"></div>
+      <div class="video-grid">
+        <article class="video-card reveal"><p class="eyebrow">YouTube</p><h3>DYFI Tamil Nadu YouTube</h3><p>மாநாடுகள், போராட்டங்கள், பிரச்சாரக் காணொளிகள்.</p><p><a class="btn red" href="https://youtube.com/@dyfitamilnadu2231" target="_blank" rel="noopener">▶ YouTube-இல் காண</a></p></article>
+        <article class="video-card reveal"><p class="eyebrow">Facebook</p><h3>DYFI Tamil Nadu Facebook காணொளிகள்</h3><p>தினசரி இயக்கக் காணொளிகள் மற்றும் நேரலைகள்.</p><p><a class="btn red" href="https://www.facebook.com/DyfiTamilNadu/videos" target="_blank" rel="noopener">▶ Facebook-இல் காண</a></p></article>
+        <article class="video-card reveal"><p class="eyebrow">Instagram</p><h3>DYFI Tamil Nadu Reels</h3><p>குறுங்காணொளிகள் மற்றும் இயக்கத் தருணங்கள்.</p><p><a class="btn red" href="https://www.instagram.com/dyfitn" target="_blank" rel="noopener">▶ Instagram-இல் காண</a></p></article>
       </div>
-      <h2 class="reveal" style="margin-top:56px">செய்திகள்</h2>
-      <!-- PLACEHOLDER: add real news/events here -->
-      <div class="press-list">
-        <article class="press-row reveal">
-          <div class="date-block"><b>விரைவில்</b><span>PLACEHOLDER</span></div>
-          <div><h3>செய்திகள் விரைவில்</h3><p>மாநிலக் குழு அறிக்கைகள் மற்றும் நிகழ்வுகள் இங்கே வெளியிடப்படும். (PLACEHOLDER) · <a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a></p></div>
-        </article>
+    </div>
+  </section>
+
+  <section class="section alt" id="events" data-dyfi-posts-section>
+    <div class="wrap">
+      <p class="eyebrow reveal">DYFI TAMILNADU · நாட்காட்டி</p>
+      <h2 class="reveal" data-i18n>வரவிருக்கும் நிகழ்ச்சிகள்</h2>
+      <p class="sub reveal">அடுத்து நடைபெறவுள்ள நிகழ்ச்சிகள் இங்கே தேதி வாரியாக வரும்.</p>
+      <div class="press-grid" data-dyfi-posts data-categories="event" data-upcoming="1" data-limit="9">
+        <article class="press-card"><p class="eyebrow">விரைவில்</p><h3>நிகழ்ச்சிகள் விரைவில்</h3><p>புதிய நிகழ்ச்சிகள் அறிவிக்கப்பட்டதும் இங்கே வெளியிடப்படும்.</p></article>
       </div>
     </div>
   </section>
@@ -513,7 +515,7 @@
       </div>
       <div>
         <h3>இணைப்புகள்</h3>
-        <p class="foot-links"><a href="about.html">அறிமுகம்</a><a href="team.html">நிர்வாகிகள்</a><a href="gallery.html">படத்தொகுப்பு</a><a href="activities.html">பணிகள்</a><a href="careers.html">இணைந்திட</a><a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a><a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a><a href="constitution.html">அமைப்பு சட்டம்</a><a href="contact.html">தொடர்புகொள்ள</a><a href="app.html">கிளை பதிவு app</a></p>
+        <p class="foot-links"><a href="about.html">அறிமுகம்</a><a href="team.html">நிர்வாகிகள்</a><a href="gallery.html">படத்தொகுப்பு</a><a href="activities.html">பணிகள்</a><a href="districts.html">மாவட்டங்கள்</a><a href="search.html">தேடுக</a><a href="careers.html">இணைந்திட</a><a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a><a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a><a href="constitution.html">அமைப்பு சட்டம்</a><a href="contact.html">தொடர்புகொள்ள</a><a href="app.html">கிளை பதிவு app</a></p>
         <h3>உதவி</h3>
         <p class="foot-links"><a href="terms/faq.html">FAQ</a><a href="terms/privacy.html">கொள்கைகள்</a><a href="terms/tac.html">Terms and Conditions</a></p>
       </div>
@@ -526,6 +528,7 @@
 <script src="assets/js/firebase-config.js"></script>
 <script src="assets/js/dyfi-posts.js"></script>
 <script src="assets/js/dyfi-v4.js"></script>
+<script src="assets/js/dyfi-enhance.js"></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body>
 </html>
