@@ -631,6 +631,7 @@ details.about-full,.gallery figure,.chips li{
 .district-card{appearance:none;cursor:pointer;font:inherit;text-align:left;display:flex;flex-direction:column;gap:4px;padding:22px;border-radius:24px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.55);box-shadow:var(--neo-shadow);color:var(--ink);-webkit-backdrop-filter:blur(16px) saturate(165%);backdrop-filter:blur(16px) saturate(165%)}
 .district-card span{color:var(--red);font-weight:900}.district-card b{font-size:1.2rem}.district-card small{color:var(--muted);font-weight:700}
 .district-card:hover{box-shadow:var(--neo-inset)}
+.district-card .dc-leader{color:var(--ink);font-weight:600;font-size:.92rem}
 .modal{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(20,8,12,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .modal[hidden]{display:none}
 .modal-card{max-width:520px;width:100%;padding:32px;border-radius:28px;background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.8);box-shadow:var(--neo-shadow);-webkit-backdrop-filter:blur(16px) saturate(165%);backdrop-filter:blur(16px) saturate(165%)}
