@@ -32,10 +32,12 @@ function openPress(p){
   document.getElementById("pressModalTitle").textContent=p.title;
   var im=document.getElementById("pressModalImg"); im.src=p.img; im.alt=p.title;
   document.getElementById("pressModalText").innerHTML="<p><strong>"+esc(p.date)+"</strong></p><p>"+esc(p.body||p.text||p.title)+"</p><p>DYFI தமிழ் மாநிலக் குழுவின் பத்திரிக்கை செய்தி.</p>";
+  var emb=document.getElementById("pressModalEmbed"),fr=document.getElementById("pressModalFrame");
+  if(emb&&fr){if(p.fb){fr.src="https://www.facebook.com/plugins/post.php?href="+encodeURIComponent(p.fb)+"&show_text=true&width=500";emb.hidden=false}else{fr.removeAttribute("src");emb.hidden=true}}
   document.getElementById("pressModalLinks").innerHTML=(p.fb?'<a href="'+esc(p.fb)+'" target="_blank" rel="noopener">Facebook பதிவு</a> · ':'')+'<a href="press.html">எல்லா பத்திரிக்கை செய்திகளும்</a>';
   modal.hidden=false; document.body.style.overflow="hidden";
 }
-function closePress(){if(modal){modal.hidden=true;document.body.style.overflow=""}}
+function closePress(){if(modal){modal.hidden=true;document.body.style.overflow="";var fr=document.getElementById("pressModalFrame");if(fr)fr.removeAttribute("src");var emb=document.getElementById("pressModalEmbed");if(emb)emb.hidden=true}}
 document.addEventListener("click",function(e){
   var b=e.target.closest("[data-press-read]"); if(b){openPress(window.DYFI_FEED[+b.getAttribute("data-press-read")]);return}
   if(e.target.id==="pressModalClose"||e.target===modal)closePress();
