@@ -751,6 +751,28 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "மல்யுத்த வீராங்கனை வினேஷ் போகட் குறித்து மாநிலத் தலைவர் எஸ்.கார்த்திக், மாநிலச் செயலாளர் ஏ.வி.சிங்காரவேலன் அறிக்கை",
+  "date": "8 ஆகஸ்ட் 2024",
+  "iso": "2024-08-08",
+  "img": "assets/images/press/2024-08-08-press-release-vinesh-phogat-wrestler-statement-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02QNRpk7For9Ffd49onc4BRh6afjfTbbshkuciGo3ew1SHibAXwuAMkCxBdUBBJJVdl",
+  "page": "press.html",
+  "body": "மல்யுத்த வீராங்கனை வினேஷ் போகட் குறித்து மாநிலத் தலைவர் எஸ்.கார்த்திக், மாநிலச் செயலாளர் ஏ.வி.சிங்காரவேலன் அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "கள்ளச்சாராயத்திற்கு எதிரான போராட்டத்தை காவல்துறைக்கு எதிரான போராட்டமாக மாற்ற நினைக்கிறதா காவல்துறை !",
+  "date": "22 ஜூன் 2024",
+  "iso": "2024-06-22",
+  "img": "assets/images/press/2024-06-22-press-release-kallakurichi-illicit-liquor-police-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0sFx4fRmeQ7wpa8m99ngxxKH1LcZdJYQp3hDPPNLGGa4YUgscSAd77nK9tBDBvjGol",
+  "page": "press.html",
+  "body": "கள்ளச்சாராயத்திற்கு எதிரான போராட்டத்தை காவல்துறைக்கு எதிரான போராட்டமாக மாற்ற நினைக்கிறதா காவல்துறை !\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி தேதி-20/06/2024 — கள்ளக்குறிச்சி கள்ளச்சாராய மரணங்கள்",
   "date": "20 ஜூன் 2024",
   "iso": "2024-06-20",
@@ -807,6 +829,17 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "பாஜகவின் நவீன ஊழல் கூடாரங்கள் — மறியல் போராட்டம்",
+  "date": "29 ஆகஸ்ட் 2023",
+  "iso": "2023-08-29",
+  "img": "assets/images/press/2023-08-29-press-release-bjp-modern-corruption-toll-gates-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02XZB5XVKnWHkaUNBjrm9Qhgu6VgMBuN7RTeF64RPE59P9pj4oTBswhg4idL4HatRhl",
+  "page": "press.html",
+  "body": "பாஜகவின் நவீன ஊழல் கூடாரங்கள் — மறியல் போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "TNPSC குளறுபடிகளை களைய தமிழ்நாடு அரசு தலையிட வேண்டும் — DYFI வலியுறுத்தல் (பத்திரிகை செய்தி 20/03/2023)",
   "date": "30 மார்ச் 2023",
   "iso": "2023-03-30",
@@ -829,6 +862,17 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "கொலைகள் அதிகரிக்கிறது. தாமதத்தை அனுமதிக்க மாட்டோம்..",
+  "date": "25 மார்ச் 2023",
+  "iso": "2023-03-25",
+  "img": "assets/images/press/2023-03-25-press-release-online-gambling-bill-murders-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid026iapx6cgP8tPDxhuhHmPooxTjEPQkcxpAg8sNuuUgMpRf6A7FmGCoEBNvAxsVNUgl",
+  "page": "press.html",
+  "body": "கொலைகள் அதிகரிக்கிறது. தாமதத்தை அனுமதிக்க மாட்டோம்..\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கை செய்தி — கிருஷ்ணகிரி ஜெகன் படுகொலைக்கு கண்டனம்",
   "date": "23 மார்ச் 2023",
   "iso": "2023-03-23",
@@ -836,6 +880,39 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02fVVg3jXqavgfrrqphFp4sXGpiy4kRmkLq4zSEr7JqHopyfjQhMCid8pwRoU6B97Ll",
   "page": "press.html",
   "body": "பத்திரிக்கை செய்தி — கிருஷ்ணகிரி ஜெகன் படுகொலைக்கு கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஊடகங்களுக்கு ஒரு வழிகாட்டியாய் புதிய தலைமுறை தொலைக்காட்சி — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம்",
+  "date": "16 பிப்ரவரி 2023",
+  "iso": "2023-02-16",
+  "img": "assets/images/press/2023-02-16-media-puthiya-thalaimurai-anti-drug-signature-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0TDtBANaXmBnAJAVoSfXbakpNEpKcn5HZUCXSNjgP6sypcz93kNmnKjtSYWv3vwPXl",
+  "page": "press.html",
+  "body": "ஊடகங்களுக்கு ஒரு வழிகாட்டியாய் புதிய தலைமுறை தொலைக்காட்சி — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "ஊடகங்களுக்கு ஒரு வழிகாட்டியாய் புதிய தலைமுறை தொலைக்காட்சி — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் (சுவரொட்டி)",
+  "date": "16 பிப்ரவரி 2023",
+  "iso": "2023-02-16",
+  "img": "assets/images/press/2023-02-16-media-puthiya-thalaimurai-anti-drug-signature-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0mKPhv1ahPoJVQFafArFzvj7GLDmZT43TLP4bm1MTtcAsvvGhL1MvNKQcMXaaDcWjl",
+  "page": "press.html",
+  "body": "ஊடகங்களுக்கு ஒரு வழிகாட்டியாய் புதிய தலைமுறை தொலைக்காட்சி — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் (சுவரொட்டி)\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "வேங்கைவயல் தண்ணீர்தொட்டி இடிப்பு போராட்டம்",
+  "date": "19 ஜனவரி 2023",
+  "iso": "2023-01-19",
+  "img": "assets/images/press/2023-01-19-press-release-vengaivayal-water-tank-demolition-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02mXx5U6UciqkpF5TdtuRTZTBRM77TapctHSJwT2ZND3uRXk8o5n5USvM26QmYaZYkl",
+  "page": "press.html",
+  "body": "வேங்கைவயல் தண்ணீர்தொட்டி இடிப்பு போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",
@@ -856,6 +933,17 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/culture/2023-01-14-aleida-guevara-welcome-poster-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0RXbPCjgGPSPCNAmKH5RCjarGuw7sZ9Uq1WBTdtHMRwy4PJUoPap9YqVU8dK2m9atl",
   "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தமிழக அரசே குற்றவாளிகளை கைது செய் ! — வேங்கைவயல் தண்ணீர் தொட்டி இடிப்பு போராட்டம்",
+  "date": "14 ஜனவரி 2023",
+  "iso": "2023-01-14",
+  "img": "assets/images/press/2023-01-14-press-release-vengaivayal-arrest-culprits-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Co7e7XoLbMyi38LGtUG7RZdST5UAbatDkNBAZPVj7QMiR915o19VPCZS9g9fvQZul",
+  "page": "press.html",
+  "body": "தமிழக அரசே குற்றவாளிகளை கைது செய் ! — வேங்கைவயல் தண்ணீர் தொட்டி இடிப்பு போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",
@@ -1778,6 +1866,17 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "விவசாயிகளின் ஜனநாயக உரிமையை பறிக்கும் கார்ப்பரேட் நிறுவனங்களின் கள்ளக்கூட்டு",
+  "date": "24 டிசம்பர் 2020",
+  "iso": "2020-12-24",
+  "img": "assets/images/press/2020-12-24-press-release-farmers-corporate-collusion-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3541487439253600&set=a.356289196532155",
+  "page": "press.html",
+  "body": "விவசாயிகளின் ஜனநாயக உரிமையை பறிக்கும் கார்ப்பரேட் நிறுவனங்களின் கள்ளக்கூட்டு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "பழங்குடியின உண்டு உறைவிடப் பள்ளி மாணவர்களுக்கு, உணவிற்கான அரசின் உதவியை வாலிபர் சங்கம் வரவேற்கிறது",
   "date": "10 டிசம்பர் 2020",
   "iso": "2020-12-10",
@@ -1785,6 +1884,17 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=3506423256093352",
   "page": "press.html",
   "body": "பழங்குடியின உண்டு உறைவிடப் பள்ளி மாணவர்களுக்கு, உணவிற்கான அரசின் உதவியை வாலிபர் சங்கம் வரவேற்கிறது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "நிவர் புயலில் இருந்து மக்களை பாதுகாத்திடுக",
+  "date": "24 நவம்பர் 2020",
+  "iso": "2020-11-24",
+  "img": "assets/images/press/2020-11-24-press-release-nivar-cyclone-protect-people-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3463956347006710&set=a.356289193198822",
+  "page": "press.html",
+  "body": "நிவர் புயலில் இருந்து மக்களை பாதுகாத்திடுக\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",
@@ -1854,6 +1964,17 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "தமிழை, தமிழர்களை புறக்கணிக்கும் மத்திய அரசு — வாலிபர் சங்கம் கண்டனம்",
+  "date": "7 அக்டோபர் 2020",
+  "iso": "2020-10-07",
+  "img": "assets/images/press/2020-10-07-press-release-central-govt-neglecting-tamils-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3333296436739369&set=a.356289196532155",
+  "page": "press.html",
+  "body": "தமிழை, தமிழர்களை புறக்கணிக்கும் மத்திய அரசு — வாலிபர் சங்கம் கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "protests",
@@ -2062,6 +2183,17 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பிரண்ட்ஸ் ஆப் போலீஸை நிரந்தரமாக தடை செய்",
+  "date": "5 ஜூலை 2020",
+  "iso": "2020-07-05",
+  "img": "assets/images/press/2020-07-05-press-release-friends-of-police-ban-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid032GQkXmXJHb92iHuYp17vgkwJwQZzNMkvnT7qfGPjacwVMTTDUv75Aj95A1N3boDPl",
+  "page": "press.html",
+  "body": "பிரண்ட்ஸ் ஆப் போலீஸை நிரந்தரமாக தடை செய்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "service",
