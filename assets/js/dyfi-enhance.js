@@ -223,7 +223,7 @@
       if (!/^[6-9]\d{9}$/.test(mobile)) { show("<strong>கைபேசி எண்ணைச் சரிபாருங்கள்.</strong><br>10 இலக்க சரியான எண்ணை உள்ளிடுங்கள்."); return; }
       var cfg = (window.DYFI_CONFIG || {}).FIREBASE_CONFIG;
       if (!cfg || !cfg.apiKey || !window.firebase) {
-        show("<strong>இப்போது அனுப்ப முடியவில்லை.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a> · <a href=\"mailto:info@tndyfi.com\">info@tndyfi.com</a>");
+        show("<strong>இப்போது அனுப்ப முடியவில்லை.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்:  · <a href=\"mailto:info@tndyfi.com\">info@tndyfi.com</a>");
         return;
       }
       var btn = form.querySelector("button[type=submit]");
@@ -238,13 +238,13 @@
           form.reset();
           show("<strong>நன்றி தோழர்! உங்கள் விவரங்கள் பதிவாகிவிட்டன.</strong><br>" + esc(district) + " மாவட்ட அலகில் இருந்து விரைவில் தொடர்பு கொள்வார்கள்.");
         }).catch(function () {
-          show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>சிறிது நேரம் கழித்து முயற்சிக்கவும், அல்லது மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a>");
+          show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>சிறிது நேரம் கழித்து முயற்சிக்கவும், அல்லது மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: ");
         }).finally(function () {
           if (btn) { btn.disabled = false; btn.textContent = "இணைய விண்ணப்பிக்க"; }
         });
       } catch (err) {
         if (btn) { btn.disabled = false; btn.textContent = "இணைய விண்ணப்பிக்க"; }
-        show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a>");
+        show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: ");
       }
     });
   }
