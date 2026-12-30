@@ -36,6 +36,28 @@ window.DYFI_FEED=[
   "body": "கியூபா ஆதரவு / அமெரிக்க ஏகாதிபத்திய எதிர்ப்பு பத்திரிகை அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கைச் செய்தி — மயிலாடுதுறையில் குடிமனைப் பட்டா கேட்டு போராடிய மக்களைத் தாக்கிய காவல்துறை! DYFI மாவட்டத் தலைவர் கவியரசன் மீது கொடூரத் தாக்குதல் – கையில் 6 தையல்களுடன் மருத்துவமனையில் சிகிச்சை!",
+  "date": "8 டிசம்பர் 2026",
+  "iso": "2026-12-08",
+  "img": "assets/images/press/2026-12-08-press-release-mayiladuthurai-kudimanai-patta-police-attack-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02sszHX5w7L4PzyqnPrj9bFmLVJ59WBWP4nzjWFuKyHkpUtxLZwseHGuWHxqnDZmZol",
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — மயிலாடுதுறையில் குடிமனைப் பட்டா கேட்டு போராடிய மக்களைத் தாக்கிய காவல்துறை! DYFI மாவட்டத் தலைவர் கவியரசன் மீது கொடூரத் தாக்குதல் – கையில் 6 தையல்களுடன் மருத்துவமனையில் சிகிச்சை!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகைச் செய்தி — மதநல்லிணக்கத்தையும் மக்கள் ஒற்றுமையையும் பாதுகாக்க நவம்பர் 28 தமிழகம் முழுவதும் நடைபெறும் பேரணி! ஆயிரக்கணக்கான DYFI இளைஞர்கள் பங்கேற்போம்! – இந்திய ஜனநாயக வாலிபர் சங்கம் அறைகூவல்",
+  "date": "27 நவம்பர் 2026",
+  "iso": "2026-11-27",
+  "img": "assets/images/press/2026-11-27-press-release-communal-harmony-rally-nov28-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0LfwYPHrbxipyV8FoVWQGbgrEo4cVBxGHFnRb8pSvgeorHNi2MiXw2FL7wKcGrecyl",
+  "page": "press.html",
+  "body": "பத்திரிகைச் செய்தி — மதநல்லிணக்கத்தையும் மக்கள் ஒற்றுமையையும் பாதுகாக்க நவம்பர் 28 தமிழகம் முழுவதும் நடைபெறும் பேரணி! ஆயிரக்கணக்கான DYFI இளைஞர்கள் பங்கேற்போம்! – இந்திய ஜனநாயக வாலிபர் சங்கம் அறைகூவல்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "culture",
   "label": "கலாச்சாரம் / விளையாட்டு",
   "title": "மாநில விளையாட்டு போட்டி poster வெளியீடு",
@@ -66,6 +88,17 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vfBX6zHMmEjimHpTjAwSPCNjbc9Z2smBZkf3XZLJpL8hQLp3M8BqQnKouChQHRjXl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி — கடலூர் மாவட்டம் காட்டுமன்னார்கோவில் — அத்தியாவசிய பொருட்கள் விலை உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — கடலூர் மாவட்டம் திட்டக்குடி பேரூராட்சி பகுதிகளில் வசிக்கும் பொதுமக்களுக்கு அத்தியாவசிய பொருட்களின் விலையேற்றத்தைக் கண்டித்து ஆர்ப்பாட்டம் நடைபெற்றது",
+  "date": "12 நவம்பர் 2026",
+  "iso": "2026-11-12",
+  "img": "assets/images/press/2026-11-12-press-release-thittakudi-price-hike-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid022mu3MiCcNyynqVhJVeytcs1WzSYhvhSGs8GUQNuR6u2L1ACLp6iRrufmhidbEgDFl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — கடலூர் மாவட்டம் திட்டக்குடி பேரூராட்சி பகுதிகளில் வசிக்கும் பொதுமக்களுக்கு அத்தியாவசிய பொருட்களின் விலையேற்றத்தைக் கண்டித்து ஆர்ப்பாட்டம் நடைபெற்றது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "service",
@@ -104,6 +137,38 @@ window.DYFI_FEED=[
  {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கைச் செய்தி — அரசுப் பணிகளை அவுட்சோர்சிங் முறையில் நிரப்பும் அரசாணையைத் திரும்பப் பெறுக!",
+  "date": "29 அக்டோபர் 2026",
+  "iso": "2026-10-29",
+  "img": "assets/images/press/2026-10-29-press-release-outsourcing-govt-posts-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02DT1YUdnyJbNaRMAQPbpu7vPn2UV7pZwiwJXgFTRnB3EEhJpWx9zXEKhj1FrJVPSal",
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — அரசுப் பணிகளை அவுட்சோர்சிங் முறையில் நிரப்பும் அரசாணையைத் திரும்பப் பெறுக!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகைச் செய்தி — சென்னையின் ஜந்தர் மந்தர் 2.0! ஜனநாயகம் காக்க 24 மணி நேரப் போராட்டம்!",
+  "date": "18 அக்டோபர் 2026",
+  "iso": "2026-10-18",
+  "img": "assets/images/press/2026-10-18-press-release-chennai-jantar-mantar-2-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0mjCZNC7Zmym5wLZ9rXX3dVWMMowisMCrkHzoD6Z54gn9eHQyxiVBqLrf6BSrojs1l",
+  "page": "press.html",
+  "body": "பத்திரிகைச் செய்தி — சென்னையின் ஜந்தர் மந்தர் 2.0! ஜனநாயகம் காக்க 24 மணி நேரப் போராட்டம்!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நாகை மாவட்டத்தில் அதிகரித்து வரும் போதை பொருள் கலாச்சாரம் — நாகப்பட்டினம் போதை எதிர்ப்பு போராட்டம்",
+  "date": "18 அக்டோபர் 2026",
+  "iso": "2026-10-18",
+  "img": "assets/images/activities/campaigns/2026-10-18-nagapattinam-anti-drugs-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0252J2zTiR1crKgj6AaDGYhFHynCvUV6U7PHpTBdbt6pyzaxJa6DNZxTj9NWZHXN8yl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
   "title": "Group-4 10,000 பணியிடங்கள் அறிக்கை",
   "date": "7 அக்டோபர் 2026",
   "iso": "2026-10-07",
@@ -125,6 +190,39 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகை செய்தி — நெல்லை கவின் ஆணவக் கொலை வழக்கில் சுர்ஜித்தின் பெற்றோர் மீதான குற்றப்பத்திரிகை ரத்து: தமிழ்நாடு அரசு சட்டரீதியான மேல்முறையீட்டு நடவடிக்கையை மேற்கொள்ள வேண்டும் – DYFI",
+  "date": "30 செப்டம்பர் 2026",
+  "iso": "2026-09-30",
+  "img": "assets/images/press/2026-09-30-press-release-nellai-kavin-case-appeal-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0avDzggBS1Gi9yN3z6sWzv11bAm6HoFtySCBQNUNaZk7QQ5dxfh2RohsvWYi1dNb8l",
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — நெல்லை கவின் ஆணவக் கொலை வழக்கில் சுர்ஜித்தின் பெற்றோர் மீதான குற்றப்பத்திரிகை ரத்து: தமிழ்நாடு அரசு சட்டரீதியான மேல்முறையீட்டு நடவடிக்கையை மேற்கொள்ள வேண்டும் – DYFI\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — தகவல் அறியும் உரிமைச் சட்டத்திலிருந்து சட்டம்–ஒழுங்குத் துறைக்கு விலக்கு: ஜனநாயக வெளிப்படைத்தன்மைக்கு ஆபத்து – அரசு உத்தரவை திரும்பப்பெற வேண்டும்",
+  "date": "27 செப்டம்பர் 2026",
+  "iso": "2026-09-27",
+  "img": "assets/images/press/2026-09-27-press-release-rti-law-order-exemption-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0X3aaFnh2MRPygKz4PYvJSVM75ANJv8vHerYzhxqWxRKrNBwGMsZztt45KUXDrLzHl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — தகவல் அறியும் உரிமைச் சட்டத்திலிருந்து சட்டம்–ஒழுங்குத் துறைக்கு விலக்கு: ஜனநாயக வெளிப்படைத்தன்மைக்கு ஆபத்து – அரசு உத்தரவை திரும்பப்பெற வேண்டும்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — குழந்தைகளுக்கு எதிரான பாலியல் குற்றச்சாட்டுகளில் பணமும் அதிகாரமும் தடையாக இருக்கக் கூடாது! GEM வீரமணி மீதான POCSO வழக்கில் முழுமையான, பாரபட்சமற்ற விசாரணை நடத்துக!",
+  "date": "21 செப்டம்பர் 2026",
+  "iso": "2026-09-21",
+  "img": "assets/images/press/2026-09-21-press-release-gem-veeramani-pocso-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02rRgHzdH6dJJbu8gHiKQow2Zjg9dRRYF8KiwEDXyWLZFZRx7FfkjcYrR8CZtnnPxKl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — குழந்தைகளுக்கு எதிரான பாலியல் குற்றச்சாட்டுகளில் பணமும் அதிகாரமும் தடையாக இருக்கக் கூடாது! GEM வீரமணி மீதான POCSO வழக்கில் முழுமையான, பாரபட்சமற்ற விசாரணை நடத்துக!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "movements",
   "label": "இயக்கங்கள்",
   "title": "விழுப்புரம் SFI–DYFI NEET எதிர்ப்பு பேரணி (அனிதா நினைவு நாள்)",
@@ -135,6 +233,28 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "state",
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கைச் செய்தி — நாட்டின் 8.7 கோடி இளைஞர்கள் கல்வி, வேலை, தொழிற்பயிற்சியின்றி முடக்கம்",
+  "date": "24 ஆகஸ்ட் 2026",
+  "iso": "2026-08-24",
+  "img": "assets/images/press/2026-08-24-press-release-youth-education-employment-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0R1nB8eGtnUiaxACuNuz8q2jRDwzaDPt7bnQKeWSF9G8DHemW1rPLUQMAT36CigePl",
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — நாட்டின் 8.7 கோடி இளைஞர்கள் கல்வி, வேலை, தொழிற்பயிற்சியின்றி முடக்கம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — சென்னை மாநகரப் போக்குவரத்துக் கழகத்தில் 1,797 நடத்துநர் பணிகளை தனியார்மயமாக்கும் முடிவை தமிழக அரசு கைவிட வேண்டும்!",
+  "date": "19 ஆகஸ்ட் 2026",
+  "iso": "2026-08-19",
+  "img": "assets/images/press/2026-08-19-press-release-mtc-conductors-privatisation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Efn56jDq3jL4YZB2ntXQkknrX5Yte16cCq711AhMGNRaymFo36yP9qu4QZYYyahPl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — சென்னை மாநகரப் போக்குவரத்துக் கழகத்தில் 1,797 நடத்துநர் பணிகளை தனியார்மயமாக்கும் முடிவை தமிழக அரசு கைவிட வேண்டும்!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "protests",
@@ -149,6 +269,17 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கைச் செய்தி — நீட் தேர்வு முறைகேடுகளைக் கண்டித்து – ஒன்றிய கல்வி அமைச்சர் பதவி விலகக் கோரி – தமிழகத்திற்கு நீட் விலக்கு வழங்க வலியுறுத்தி ஜூலை 1 அன்று மாவட்டத் தலைநகரங்களில் இடதுசாரி மாணவர், இளைஞர், மாதர் அமைப்புகள் சார்பில் மாபெரும் கண்டன ஆர்ப்பாட்டம்",
+  "date": "27 ஜூன் 2026",
+  "iso": "2026-06-27",
+  "img": "assets/images/press/2026-06-27-press-release-neet-irregularities-protest-july1-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0y3fMQRprCqhmaNa8dhaybCo6W7o46aPtqNpztqNnM3Ns5NCHYMoeYwtz7zKLQFe7l",
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — நீட் தேர்வு முறைகேடுகளைக் கண்டித்து – ஒன்றிய கல்வி அமைச்சர் பதவி விலகக் கோரி – தமிழகத்திற்கு நீட் விலக்கு வழங்க வலியுறுத்தி ஜூலை 1 அன்று மாவட்டத் தலைநகரங்களில் இடதுசாரி மாணவர், இளைஞர், மாதர் அமைப்புகள் சார்பில் மாபெரும் கண்டன ஆர்ப்பாட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "கும்பகோணம் DYFI–AIDWA அமெரிக்க–இஸ்ரேல் ஈரான் தாக்குதல் / LPG எதிர்ப்பு போராட்டம்",
@@ -159,6 +290,17 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "anti-imperialist",
   "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகை செய்தி — உதவிப் பேராசிரியர் தேர்வு என்ற பெயரில் கண்கட்டி வித்தை காட்டுகிறதா கல்வித்துறை? அநீதிகளை நிறுத்தி அனைத்து பணியிடங்களையும் நிரப்ப வேண்டும்!",
+  "date": "15 மார்ச் 2026",
+  "iso": "2026-03-15",
+  "img": "assets/images/press/2026-03-15-press-release-assistant-professor-exam-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0UHFzJGjsW9Huk8STcg7ypkztRGhqw7sju4X7bWq4EBYpd5vCCf9tq3e83jwovzW7l",
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — உதவிப் பேராசிரியர் தேர்வு என்ற பெயரில் கண்கட்டி வித்தை காட்டுகிறதா கல்வித்துறை? அநீதிகளை நிறுத்தி அனைத்து பணியிடங்களையும் நிரப்ப வேண்டும்!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "protests",
@@ -173,6 +315,17 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகை செய்தி — முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாக பணிநியமன ஆணைகளை வழங்கிடு, பணியிடங்களின் எண்ணிக்கையை உயர்த்திடு",
+  "date": "29 ஜனவரி 2026",
+  "iso": "2026-01-29",
+  "img": "assets/images/press/2026-01-29-press-release-pg-teachers-appointment-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Wkyn4yyHEkq9sf6eYRQ5FGcjEGZ4jDtZbafAzULqeJ1GZgp5cov5pQ8RQSiNmSEvl",
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாக பணிநியமன ஆணைகளை வழங்கிடு, பணியிடங்களின் எண்ணிக்கையை உயர்த்திடு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "culture",
   "label": "கலாச்சாரம் / விளையாட்டு",
   "title": "மதுரை மாநகர் பொங்கல் விளையாட்டு போட்டிகள்",
@@ -181,6 +334,17 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/culture/2026-01-15-madurai-pongal-sports-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02YY5AXquGM9rNp3MLpNcn794S4oLCZSt29sYxZD3dJ73nDwM9Z697GDzpkMVJfZz1l",
   "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கை செய்தி — தமிழ்நாட்டில் ஒவ்வொரு குற்றச் செயலுக்கு பின்னாலும் போதை",
+  "date": "30 டிசம்பர் 2025",
+  "iso": "2025-12-30",
+  "img": "assets/images/press/2025-12-30-press-release-drugs-behind-crime-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02PzazBaJtB4E2saFixz3HWMFCV2d8tD9Tc1RSNGwJdKHfnFn9UDhJffoSSdhqNiBpl",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி — தமிழ்நாட்டில் ஒவ்வொரு குற்றச் செயலுக்கு பின்னாலும் போதை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "protests",
@@ -940,6 +1104,28 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகை செய்தி — குஜராத் மாநிலம் அகமதாபாத்தில் உள்ள தமிழ் பள்ளி",
+  "date": "24 செப்டம்பர் 2020",
+  "iso": "2020-09-24",
+  "img": "assets/images/press/2020-09-24-press-release-ahmedabad-tamil-school-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid037ksDMWh1aACymJ5P2vLt8rkzHjYogyAGvtyhRzBsWwxxnfVp8PoktZaCbbontLLTl",
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — குஜராத் மாநிலம் அகமதாபாத்தில் உள்ள தமிழ் பள்ளி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிகைச் செய்தி — ஏபிவிபி தலைவர் சுப்பையாவை கைது செய்து நடவடிக்கை எடு!",
+  "date": "26 ஜூலை 2020",
+  "iso": "2020-07-26",
+  "img": "assets/images/press/2020-07-26-press-release-abvp-subbaiah-arrest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ehX3MdgtAvBTPggbpzhWXUme511ePNmRYBaZJn7QaaBCB43bwnvSEfRJw35MnbcMl",
+  "page": "press.html",
+  "body": "பத்திரிகைச் செய்தி — ஏபிவிபி தலைவர் சுப்பையாவை கைது செய்து நடவடிக்கை எடு!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "கொரோனா கால இரத்த தானம்",
@@ -1026,6 +1212,17 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "பத்திரிக்கைச் செய்தி — முடிதிருத்தும் தொழிலாளர்கள் அனைவருக்கும் நிவாரணம்",
+  "date": "16 மே 2020",
+  "iso": "2020-05-16",
+  "img": "assets/images/press/2020-05-16-press-release-barbers-relief-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02CozEGhJGkUmRAubFR3hnuQH3gTmegD3MdE7SgHePMatDuXGMFzQxGTo24XXz2ECpl",
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — முடிதிருத்தும் தொழிலாளர்கள் அனைவருக்கும் நிவாரணம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "திருப்பூர் — காரல்மார்க்ஸ் பிறந்தநாள் இரத்த தானம் (40 யூனிட்) (8 புகைப்படங்களில் 6)",
@@ -1091,6 +1288,17 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/culture/2020-01-25-madurai-state-athletic-meet-prize-distribution-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02dicsSpa94ai3RQg82acACgrxtA6aEtbKjSti2277yRUrpBvMB1rRhWpJJhVVZybxl",
   "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "செய்தி வெளியீடு — ஜம்மு காஷ்மீரில் ஜனநாயகமும், கூட்டாட்சிமுறையும் சிதைக்கப்பட்டிருக்கிறது",
+  "date": "5 ஆகஸ்ட் 2019",
+  "iso": "2019-08-05",
+  "img": "assets/images/press/2019-08-05-press-release-jammu-kashmir-democracy-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid06Q8Qj4xvvQ21k9nc5HHpSTdxgD9cpfsh47G9hyhvut2LqXromtozyeL6eqDm9xG8l",
+  "page": "press.html",
+  "body": "செய்தி வெளியீடு — ஜம்மு காஷ்மீரில் ஜனநாயகமும், கூட்டாட்சிமுறையும் சிதைக்கப்பட்டிருக்கிறது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",
