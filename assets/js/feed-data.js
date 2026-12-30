@@ -1,4 +1,4 @@
-/* Facebook collected feed — auto-generated from activities.html/press.html. Regenerate after collection runs. */
+/* Facebook collected feed — auto-generated from activities.html/press.html. Regenerate after collection runs. Press items carry body text for onsite reading. */
 window.DYFI_FEED=[
  {
   "cat": "service",
@@ -28,7 +28,8 @@ window.DYFI_FEED=[
   "iso": "2026-12-28",
   "img": "assets/images/press/2026-12-28-cuba-solidarity-press-poster-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1639724791521916",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "கியூபா ஆதரவு / அமெரிக்க ஏகாதிபத்திய எதிர்ப்பு பத்திரிகை அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",
@@ -48,7 +49,8 @@ window.DYFI_FEED=[
   "iso": "2026-11-16",
   "img": "assets/images/press/2026-11-16-press-release-trichy-police-attack-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02ttTtfmFPQdpjbYbLTtJn1Aw8G1dVMocQ5FssDM65bzGocznFSMuLgGR7KpCqoupl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — திருச்சி மாநகர் மாவட்டச் செயலாளரை வழிமறித்து தாக்கிய போக்குவரத்துக் காவலர்கள் — காவல்துறை அத்துமீறலுக்கு கடும் கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "press",
@@ -58,7 +60,8 @@ window.DYFI_FEED=[
   "iso": "2026-11-15",
   "img": "assets/images/press/2026-11-15-press-release-kattumannarkoil-price-hike-protest-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vfBX6zHMmEjimHpTjAwSPCNjbc9Z2smBZkf3XZLJpL8hQLp3M8BqQnKouChQHRjXl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — கடலூர் மாவட்டம் காட்டுமன்னார்கோவில் — அத்தியாவசிய பொருட்கள் விலை உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "service",
@@ -78,7 +81,8 @@ window.DYFI_FEED=[
   "iso": "2026-11-01",
   "img": "assets/images/press/2026-11-01-press-release-cleaning-drive-announcement-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0d2sHaGkLZiKu6yogHdoZtc5rdAwoc51tDAM3kuk3xFUe7KByK2n4kXYtQYV8e5LGl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — வியர்வைக்குத் தோழமையாய்… வீதிகளில் DYFI! — நவம்பர் 9 மாநிலம் தழுவிய தூய்மை பணி இயக்கம் அறிவிப்பு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "press",
@@ -88,7 +92,8 @@ window.DYFI_FEED=[
   "iso": "2026-10-31",
   "img": "assets/images/press/2026-10-31-press-release-price-hike-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02MDB4Q2oz3ZBhwqD93WYDcJu7NY1xpAjPGA27nYdktSmBQRvix3Tvyq643nBt2aCtl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிக்கைச் செய்தி — தமிழ்நாடு முழுவதும் விலைவாசி உயர்வைக் கண்டித்து 500 மையங்களில் போராட்ட அறிவிப்பு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "press",
@@ -98,7 +103,8 @@ window.DYFI_FEED=[
   "iso": "2026-10-07",
   "img": "assets/images/press/2026-10-07-group4-10000-vacancies-statement-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1546561960838200",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "Group-4 10,000 பணியிடங்கள் அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "protests",
@@ -218,7 +224,8 @@ window.DYFI_FEED=[
   "iso": "2025-10-18",
   "img": "assets/images/press/2025-10-18-press-release-bus-fare-hike-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0U7eacSKhorgBib8Er2R6B6xE6g5fPvSvbNRJisPoXG6ETN1U57ZYmWybMEfiLbP3l",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — பண்டிகை கால தனியார் பேருந்து அதிக கட்டணம் — ஒருங்கிணைந்த பயண முன்பதிவு செயலி கோரிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "conferences",
@@ -878,7 +885,8 @@ window.DYFI_FEED=[
   "iso": "2020-07-02",
   "img": "assets/images/press/2020-07-02-neet-2020-cancel-press-news-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=3048956818506667",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "NEET 2020 ரத்து — பத்திரிகை செய்தி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "memorial",
@@ -898,7 +906,8 @@ window.DYFI_FEED=[
   "iso": "2020-06-18",
   "img": "assets/images/press/2020-06-18-press-release-kulithalai-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0X1itkLrrZtphvzDCzzqtsc7B7J4a8eiXvX4P2mEmfHqvj7CyF1bPL52MgQMeGmJbl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — சாதி ஆணவப் படுகொலைக்கு உடந்தை என குற்றம் சாட்டப்பட்ட குளித்தலை காவல்துறை அதிகாரிகள் மீது நடவடிக்கை கோரி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "service",
@@ -978,7 +987,8 @@ window.DYFI_FEED=[
   "iso": "2020-04-12",
   "img": "assets/images/press/2020-04-12-press-release-volunteers-food-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02a91ajYpaEPiqVmqehujD7vaTicimxwVuuw67neCMjqVFg87UoJaP75AHcX3K6QRxl",
-  "page": "press.html"
+  "page": "press.html",
+  "body": "பத்திரிகை செய்தி — தன்னார்வலர்கள் உணவு வழங்கல் மிரட்டலுக்கு கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "culture",

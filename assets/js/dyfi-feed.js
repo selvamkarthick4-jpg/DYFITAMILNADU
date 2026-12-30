@@ -29,7 +29,7 @@ function openPress(p){
   document.getElementById("pressModalDate").textContent=p.date+" · "+p.label;
   document.getElementById("pressModalTitle").textContent=p.title;
   var im=document.getElementById("pressModalImg"); im.src=p.img; im.alt=p.title;
-  document.getElementById("pressModalText").innerHTML="<p><strong>"+esc(p.date)+"</strong></p><p>"+esc(p.text||p.title)+"</p><p>DYFI தமிழ் மாநிலக் குழுவின் பத்திரிக்கை செய்தி.</p>";
+  document.getElementById("pressModalText").innerHTML="<p><strong>"+esc(p.date)+"</strong></p><p>"+esc(p.body||p.text||p.title)+"</p><p>DYFI தமிழ் மாநிலக் குழுவின் பத்திரிக்கை செய்தி.</p>";
   document.getElementById("pressModalLinks").innerHTML=(p.fb?'<a href="'+esc(p.fb)+'" target="_blank" rel="noopener">Facebook பதிவு</a> · ':'')+'<a href="press.html">எல்லா பத்திரிக்கை செய்திகளும்</a>';
   modal.hidden=false; document.body.style.overflow="hidden";
 }
