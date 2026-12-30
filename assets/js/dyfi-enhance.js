@@ -24,8 +24,8 @@
     "DYFI-யில் இணைய": "Join DYFI", "இணைந்திடுங்கள்": "Join Us",
     "அனைவருக்கும் கல்வி.": "Education for All.", "அனைவருக்கும் வேலை.": "Employment for All.",
     "அனைவருக்கும் சுகாதாரம்.": "Healthcare for All.",
-    "தமிழ்நாடு முழுவதும் — 41 மாவட்ட அலகுகள்": "Across Tamil Nadu — 41 District Units",
-    "மாவட்ட அலகுகள்": "District Units", "விரைவில்": "Coming Soon",
+    "தமிழ்நாடு முழுவதும் — 41 மாவட்டக்குழுக்கள்": "Across Tamil Nadu — 41 District Units",
+    "மாவட்டக்குழுக்கள்": "District Units", "விரைவில்": "Coming Soon",
     "இணையதளத்தில் தேடுக": "Search the Website"
   };
   var lang = store.get("dyfi-lang") === "en" ? "en" : "ta";
@@ -88,7 +88,7 @@
     { t: "முகப்பு Home", d: "DYFI Tamil Nadu முகப்பு பக்கம்", u: "index.html", k: "home main" },
     { t: "அறிமுகம் About", d: "அமைப்பு பற்றி", u: "about.html", k: "about history" },
     { t: "நிர்வாகிகள் Leaders", d: "மாநில நிர்வாகிகள்", u: "team.html", k: "leaders team president secretary" },
-    { t: "மாவட்டங்கள் Districts", d: "41 மாவட்ட அலகுகள்", u: "districts.html", k: "district units 41" },
+    { t: "மாவட்டங்கள் Districts", d: "41 மாவட்டக்குழுக்கள்", u: "districts.html", k: "district units 41" },
     { t: "பணிகள் Activities", d: "போராட்டங்கள் இயக்கங்கள் மாநாடுகள் சேவை", u: "activities.html", k: "protest movement conference service" },
     { t: "போராட்டங்கள் Protests", d: "உள்ளூர் வேலைவாய்ப்பு மாநில தேசிய ஏகாதிபத்திய எதிர்ப்பு", u: "activities.html#protests", k: "protest struggle" },
     { t: "இயக்கங்கள் Movements", d: "இயக்கங்கள் மற்றும் பிரச்சாரங்கள்", u: "activities.html#movements", k: "campaign movement" },
@@ -111,7 +111,7 @@
     { t: "வேலைவாய்ப்பு Employment", d: "வேலை உரிமை", u: "employment.html", k: "employment jobs" },
     { t: "விளையாட்டு Sports Club", d: "விளையாட்டு நிகழ்வுகள்", u: "sports-club.html", k: "sports" }
   ].concat(DISTRICTS.map(function (d, i) {
-    return { t: d[0] + " " + d[1], d: "மாவட்ட அலகு " + ("0" + (i + 1)).slice(-2) + " · District unit", u: "districts.html#d" + (i + 1), k: "district " + d[1].toLowerCase() };
+    return { t: d[0] + " " + d[1], d: "மாவட்டக்குழு " + ("0" + (i + 1)).slice(-2) + " · District unit", u: "districts.html#d" + (i + 1), k: "district " + d[1].toLowerCase() };
   }));
   function initSearch() {
     var input = document.getElementById("siteSearch");
@@ -164,13 +164,13 @@
         c.hidden = !hit; if (hit) shown++;
       });
       var n = document.getElementById("districtCardCount");
-      if (n) n.textContent = shown + " / 41 மாவட்ட அலகுகள்";
+      if (n) n.textContent = shown + " / 41 மாவட்டக்குழுக்கள்";
     });
     var modal = document.getElementById("districtModal");
     function open(card) {
       if (!modal) return;
       document.getElementById("dmTitle").textContent = card.dataset.district + " · " + card.dataset.en;
-      document.getElementById("dmCode").textContent = card.dataset.code + " · மாவட்ட அலகு";
+      document.getElementById("dmCode").textContent = card.dataset.code + " · மாவட்டக்குழு";
       var L = leaderFor(card.dataset.district);
       var dp = document.getElementById("dmPresident"); if (dp) dp.textContent = person(L.president);
       var ds = document.getElementById("dmSecretary"); if (ds) ds.textContent = person(L.secretary);
