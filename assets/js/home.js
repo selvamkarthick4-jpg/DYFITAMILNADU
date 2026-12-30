@@ -34,7 +34,7 @@
       fr.appendChild(b);
     } else {
       fr.className += " vg-ph";
-      fr.innerHTML = "<i class=\"fab fa-youtube\" aria-hidden=\"true\"></i><b>YouTube வீடியோ " + (n + 1) + " - இணைப்பு சேர்க்கப்பட வேண்டும்</b><code>assets/js/videos-data.js → DYFI_INSPIRATION_VIDEOS[" + n + "].url</code>";
+      fr.innerHTML = "<svg class=\"dyfi-social-icon dyfi-social-youtube\" viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"2.5\" y=\"5.5\" width=\"19\" height=\"13\" rx=\"4\" fill=\"#FF0000\"/><path fill=\"#fff\" d=\"M10 9.2v5.6L15 12z\"/></svg><b>YouTube வீடியோ " + (n + 1) + " - இணைப்பு சேர்க்கப்பட வேண்டும்</b><code>assets/js/videos-data.js → DYFI_INSPIRATION_VIDEOS[" + n + "].url</code>";
     }
     box.appendChild(fr); box.appendChild(cap); vg.appendChild(box);
   });

@@ -37,3 +37,13 @@ details{margin:10px 0}summary{cursor:pointer;font-weight:750}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
 .tabs .tab{flex:1 1 auto;padding:12px 10px}
 .tabs .tab.active{background:linear-gradient(135deg,var(--red),var(--red-d));color:#fff}
+
+/* Inline SVG social icons (no FontAwesome dependency) */
+.dyfi-social-icon{width:24px;height:24px;min-width:24px;display:inline-block;vertical-align:middle;flex:none;background:#fff;border-radius:50%;padding:2px;box-sizing:border-box;box-shadow:0 1px 5px rgba(0,0,0,.22)}
+.dyfi-social-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;padding:14px;margin:18px auto;max-width:1220px;background:linear-gradient(135deg,#7f0418,#d90429);border:1px solid rgba(245,179,1,.55);border-radius:22px;color:#fff;box-shadow:0 16px 40px rgba(74,2,16,.28)}
+.dyfi-social-bar>span{font-weight:800;color:#ffd166}
+.dyfi-social-bar a{display:inline-flex;gap:8px;align-items:center;min-height:48px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);color:#fff!important;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:700}
+.dyfi-social-bar a:hover{background:#f5b301;color:#4a0210!important}
+.soc a,.side-soc a,.mg-sh,.pp-a.wa{display:inline-flex;align-items:center;justify-content:center}
+.soc .dyfi-social-icon,.side-soc .dyfi-social-icon{width:28px;height:28px}
+@media(max-width:640px){.dyfi-social-bar{margin-inline:12px;padding:12px 10px;gap:8px}.dyfi-social-bar>span{width:100%;text-align:center}.dyfi-social-bar a{min-width:48px;justify-content:center;padding:11px 12px}.dyfi-social-bar a b{display:none}}

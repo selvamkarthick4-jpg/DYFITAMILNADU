@@ -19,7 +19,7 @@
   function act(icon, label, href, cls) {
     var a = el("a", "pp-a " + cls); a.href = href; a.title = label; a.setAttribute("aria-label", label);
     if (cls === "wa") { a.target = "_blank"; a.rel = "noopener"; }
-    a.innerHTML = '<i class="' + icon + '" aria-hidden="true"></i>'; return a;
+    a.innerHTML = icon.indexOf("<svg")===0 ? icon : '<i class="' + icon + '" aria-hidden="true"></i>'; return a;
   }
   function person(r, big) {
     var w = el("div", "pp"), av = el("span", "pp-av" + (big ? " big" : "")), b = el("div", "pp-b");
@@ -27,7 +27,7 @@
     b.appendChild(el("div", "pp-n" + (r.name ? "" : " pend"), r.name || P)); b.appendChild(el("div", "pp-r", r.role));
     if (ok(r.phone)) {
       var c = el("div", "pp-c"), n = el("a", "pp-t", r.phone); n.href = tel(r.phone);
-      c.appendChild(n); c.appendChild(act("fa-solid fa-phone", "அழைக்க " + r.phone, tel(r.phone), "call")); c.appendChild(act("fa-brands fa-whatsapp", "WhatsApp " + r.phone, wa(r.phone), "wa")); b.appendChild(c);
+      c.appendChild(n); c.appendChild(act("fa-solid fa-phone", "அழைக்க " + r.phone, tel(r.phone), "call")); c.appendChild(act('<svg class="dyfi-social-icon dyfi-social-whatsapp" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="#25D366" d="M12 2.8a9.2 9.2 0 0 0-7.9 13.9L2.8 21.2l4.6-1.2A9.2 9.2 0 1 0 12 2.8zm5.2 13.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></svg>', "WhatsApp " + r.phone, wa(r.phone), "wa")); b.appendChild(c);
     }
     w.appendChild(av); w.appendChild(b); return w;
   }
