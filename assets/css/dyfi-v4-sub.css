@@ -3,3 +3,45 @@
 :focus-visible{outline:3px solid #c8102e;outline-offset:2px}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* நிர்வாகிகள் (team.html) alignment: state cards grid + district rows */
+body#team .dyfi-leader-controls{display:none}
+body#team .dyfi-leader-slider{padding:18px}
+body#team .dyfi-leader-track{display:grid;grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;overflow:visible;align-items:stretch;padding:0}
+body#team #stExec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:stretch}
+body#team .pc{display:flex;height:100%;min-width:0}
+body#team .pc .pp{display:flex;flex-direction:column;align-items:stretch;gap:0;width:100%;height:100%;padding:14px}
+body#team .pc .pp-av{width:100%!important;height:auto!important;aspect-ratio:4/5;border-radius:14px;flex:none}
+body#team .pc .pp-av img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
+body#team .pc .pp-b{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding-top:12px;flex:1;min-width:0}
+body#team .pc .pp-n{line-height:1.35;overflow-wrap:anywhere}
+body#team .pc .pp-r{margin-top:2px}
+body#team .pc .pp-mini{margin:8px 0 0;font-size:.85rem;line-height:1.55;color:var(--muted,#666)}
+body#team .pc .pp-c{margin-top:auto;padding-top:12px;flex-wrap:nowrap;gap:8px}
+body#team .pp-t{white-space:nowrap;font-variant-numeric:tabular-nums}
+body#team .pp-a{flex:none;width:38px;height:38px}
+body#team .dgrid2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+body#team .dcx{display:flex;flex-direction:column;height:100%;min-width:0}
+body#team .dcx h3{min-height:52px}
+body#team .dcx .pp{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;gap:14px;flex:1;padding:14px 16px;min-height:104px}
+body#team .dcx .pp-av{width:52px;height:52px}
+body#team .dcx .pp-b{min-width:0}
+body#team .dcx .pp-n{line-height:1.35;overflow-wrap:anywhere}
+body#team .dcx .pp-r{margin-top:1px}
+body#team .dcx .pp-c{margin-top:8px;flex-wrap:nowrap;gap:8px}
+body#team .lstats{align-items:stretch}
+body#team .lstats>div{display:flex;flex-direction:column;justify-content:center;height:100%}
+@media(max-width:1200px){body#team .dgrid2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:1024px){body#team .dyfi-leader-track,body#team #stExec{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+  body#team .dyfi-leader-slider{padding:12px}
+  body#team .dyfi-leader-track,body#team #stExec{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  body#team .pc .pp{padding:10px}
+  body#team .pc .pp-n{font-size:.98rem}
+  body#team .pc .pp-mini{display:none}
+  body#team .pc .pp-c{gap:6px}
+  body#team .pp-a{width:34px;height:34px}
+  body#team .dgrid2{grid-template-columns:minmax(0,1fr);gap:12px}
+  body#team .dcx .pp{min-height:96px;padding:12px 14px}
+}
+@media(max-width:380px){body#team .dyfi-leader-track,body#team #stExec{grid-template-columns:minmax(0,1fr)}}
