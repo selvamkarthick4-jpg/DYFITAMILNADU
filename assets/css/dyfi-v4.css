@@ -637,3 +637,134 @@ details.about-full,.gallery figure,.chips li{
 .modal-card{max-width:520px;width:100%;padding:32px;border-radius:28px;background:rgba(255,255,255,.85);border:1px solid rgba(255,255,255,.8);box-shadow:var(--neo-shadow);-webkit-backdrop-filter:blur(16px) saturate(165%);backdrop-filter:blur(16px) saturate(165%)}
 .modal-card h2{margin:6px 0 14px}.modal-card p{color:var(--muted);font-weight:700}
 .modal-close{float:right;appearance:none;cursor:pointer;font:inherit;font-weight:900;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.6);box-shadow:var(--neo-shadow-sm)}
+
+/* ============================================================
+   v5 design polish — richer DYFI red/gold/dark, hierarchy,
+   spacing, refined glass+neo. No content change.
+   ============================================================ */
+:root{
+  --red:#d90429; --red-dark:#7f0418; --red-deep:#4a0210;
+  --gold:#f5b301; --gold-soft:#ffd166; --ink:#170a0e; --dark:#12060a;
+  --paper:#fffaf5; --muted:#5d4a4d; --line:#ecd9d2; --cream:#f7eadf;
+  --max:1220px; --radius:22px;
+  --neo-bg:#f1ece9; --neo-bg-warm:#f6ede4;
+  --neo-shadow:10px 10px 22px rgba(122,74,62,.20),-10px -10px 22px rgba(255,255,255,.95);
+  --neo-shadow-sm:6px 6px 14px rgba(122,74,62,.18),-6px -6px 14px rgba(255,255,255,.95);
+  --neo-inset:inset 5px 5px 11px rgba(122,74,62,.20),inset -5px -5px 11px rgba(255,255,255,.95);
+  --glass-dark:rgba(42,3,13,.52);
+}
+body{font-size:17.5px;line-height:1.72;letter-spacing:.002em}
+::selection{background:var(--gold);color:var(--red-deep)}
+.wrap{padding:0 24px}
+h1,h2,h3{letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.4rem);margin-bottom:18px}
+h2::after{content:"";display:block;width:72px;height:5px;border-radius:99px;margin-top:16px;
+  background:linear-gradient(90deg,var(--red),var(--gold))}
+.campaign h2::after,.vision h2::after,.app-band h2::after,.join-cta h2::after,.cf-panel h2::after{margin-left:0}
+.join-cta h2::after{margin-inline:auto}
+.eyebrow{color:var(--red);display:inline-flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--red),var(--gold))}
+.section{padding:96px 0}
+.sub{font-size:1.06rem}
+
+/* Nav: deeper glass, gold underline hover */
+header.site{background:rgba(255,250,245,.78);border-bottom:1px solid rgba(217,4,41,.28);
+  box-shadow:0 12px 36px rgba(74,2,16,.16)}
+header.site::after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--red-deep),var(--red) 45%,var(--gold))}
+.bar{gap:20px;padding-top:12px;padding-bottom:12px}
+.brand img{width:50px;height:50px}
+.brand b{font-size:1.12rem;color:var(--red-deep)}
+nav.main{gap:6px}
+nav.main a{padding:8px 12px;border-radius:999px;position:relative;transition:color .18s,background .18s}
+nav.main a:hover{color:var(--red);background:rgba(245,179,1,.14)}
+nav.main a.cta{background:linear-gradient(145deg,#e80a30,#a30320);color:#fff;padding:10px 20px;
+  box-shadow:0 10px 24px rgba(217,4,41,.38)}
+nav.main a.cta:hover{background:linear-gradient(145deg,#f01238,#b30424);color:#fff}
+.tool-btn:hover{background:linear-gradient(145deg,#e80a30,#a30320)}
+
+/* Hero: richer shade, gold accents */
+.hero{background:var(--red-deep)}
+.hero-shade{background:
+  linear-gradient(100deg,rgba(42,2,11,.72) 0%,rgba(127,4,24,.44) 55%,rgba(217,4,41,.16) 100%),
+  linear-gradient(0deg,rgba(18,2,7,.55),transparent 48%)}
+.hero-panel{border-radius:34px;border:1px solid rgba(255,209,102,.38);
+  box-shadow:0 28px 64px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.32)}
+.kicker{color:var(--gold-soft);border-color:rgba(245,179,1,.55);background:rgba(74,2,16,.38)}
+.slide h1{text-shadow:0 6px 34px rgba(0,0,0,.42)}
+.progress span{background:linear-gradient(90deg,var(--gold),#fff)}
+.arrow{border-color:rgba(255,209,102,.8)}
+.arrow:hover{background:var(--gold);color:var(--red-deep)}
+.btn{padding:14px 30px;letter-spacing:.01em}
+.btn.red{background:linear-gradient(145deg,#e80a30,#a30320)}
+.btn.white{color:var(--red-dark)}
+
+/* Dark bands: gold-tinted glass */
+.numbers{background:linear-gradient(110deg,rgba(18,3,8,.88),rgba(127,4,24,.72)),
+  url(../images/anti-drug/anti-drug-hero.webp) center 30%/cover no-repeat;padding:68px 0}
+.counter{border:1px solid rgba(255,209,102,.34);border-radius:26px}
+.counter b{color:#fff}
+.counter b::after{content:"";display:block;width:44px;height:4px;border-radius:99px;margin-top:12px;
+  background:linear-gradient(90deg,var(--red),var(--gold))}
+.counter span{color:#ffe7c2}
+.vision{background:radial-gradient(760px 520px at 108% 8%,rgba(217,4,41,.46),transparent 62%),
+  radial-gradient(640px 460px at -8% 96%,rgba(245,179,1,.24),transparent 62%),
+  linear-gradient(150deg,#1e0810,#320714 60%,#14050a);padding:120px 0}
+.vision-statement{border-left-color:var(--gold)}
+.story-line:nth-child(2){color:var(--red)}
+.campaign,.app-hero,.campaign-feature{background:linear-gradient(115deg,rgba(74,2,16,.90),rgba(217,4,41,.66)),
+  url(../images/p1.webp) center/cover no-repeat}
+.app-band{background:linear-gradient(115deg,rgba(163,3,32,.88),rgba(74,2,16,.84)),
+  url(../images/p3.webp) center/cover no-repeat;padding:100px 0}
+.app-box,.cf-panel{border-color:rgba(255,209,102,.36)}
+.big-stat b,.cf-stat b{color:var(--gold-soft)}
+.date-block{background:linear-gradient(150deg,rgba(232,10,48,.86),rgba(127,4,24,.86));border-color:rgba(255,209,102,.4)}
+
+/* Cards: warm neo, hover lift, gold top accent on hover */
+.card,.leader,.activity,.press-row,.supporter,.photo-slot,.district-card,.video-card,.press-card,.search-hit{
+  transition:transform .22s ease,box-shadow .22s ease}
+.card:hover,.leader:hover,.activity:hover,.district-card:hover,.video-card:hover,.press-card:hover,.search-hit:hover{
+  transform:translateY(-5px);
+  box-shadow:14px 16px 30px rgba(122,74,62,.24),-10px -10px 22px rgba(255,255,255,.95)}
+.card .num,.leader .num,.activity .num,.supporter .num,.districts li span{
+  background:linear-gradient(145deg,rgba(217,4,41,.14),rgba(245,179,1,.20));color:var(--red-dark)}
+.chips li:hover{box-shadow:var(--neo-inset)}
+.chips li::before{color:var(--red)}
+.districts li:hover{transform:translateY(-3px)}
+.social-rows a:hover{border-color:rgba(245,179,1,.7);color:var(--red-dark)}
+.act-chip.is-active{background:linear-gradient(145deg,#e80a30,#a30320)}
+.act-subchip.is-active{background:linear-gradient(145deg,#8f041c,#5c0212)}
+.act-subhead span,.act-chip span,.act-subchip span{color:var(--red-dark)}
+.gallery figure{padding:14px}
+.gallery figcaption{border-color:rgba(245,179,1,.45)}
+
+/* Forms */
+form.join label{color:var(--red-deep)}
+.search-box:focus,.search-row input:focus{outline:3px solid rgba(245,179,1,.65)}
+
+/* Footer: dark + gold */
+footer.site{background:radial-gradient(700px 440px at 106% 0%,rgba(217,4,41,.38),transparent 62%),
+  radial-gradient(560px 380px at -6% 100%,rgba(245,179,1,.16),transparent 62%),
+  linear-gradient(160deg,#200a11,#100408);padding:84px 0 0}
+footer.site h3{color:var(--gold-soft)}
+footer.site a{color:#ffc2cd}
+footer.site a:hover{color:var(--gold-soft);text-decoration:none}
+.foot-grid>div{border-color:rgba(255,209,102,.22)}
+.foot-bottom{border-top-color:rgba(255,209,102,.22);color:#d9beb4}
+
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .wrap{padding:0 18px}
+  .section{padding:64px 0}
+  .hero-inner{padding-top:44px;padding-bottom:44px}
+  .hero-panel{border-radius:26px}
+  nav.main a{padding:12px 14px;width:100%}
+  nav.main a.cta{text-align:center}
+  .btns .btn{flex:1;text-align:center}
+  .counter{padding:20px 18px}
+  .numbers-grid{gap:16px}
+  .foot-grid{gap:18px}
+  h2::after{width:56px}
+}
+@media (prefers-reduced-motion:reduce){
+  .card:hover,.leader:hover,.activity:hover,.district-card:hover{transform:none}
+}

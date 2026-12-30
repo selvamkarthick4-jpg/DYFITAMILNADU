@@ -45,3 +45,10 @@ body#team .lstats>div{display:flex;flex-direction:column;justify-content:center;
   body#team .dcx .pp{min-height:96px;padding:12px 14px}
 }
 @media(max-width:380px){body#team .dyfi-leader-track,body#team #stExec{grid-template-columns:minmax(0,1fr)}}
+
+/* v5 polish for sub-pages */
+::selection{background:#f5b301;color:#4a0210}
+:focus-visible{outline-color:#d90429}
+body{letter-spacing:.002em}
+h1,h2,h3{text-wrap:balance}
+a:hover{color:#d90429}
