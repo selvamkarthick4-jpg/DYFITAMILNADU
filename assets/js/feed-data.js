@@ -1,4 +1,4 @@
-/* Facebook collected feed — auto-generated from activities.html/press.html. Regenerate after collection runs. Press items carry body text for onsite reading. */
+/* Facebook collected feed — classified into 9 DYFI sections (sub/subLabel). Regenerate after collection runs. */
 window.DYFI_FEED=[
  {
   "cat": "service",
@@ -8,7 +8,9 @@ window.DYFI_FEED=[
   "iso": "2026-12-29",
   "img": "assets/images/activities/service/2026-12-29-karur-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0uLjg3aWPBDj9pwexv4kgXiHbPQpGRvNEDEsLg8XZotNJFwTBS1UFEwSJTUiRfiyjl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "protests",
@@ -18,7 +20,9 @@ window.DYFI_FEED=[
   "iso": "2026-12-28",
   "img": "assets/images/activities/protests/2026-12-28-cuba-solidarity-press-poster-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1639724791521916",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
   "cat": "press",
@@ -71,7 +75,9 @@ window.DYFI_FEED=[
   "iso": "2026-11-09",
   "img": "assets/images/activities/service/2026-11-09-tiruppur-avinashi-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid034ApcYfZSsFx1ma7agtTU2nmZjXtz2H7gzvcJebYqGq7Nj51yLDEikgkMPs1m4JoTl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "press",
@@ -114,7 +120,9 @@ window.DYFI_FEED=[
   "iso": "2026-10-06",
   "img": "assets/images/activities/protests/2026-10-06-dyfi-sfi-perani-poster-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1545979764229753",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "movements",
@@ -124,7 +132,9 @@ window.DYFI_FEED=[
   "iso": "2026-09-02",
   "img": "assets/images/activities/campaigns/2026-09-02-villupuram-neet-protest-rally-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1508746837953046&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -134,7 +144,9 @@ window.DYFI_FEED=[
   "iso": "2026-07-26",
   "img": "assets/images/activities/protests/2026-07-26-chennai-egmore-road-roko-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1474384714722592&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -144,7 +156,9 @@ window.DYFI_FEED=[
   "iso": "2026-03-15",
   "img": "assets/images/activities/protests/2026-03-15-kumbakonam-iran-lpg-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1357960963031635&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
   "cat": "protests",
@@ -154,7 +168,9 @@ window.DYFI_FEED=[
   "iso": "2026-02-10",
   "img": "assets/images/activities/protests/2026-02-10-tasmac-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1330336632460735&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "culture",
@@ -174,7 +190,9 @@ window.DYFI_FEED=[
   "iso": "2025-12-19",
   "img": "assets/images/activities/protests/2025-12-19-dindigul-waiting-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1287795436714855&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "conferences",
@@ -194,7 +212,9 @@ window.DYFI_FEED=[
   "iso": "2025-10-21",
   "img": "assets/images/activities/service/2025-10-21-nilgiri-gudalur-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02mzpHdx9B6rdUt68yvLa5e1ED7MF4PUvJVhquQXKLoe7RUHQ4Eae2VSuXsFKJLVZQl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "service",
@@ -204,7 +224,9 @@ window.DYFI_FEED=[
   "iso": "2025-10-21",
   "img": "assets/images/activities/service/2025-10-21-dindigul-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0vTwA9LSjaBS4behBYhB9e4gC3S2SxcQQSCY4sASuJhmtuF8135RLQfibfpo1B4FMl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "service",
@@ -214,7 +236,9 @@ window.DYFI_FEED=[
   "iso": "2025-10-21",
   "img": "assets/images/activities/service/2025-10-21-tiruppur-avinashi-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0wfHPfGLivcLiRaZsgngQyuquT6MFbNaWichSnD5AzRd4sCtfuB5unSYoUgCbjqzel",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "press",
@@ -365,7 +389,9 @@ window.DYFI_FEED=[
   "iso": "2025-09-17",
   "img": "assets/images/activities/protests/2025-09-17-mayiladuthurai-honour-killing-protest-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1207951911365875",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "conferences",
@@ -405,7 +431,9 @@ window.DYFI_FEED=[
   "iso": "2025-07-25",
   "img": "assets/images/activities/protests/2025-07-25-chengam-condemnation-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1163170869177313&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "movements",
@@ -415,7 +443,9 @@ window.DYFI_FEED=[
   "iso": "2025-06-21",
   "img": "assets/images/activities/campaigns/2025-06-21-kanyakumari-chennai-anti-drug-bike-campaign-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1136189211875479&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "memorial",
@@ -435,7 +465,9 @@ window.DYFI_FEED=[
   "iso": "2025-06-06",
   "img": "assets/images/activities/protests/2025-06-06-dyfi-sfi-education-fund-siege-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1124436413050759&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -445,7 +477,9 @@ window.DYFI_FEED=[
   "iso": "2025-05-17",
   "img": "assets/images/activities/protests/2025-05-17-theni-anti-drug-bike-rally-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1109138734580527&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -455,7 +489,9 @@ window.DYFI_FEED=[
   "iso": "2025-04-02",
   "img": "assets/images/activities/protests/2025-04-02-palladam-honour-killing-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1074444914716576&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
@@ -465,7 +501,9 @@ window.DYFI_FEED=[
   "iso": "2025-03-10",
   "img": "assets/images/activities/service/2025-03-10-karur-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05ytCJqmrz1xWmmKG9T14dDQZZEnDDFcvEtaSHXZSTKw9PZE9JBwax4oAqihaFoK7l",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
@@ -475,7 +513,9 @@ window.DYFI_FEED=[
   "iso": "2024-12-08",
   "img": "assets/images/activities/service/2024-12-08-villupuram-fengal-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031L2KtqfXxdqJjXbG9XebRSBMwC7nLTakkX6pNxh9fYcCr4xBBKS3M56BfXYKXxGGl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
   "cat": "service",
@@ -485,7 +525,9 @@ window.DYFI_FEED=[
   "iso": "2024-11-03",
   "img": "assets/images/activities/service/2024-11-03-thiruvarur-cleaning-drive-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02bQwptkmzjf1WnkAWyKkMq44Q8BMnbde4SSV7r2MVi6SNQDWi3zNuoARsmrHk2zHZl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -495,7 +537,9 @@ window.DYFI_FEED=[
   "iso": "2024-06-01",
   "img": "assets/images/activities/protests/2024-06-01-mayiladuthurai-iluppur-palestine-human-chain-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=859808369513566&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
   "cat": "service",
@@ -505,7 +549,9 @@ window.DYFI_FEED=[
   "iso": "2024-01-09",
   "img": "assets/images/activities/service/2024-01-09-dindigul-tree-planting-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0E4WBvVLnct5BK3H94vEWp25tryESGYtvjgGcgPyabMAzr8UCPyZoVNdAbpp2mL3Xl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "environment",
+  "subLabel": "சுற்றுச்சூழல் செயல்பாட்டில் DYFI"
  },
  {
   "cat": "memorial",
@@ -595,7 +641,9 @@ window.DYFI_FEED=[
   "iso": "2022-11-17",
   "img": "assets/images/activities/protests/2022-11-17-korukkai-polytechnic-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=501492492011824&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
@@ -605,7 +653,9 @@ window.DYFI_FEED=[
   "iso": "2022-10-25",
   "img": "assets/images/activities/service/2022-10-25-tiruvannamalai-cleaning-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0hp3T8eGLmSNMGC8wKHPZavDG8HaEQP1sCBgLjdKpvrhXyft1XDE8fL8jgGcbFEqml",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
  },
  {
   "cat": "memorial",
@@ -695,7 +745,9 @@ window.DYFI_FEED=[
   "iso": "2022-04-23",
   "img": "assets/images/activities/campaigns/2022-04-23-coimbatore-youth-employment-cycle-campaign-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=4983928021676194&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "movements",
@@ -705,7 +757,9 @@ window.DYFI_FEED=[
   "iso": "2022-04-23",
   "img": "assets/images/activities/campaigns/2022-04-23-theni-velai-kodu-cycle-campaign-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=4984944291574567&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "service",
@@ -715,7 +769,9 @@ window.DYFI_FEED=[
   "iso": "2021-10-18",
   "img": "assets/images/activities/service/2021-10-18-trichy-flood-relief-collector-petition-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=4384841628251506&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
   "cat": "memorial",
@@ -735,7 +791,9 @@ window.DYFI_FEED=[
   "iso": "2021-10-01",
   "img": "assets/images/activities/service/2021-10-01-chengalpattu-blood-donation-day-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0LifsX85sLExbzWMLD4uZ3xAGRhkxfnxBxxpTBgpUy9yHMcPJA9R2y2odQSSsQpX2l",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "memorial",
@@ -755,7 +813,9 @@ window.DYFI_FEED=[
   "iso": "2021-09-28",
   "img": "assets/images/activities/service/2021-09-28-salem-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0koMnD3PaFb6d1opaXcWUvptYT6sYNABcfzDq9tqnFtinsnqG4JnF9GsGFJq6oPLml",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "memorial",
@@ -775,7 +835,9 @@ window.DYFI_FEED=[
   "iso": "2021-09-08",
   "img": "assets/images/activities/service/2021-09-08-vadachennai-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid035p3zvA3pZsjL5Qnnmwad1WnsvTFGcKS5MciS3Mks16KymL1wzxKnKTbSCqD4BUnhl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "memorial",
@@ -795,7 +857,9 @@ window.DYFI_FEED=[
   "iso": "2021-08-18",
   "img": "assets/images/activities/protests/2021-08-18-afghanistan-solidarity-poster-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=4196397150429289",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
   "cat": "conferences",
@@ -815,7 +879,9 @@ window.DYFI_FEED=[
   "iso": "2021-07-31",
   "img": "assets/images/activities/service/2021-07-31-thanjavur-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0q965aC469FF735s6WqeAEPDdSbibJqeKDGB9LF3vkscnKRJ4LqiYqxqvqEBQmLdWl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "protests",
@@ -825,7 +891,9 @@ window.DYFI_FEED=[
   "iso": "2021-07-29",
   "img": "assets/images/activities/protests/2021-07-29-kanchipuram-thiruporur-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=4138512096217795&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
@@ -835,7 +903,9 @@ window.DYFI_FEED=[
   "iso": "2021-07-15",
   "img": "assets/images/activities/service/2021-07-15-iduvai-tree-planting-sankaraiah-100-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid029fAptfWeVtkbBfdpUTh5X7jaQtM3H4H8djagwHgeY2DnobhAampNjfmdZbhYjn6wl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "environment",
+  "subLabel": "சுற்றுச்சூழல் செயல்பாட்டில் DYFI"
  },
  {
   "cat": "service",
@@ -845,7 +915,9 @@ window.DYFI_FEED=[
   "iso": "2021-06-14",
   "img": "assets/images/activities/service/2021-06-14-madurai-blood-donation-memento-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02VbpCB7uirsdSD68ghv3K3bEFYGNU5213dLobq8XMf3LNtjDVBt1RJb4hGg8DvXJKl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "memorial",
@@ -875,7 +947,9 @@ window.DYFI_FEED=[
   "iso": "2020-07-04",
   "img": "assets/images/activities/service/2020-07-04-corona-period-blood-donation-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=3053711368031212",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -917,7 +991,9 @@ window.DYFI_FEED=[
   "iso": "2020-06-14",
   "img": "assets/images/activities/service/2020-06-14-tiruvallur-ashok-memorial-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02hzk9BHL6KEBZCW5cpEUGuE3UjQwf89Rtf4TWfoNJqB52NRg4KmSanmzo3ukMCUqCl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "memorial",
@@ -957,7 +1033,9 @@ window.DYFI_FEED=[
   "iso": "2020-05-05",
   "img": "assets/images/activities/service/2020-05-05-tiruppur-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02KJys9YHPKaVucEqCTKEePPJzZZo2USw23WbWbontb5TnYfxPhksEyGM7e67womMjl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
@@ -967,7 +1045,9 @@ window.DYFI_FEED=[
   "iso": "2020-04-18",
   "img": "assets/images/activities/service/2020-04-18-salem-food-distribution-day18-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Fy8k92XatyNSuwfD9zqxVsowMdGdAyXkum99Ehb2gBJDEvHgY74Sx6xwuz9zZss2l",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
   "cat": "service",
@@ -977,7 +1057,9 @@ window.DYFI_FEED=[
   "iso": "2020-04-12",
   "img": "assets/images/activities/service/2020-04-12-salem-food-distribution-day13-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02g2cv9VdcAmWiWvsU9MKvZWcZemKkfdR46V4KNYNZHXu9z5kG1JsGajFwu2TqMXKbl",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
   "cat": "press",
@@ -1028,6 +1110,8 @@ window.DYFI_FEED=[
   "iso": "2018-12-07",
   "img": "assets/images/activities/protests/2018-12-07-coimbatore-annur-hunger-strike-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1976632422405784&id=100064532328725",
-  "page": "activities.html"
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  }
 ];
