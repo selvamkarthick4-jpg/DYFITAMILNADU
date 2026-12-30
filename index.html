@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" href="assets/images/emblem.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/dyfi-v4.css">
+<link rel="stylesheet" href="assets/css/dyfi-v4.css?v=52">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -83,31 +83,44 @@
   </section>
   <section class="numbers" aria-label="அமைப்பு விபரம்"><div class="wrap">
     <div class="stats-grid" id="statsGrid">
-      <div class="stat-card"><b>5.75 லட்சம்</b><span>உறுப்பினர்கள்</span></div>
       <div class="stat-card"><b>41</b><span>மாவட்டக்குழு</span></div>
       <div class="stat-card"><b>480</b><span>பகுதிக்குழு</span></div>
       <div class="stat-card"><b>1950</b><span>கிளை</span></div>
+      <div class="stat-card"><b>5.75 லட்சம்</b><span>உறுப்பினர்</span></div>
     </div></div></section>
 
-  <section class="section" id="feed"><div class="wrap">
+<section class="section alt" id="events" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · நாட்காட்டி</p><h2 class="reveal">நிகழ்வுகள்</h2><p class="sub reveal">அடுத்து நடைபெறவுள்ள நிகழ்வுகள் தேதி வாரியாக.</p>
+    <div class="press-grid" data-dyfi-posts data-categories="event" data-upcoming="1" data-limit="6">
+      <article class="press-card"><h3>நிகழ்வுகள் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div><div class="feed-grid" data-feed-grid data-cats="conferences,culture" data-limit="6"></div><p class="feed-more"><a class="btn ghost" href="activities.html#conferences">எல்லா நிகழ்வுகளும்</a></p></div></section>
+<section class="section" id="press" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU</p><h2 class="reveal">பத்திரிக்கை செய்தி</h2><p class="sub reveal">மாநிலக் குழுவின் அதிகாரப்பூர்வ பத்திரிக்கை அறிக்கைகள். <a href="press.html">எல்லா அறிக்கைகளும்</a></p>
+    <div class="press-grid" data-dyfi-posts data-categories="press" data-limit="3">
+      <article class="press-card"><h3>பத்திரிக்கை செய்தி விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div><div class="feed-grid" data-feed-grid data-cats="press" data-limit="6"></div><p class="feed-more"><a class="btn ghost" href="press.html">எல்லா பத்திரிக்கை செய்திகளும்</a></p></div></section>
+<section class="section" id="protests"><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · களப்பணி</p><h2 class="reveal">போராட்டங்கள்</h2><p class="sub reveal">முகநூல் பக்கத்திலிருந்து தொகுக்கப்பட்ட போராட்டப் பதிவுகள் — புதியவை முதலில்.</p>
+    <div class="press-grid" data-dyfi-posts data-categories="protest" data-limit="3"></div>
+    <div class="feed-grid" data-feed-grid data-cats="protests" data-limit="6"></div>
+    <p class="feed-more"><a class="btn ghost" href="activities.html#protests">எல்லாப் போராட்டங்களும்</a></p>
+  </div></section>
+<section class="section" id="feed"><div class="wrap">
     <p class="eyebrow reveal">DYFI TAMILNADU · களப்பணி</p>
-    <h2 class="reveal">போராட்டங்கள் · இயக்கங்கள் · சேவைப் பணிகள்</h2>
+    <h2 class="reveal">இயக்கங்கள் · சேவைப் பணிகள் · மாநாடுகள்</h2>
     <p class="sub reveal">முகநூல் பக்கத்திலிருந்து தொகுக்கப்பட்ட இயக்கப் பதிவுகள் — புதியவை முதலில்.</p>
     <div class="act-chips reveal" role="group" aria-label="பணி வகை வடிகட்டி">
       <button class="act-chip is-active" data-feed-filter="all" aria-pressed="true">அனைத்தும்</button>
-      <button class="act-chip" data-feed-filter="protests" aria-pressed="false">போராட்டங்கள்</button>
       <button class="act-chip" data-feed-filter="movements" aria-pressed="false">இயக்கங்கள்</button>
       <button class="act-chip" data-feed-filter="service" aria-pressed="false">சேவைப் பணிகள்</button>
       <button class="act-chip" data-feed-filter="conferences" aria-pressed="false">மாநாடுகள்</button>
       <button class="act-chip" data-feed-filter="memorial" aria-pressed="false">நினைவு / அஞ்சலி</button>
       <button class="act-chip" data-feed-filter="culture" aria-pressed="false">கலாச்சாரம் / விளையாட்டு</button>
-      <button class="act-chip" data-feed-filter="press" aria-pressed="false">பத்திரிக்கை செய்தி</button>
     </div>
     <div class="feed-grid" id="feedGrid"></div>
     <p class="feed-more"><button class="btn red" id="feedMore" type="button">மேலும் பதிவுகள்</button>
     <a class="btn ghost" href="activities.html">எல்லாப் பணிகளும்</a></p>
   </div></section>
-
 <section class="section alt" id="muzakkam" data-dyfi-posts-section><div class="wrap">
     <p class="eyebrow reveal">DYFI TAMILNADU · இதழ்</p><h2 class="reveal">இளைஞர் முழக்கம்</h2><p class="sub reveal">மாநிலக் குழுவின் இதழ் செய்திகள் மற்றும் கட்டுரைகள்.</p>
     <div class="press-grid" data-dyfi-posts data-categories="muzakkam" data-limit="3">
@@ -118,16 +131,8 @@
     <div class="press-grid" data-dyfi-posts data-categories="news,protest,campaign" data-limit="6">
       <article class="press-card"><h3>செய்திகள் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
     </div></div></section>
-<section class="section alt" id="events" data-dyfi-posts-section><div class="wrap">
-    <p class="eyebrow reveal">DYFI TAMILNADU · நாட்காட்டி</p><h2 class="reveal">நிகழ்வுகள்</h2><p class="sub reveal">அடுத்து நடைபெறவுள்ள நிகழ்வுகள் தேதி வாரியாக.</p>
-    <div class="press-grid" data-dyfi-posts data-categories="event" data-upcoming="1" data-limit="6">
-      <article class="press-card"><h3>நிகழ்வுகள் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
-    </div></div></section>
-<section class="section" id="press" data-dyfi-posts-section><div class="wrap">
-    <p class="eyebrow reveal">DYFI TAMILNADU</p><h2 class="reveal">பத்திரிக்கை செய்தி</h2><p class="sub reveal">மாநிலக் குழுவின் அதிகாரப்பூர்வ பத்திரிக்கை அறிக்கைகள். <a href="press.html">எல்லா அறிக்கைகளும்</a></p>
-    <div class="press-grid" data-dyfi-posts data-categories="press" data-limit="3">
-      <article class="press-card"><h3>பத்திரிக்கை செய்தி விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
-    </div></div></section>
+
+  
 
   <section class="campaign-feature" id="anti-drug-campaign"><div class="wrap"><div class="cf-panel">
       <p class="eyebrow light reveal">DYFI TAMILNADU · கையெழுத்து இயக்கம்</p>
@@ -245,13 +250,12 @@
 </footer>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-<script src="assets/js/firebase-config.js"></script>
-<script src="assets/js/stats-data.js"></script>
-<script src="assets/js/feed-data.js"></script>
-<script src="assets/js/dyfi-feed.js"></script>
-<script src="assets/js/dyfi-posts.js"></script>
-<script src="assets/js/dyfi-v4.js"></script>
-<script src="assets/js/dyfi-enhance.js"></script>
-<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
+<script src="assets/js/firebase-config.js?v=52"></script>
+<script src="assets/js/feed-data.js?v=52"></script>
+<script src="assets/js/dyfi-feed.js?v=52"></script>
+<script src="assets/js/dyfi-posts.js?v=52"></script>
+<script src="assets/js/dyfi-v4.js?v=52"></script>
+<script src="assets/js/dyfi-enhance.js?v=52"></script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js?v=52").catch(function(){})})}</script>
 </body>
 </html>
