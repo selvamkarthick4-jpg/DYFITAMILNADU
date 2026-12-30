@@ -138,10 +138,21 @@
   function initDistricts() {
     var grid = document.getElementById("districtCards");
     if (!grid) return;
+    function norm(n) { return String(n || "").replace(/[\s\-–—]/g, ""); }
+    var leaders = {};
+    ((window.DYFI_DATA && window.DYFI_DATA.districts) || []).forEach(function (x) { leaders[norm(x.name)] = x; });
+    function person(p) {
+      if (!p || !p.name) return "விரைவில்";
+      return p.name + (p.phone ? " · " + p.phone : "");
+    }
+    function leaderFor(name) { return leaders[norm(name)] || {}; }
     grid.innerHTML = DISTRICTS.map(function (d, i) {
       var code = ("0" + (i + 1)).slice(-2);
+      var L = leaderFor(d[0]);
       return '<button type="button" class="district-card" id="d' + (i + 1) + '" data-district="' + esc(d[0]) + '" data-en="' + esc(d[1]) + '" data-code="' + code + '">'
-        + "<span>" + code + "</span><b>" + esc(d[0]) + "</b><small>" + esc(d[1]) + "</small></button>";
+        + "<span>" + code + "</span><b>" + esc(d[0]) + "</b><small>" + esc(d[1]) + "</small>"
+        + '<small class="dc-leader">தலைவர்: ' + esc(person(L.president)) + "</small>"
+        + '<small class="dc-leader">செயலாளர்: ' + esc(person(L.secretary)) + "</small></button>";
     }).join("");
     var filter = document.getElementById("districtFilter");
     if (filter) filter.addEventListener("input", function () {
@@ -158,6 +169,9 @@
       if (!modal) return;
       document.getElementById("dmTitle").textContent = card.dataset.district + " · " + card.dataset.en;
       document.getElementById("dmCode").textContent = card.dataset.code + " · மாவட்ட அலகு";
+      var L = leaderFor(card.dataset.district);
+      var dp = document.getElementById("dmPresident"); if (dp) dp.textContent = person(L.president);
+      var ds = document.getElementById("dmSecretary"); if (ds) ds.textContent = person(L.secretary);
       modal.hidden = false;
       document.body.style.overflow = "hidden";
       var close = document.getElementById("dmClose"); if (close) close.focus();
