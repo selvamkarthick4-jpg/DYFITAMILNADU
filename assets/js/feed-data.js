@@ -1,6 +1,42 @@
 /* Facebook collected feed — classified into 9 DYFI sections (sub/subLabel). Regenerate after collection runs. */
 window.DYFI_FEED=[
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்) — நேரலை காணொளி",
+  "date": "30 டிசம்பர் 2026",
+  "iso": "2026-12-30",
+  "img": "assets/images/activities/protests/2026-12-29-cuba-online-seminar-poster-01.webp",
+  "fb": "https://facebook.com/DyfiTamilNadu/videos/1136715659401203/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்) — அறிவிப்பு காணொளி",
+  "date": "30 டிசம்பர் 2026",
+  "iso": "2026-12-30",
+  "img": "assets/images/activities/protests/2026-12-29-cuba-online-seminar-poster-01.webp",
+  "fb": "https://facebook.com/DyfiTamilNadu/videos/2410456129791392/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்)",
+  "date": "29 டிசம்பர் 2026",
+  "iso": "2026-12-29",
+  "img": "assets/images/activities/protests/2026-12-29-cuba-online-seminar-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0vAu3rxLzatGxdPPTFNWf9mJfHFvVR4TvU3KpHnnj4JxaNoqcqaqwZtiH6QPeLVwzl/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனை — இரத்த தான முகாம் (20 தானதாரர்கள்) (13 புகைப்படங்களில் 6)",
@@ -11,6 +47,28 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "Stand With Cuba — கியூபா ஒருமைப்பாடு",
+  "date": "28 டிசம்பர் 2026",
+  "iso": "2026-12-28",
+  "img": "assets/images/activities/protests/2026-12-28-stand-with-cuba-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid025C8AKAvLFErayChBEsBC3ZS77LrtK9pBgqVP9nFak6u7odnDx5j5GA1tQ5y8yotYl/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "விழுப்புரம் விக்கிரவாண்டி நரசிங்கனூர் கிளை — போதைக்கு எதிரான கிரிக்கெட் போட்டி",
+  "date": "28 டிசம்பர் 2026",
+  "iso": "2026-12-28",
+  "img": "assets/images/activities/culture/2026-12-28-vikravandi-narasinganur-anti-drug-cricket-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02GMQrm9bSrPN1z7HF9YawCpiE2xVuptiYCd68FsAgdWM7XKE8YqxQMDrQ77H3Wikql/",
+  "page": "activities.html"
  },
  {
   "cat": "protests",
@@ -34,6 +92,17 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=1639724791521916",
   "page": "press.html",
   "body": "கியூபா ஆதரவு / அமெரிக்க ஏகாதிபத்திய எதிர்ப்பு பத்திரிகை அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "கொடுங்கையூர் 2,100 டன் குப்பை எரியுலைத் திட்டக் கட்டுமானப் பணிகளை உடனடியாக நிறுத்த வேண்டும்! — DYFI வலியுறுத்தல்",
+  "date": "27 டிசம்பர் 2026",
+  "iso": "2026-12-27",
+  "img": "assets/images/press/2026-12-27-press-release-kodungaiyur-waste-incinerator-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02LEVcir6xDhYiTL3adWWdEk7UCQJqpj2m2KAC1XiMAh7mcgxCHAD2zt5EmwDKaU2El/",
+  "page": "press.html",
+  "body": "கொடுங்கையூர் 2,100 டன் குப்பை எரியுலைத் திட்டக் கட்டுமானப் பணிகளை உடனடியாக நிறுத்த வேண்டும்! — DYFI வலியுறுத்தல்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
   "cat": "press",
