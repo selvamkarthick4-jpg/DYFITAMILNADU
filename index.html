@@ -31,20 +31,15 @@
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ மெனு</button>
     <nav class="main" id="mainNav" aria-label="முதன்மை வழிசெலுத்தல்">
       <a href="index.html">முகப்பு</a>
-      <a href="about.html">அறிமுகம்</a>
+      <a href="#feed">பணிகள்</a>
       <a href="team.html">நிர்வாகிகள்</a>
       <a href="districts.html">மாவட்டங்கள்</a>
-      <a href="gallery.html">படத்தொகுப்பு</a>
-      <a href="#services">சேவைகள்</a>
-      <a href="activities.html">பணிகள்</a><a href="districts.html">மாவட்டங்கள்</a><a href="search.html">தேடுக</a>
-      <a href="press.html">செய்திகள்</a>
-      <a href="videos.html">காணொளிகள்</a>
-      <a href="events.html">நிகழ்ச்சிகள்</a>
-      <a href="search.html">தேடுக</a>
-      <a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a>
+      <a href="press.html">பத்திரிக்கை செய்தி</a>
       <a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a>
-      <a href="constitution.html">அமைப்பு சட்டம்</a>
-      <a href="app/">கிளை பதிவு App</a>
+      <a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a>
+      <a href="videos.html">காணொளிகள்</a>
+      <a href="search.html">தேடுக</a>
+      <a href="app/">App</a>
       <a href="contact.html">தொடர்புகொள்ள</a>
       <a class="cta" href="#join">இணைந்திட</a>
     </nav>
@@ -52,8 +47,7 @@
 </header>
 
 <main id="main">
-  <!-- 1. Full-screen hero slider: the three existing slogans -->
-  <section class="hero" id="top" aria-roledescription="carousel" aria-label="எங்கள் முழக்கம்">
+<section class="hero" id="top" aria-roledescription="carousel" aria-label="எங்கள் முழக்கம்">
     <div class="hero-bg" aria-hidden="true"><img src="assets/images/p3.webp" alt="" width="1400" height="1050" loading="eager" fetchpriority="high"></div>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-inner"><div class="hero-panel">
@@ -87,231 +81,75 @@
     </div></div>
     <img class="hero-emblem" src="assets/images/emblem.png" alt="DYFI சின்னம்" width="150" height="150" loading="eager">
   </section>
+  <section class="numbers" aria-label="அமைப்பு விபரம்"><div class="wrap">
+    <div class="stats-grid" id="statsGrid">
+      <div class="stat-card"><b>5.75 லட்சம்</b><span>உறுப்பினர்கள்</span></div>
+      <div class="stat-card"><b>41</b><span>மாவட்டக்குழு</span></div>
+      <div class="stat-card"><b>480</b><span>பகுதிக்குழு</span></div>
+      <div class="stat-card"><b>1950</b><span>கிளை</span></div>
+    </div></div></section>
 
-  <!-- 2. By-the-numbers counters band (only numbers already on the site) -->
-  <section class="numbers" aria-label="அமைப்பு விபரம்">
-    <div class="wrap numbers-grid">
-      <div class="counter reveal"><b data-count="41">41</b><span>மாவட்டக்குழுக்கள்</span></div>
-      <div class="counter reveal"><b data-count="3">3</b><span>எங்கள் முழக்கம்</span></div>
-      <div class="counter reveal"><b data-count="12">12</b><span>புகைப்படங்கள்</span></div>
-      <div class="counter reveal"><b data-count="13">13</b><span>கிளை நிர்வாகிகள்</span></div>
+  <section class="section" id="feed"><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · களப்பணி</p>
+    <h2 class="reveal">போராட்டங்கள் · இயக்கங்கள் · சேவைப் பணிகள்</h2>
+    <p class="sub reveal">முகநூல் பக்கத்திலிருந்து தொகுக்கப்பட்ட இயக்கப் பதிவுகள் — புதியவை முதலில்.</p>
+    <div class="act-chips reveal" role="group" aria-label="பணி வகை வடிகட்டி">
+      <button class="act-chip is-active" data-feed-filter="all" aria-pressed="true">அனைத்தும்</button>
+      <button class="act-chip" data-feed-filter="protests" aria-pressed="false">போராட்டங்கள்</button>
+      <button class="act-chip" data-feed-filter="movements" aria-pressed="false">இயக்கங்கள்</button>
+      <button class="act-chip" data-feed-filter="service" aria-pressed="false">சேவைப் பணிகள்</button>
+      <button class="act-chip" data-feed-filter="conferences" aria-pressed="false">மாநாடுகள்</button>
+      <button class="act-chip" data-feed-filter="memorial" aria-pressed="false">நினைவு / அஞ்சலி</button>
+      <button class="act-chip" data-feed-filter="culture" aria-pressed="false">கலாச்சாரம் / விளையாட்டு</button>
+      <button class="act-chip" data-feed-filter="press" aria-pressed="false">பத்திரிக்கை செய்தி</button>
     </div>
-  </section>
-
-  <!-- 3. Three-column editorial block: the three slogans -->
-  <section id="slogan" class="section">
-    <div class="wrap">
-      <p class="eyebrow reveal">DYFI TAMILNADU</p>
-      <h2 class="reveal">எங்கள் முழக்கம்</h2>
-      <div class="cards editorial">
-        <article class="card"><div class="num">01</div><h3>அனைவருக்கும் கல்வி</h3>
-          <p>இந்தியாவில் இருக்கும் ஒவ்வொரு மாணவனும் கல்வியை இலவசமாக கற்க வேண்டும்.</p></article>
-        <article class="card"><div class="num">02</div><h3>அனைவருக்கும் வேலை</h3>
-          <p>இந்தியாவில் இருக்கும் ஒவ்வொரு இளைஞனும் காண வேலையை தரும் என்கின்ற நம்பிக்கையோடு அரசாங்கம் ஆனது ஒவ்வொரு இளைஞருக்கும் வேலை வாய்ப்பினை அமைத்து தர வேண்டும்</p></article>
-        <article class="card"><div class="num">03</div><h3>அனைவருக்கும் சுகாதாரம்</h3>
-          <p>இந்திய குடிமகன் ஒவ்வொருவருக்கும் இலவசமாக மருத்துவம் என்பது கிடைக்க வேண்டும்.</p></article>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- v4: real repo activities + state leadership -->
-  <section class="section alt" id="activities"><div class="wrap">
-    <p class="eyebrow reveal">DYFI TAMILNADU</p><h2 class="reveal">இயக்கத்தின் செயல்பாடுகள்</h2>
-    <p class="sub reveal">தமிழ்நாடு முழுவதும் DYFI முன்னெடுக்கும் மக்கள் பணிகள் மற்றும் போராட்டங்கள்</p>
-    <div class="activities"><article class="activity reveal"><div class="num">01</div><h3>மக்கள் போராட்டம்</h3><p>மக்களின் உரிமைகளுக்காக களத்தில் நிற்கும் இளைஞர்கள்.</p></article><article class="activity reveal"><div class="num">02</div><h3>இரத்ததான முகாம்</h3><p>உயிர் காக்கும் உன்னதமான சமூக சேவை.</p></article><article class="activity reveal"><div class="num">03</div><h3>கல்வி உரிமை</h3><p>அனைவருக்கும் தரமான கல்வி கிடைக்க குரல் கொடுப்போம்.</p></article><article class="activity reveal"><div class="num">04</div><h3>வேலைவாய்ப்பு</h3><p>இளைஞர்களின் வேலை உரிமைக்கான களப்போராட்டம்.</p></article><article class="activity reveal"><div class="num">05</div><h3>மருத்துவ முகாம்</h3><p>மக்களுக்கான மருத்துவ மற்றும் நலவாழ்வு சேவைகள்.</p></article><article class="activity reveal"><div class="num">06</div><h3>விளையாட்டு நிகழ்வு</h3><p>இளைஞர்களின் விளையாட்டுத் திறனை ஊக்குவிப்போம்.</p></article><article class="activity reveal"><div class="num">07</div><h3>போதை ஒழிப்பு</h3><p>போதை இல்லாத ஆரோக்கியமான சமூகத்தை உருவாக்குவோம்.</p></article><article class="activity reveal"><div class="num">08</div><h3>மாணவர் சந்திப்பு</h3><p>மாணவர்களின் பிரச்சினைகளுக்காக ஒன்றிணைவோம்.</p></article><article class="activity reveal"><div class="num">09</div><h3>மாநாடு</h3><p>இளைஞர்களின் ஒற்றுமையையும் வலிமையையும் வெளிப்படுத்துவோம்.</p></article><article class="activity reveal"><div class="num">10</div><h3>மக்கள் சந்திப்பு</h3><p>மக்களின் கோரிக்கைகளை நேரடியாகக் கேட்டறிவோம்.</p></article><article class="activity reveal"><div class="num">11</div><h3>கலாச்சார நிகழ்வு</h3><p>கலை மற்றும் பண்பாட்டின் வழியே சமூக விழிப்புணர்வு.</p></article><article class="activity reveal"><div class="num">12</div><h3>நினைவேந்தல்</h3><p>சமூக மாற்றத்திற்காகப் போராடிய தலைவர்களை நினைவுகூர்வோம்.</p></article><article class="activity reveal"><div class="num">13</div><h3>சுற்றுச்சூழல் பாதுகாப்பு</h3><p>இயற்கையைப் பாதுகாக்க இளைஞர்களின் பங்களிப்பு.</p></article><article class="activity reveal"><div class="num">14</div><h3>நிவாரணப் பணிகள்</h3><p>பேரிடர் காலங்களில் மக்களுடன் துணை நிற்போம்.</p></article><article class="activity reveal"><div class="num">15</div><h3>இளைஞர் சந்திப்பு</h3><p>புதிய தலைமுறையை சமூகப் பணியில் இணைப்போம்.</p></article></div>
+    <div class="feed-grid" id="feedGrid"></div>
+    <p class="feed-more"><button class="btn red" id="feedMore" type="button">மேலும் பதிவுகள்</button>
+    <a class="btn ghost" href="activities.html">எல்லாப் பணிகளும்</a></p>
   </div></section>
-  <!-- Featured campaign: போதையற்ற தமிழ்நாடு signature drive -->
-  <section class="campaign-feature" id="anti-drug-campaign">
-    <div class="wrap"><div class="cf-panel">
+
+<section class="section alt" id="muzakkam" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · இதழ்</p><h2 class="reveal">இளைஞர் முழக்கம்</h2><p class="sub reveal">மாநிலக் குழுவின் இதழ் செய்திகள் மற்றும் கட்டுரைகள்.</p>
+    <div class="press-grid" data-dyfi-posts data-categories="muzakkam" data-limit="3">
+      <article class="press-card"><h3>இளைஞர் முழக்கம் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div></div></section>
+<section class="section" id="news" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · தினசரி புதுப்பிப்பு</p><h2 class="reveal">செய்திகள்</h2><p class="sub reveal">போராட்டங்கள், அறிக்கைகள், நிகழ்ச்சிகள் தினமும் இங்கு வரும்.</p>
+    <div class="press-grid" data-dyfi-posts data-categories="news,protest,campaign" data-limit="6">
+      <article class="press-card"><h3>செய்திகள் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div></div></section>
+<section class="section alt" id="events" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU · நாட்காட்டி</p><h2 class="reveal">நிகழ்வுகள்</h2><p class="sub reveal">அடுத்து நடைபெறவுள்ள நிகழ்வுகள் தேதி வாரியாக.</p>
+    <div class="press-grid" data-dyfi-posts data-categories="event" data-upcoming="1" data-limit="6">
+      <article class="press-card"><h3>நிகழ்வுகள் விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div></div></section>
+<section class="section" id="press" data-dyfi-posts-section><div class="wrap">
+    <p class="eyebrow reveal">DYFI TAMILNADU</p><h2 class="reveal">பத்திரிக்கை செய்தி</h2><p class="sub reveal">மாநிலக் குழுவின் அதிகாரப்பூர்வ பத்திரிக்கை அறிக்கைகள். <a href="press.html">எல்லா அறிக்கைகளும்</a></p>
+    <div class="press-grid" data-dyfi-posts data-categories="press" data-limit="3">
+      <article class="press-card"><h3>பத்திரிக்கை செய்தி விரைவில்</h3><p>விரைவில் வெளியிடப்படும்.</p></article>
+    </div></div></section>
+
+  <section class="campaign-feature" id="anti-drug-campaign"><div class="wrap"><div class="cf-panel">
       <p class="eyebrow light reveal">DYFI TAMILNADU · கையெழுத்து இயக்கம்</p>
       <h2 class="reveal">போதையற்ற தமிழ்நாடு</h2>
-      <p class="sub light reveal">போதைக்கு எதிரான ஒரு கோடி கையெழுத்து இயக்கம் — பிப்ரவரி 2023 முதல் ஜூலை 2023 வரை தமிழ்நாடு முழுவதும். 12 பிப்ரவரி 2023 அன்று ந. சங்கரய்யா முதல் கையெழுத்திட்டு தொடங்கி வைத்தார்.</p>
-      <div class="cf-stat reveal"><b>1 கோடி</b><span>கையெழுத்துகள்<br>இலக்கு</span></div>
+      <p class="sub light reveal">போதைக்கு எதிரான ஒரு கோடி கையெழுத்து இயக்கம் — பிப்ரவரி 2023 முதல் ஜூலை 2023 வரை. 12 பிப்ரவரி 2023 அன்று ந. சங்கரய்யா முதல் கையெழுத்திட்டு தொடங்கி வைத்தார்.</p>
       <p class="reveal"><a class="btn white" href="anti-drug-signature.html">கையெழுத்து இயக்கம் பக்கம்</a></p>
-    </div></div>
-  </section>
-  <section class="section" id="leaders"><div class="wrap">
+  </div></div></section>
+
+<section class="section" id="leaders"><div class="wrap">
     <p class="eyebrow reveal">தமிழ்நாடு மாநிலக்குழு புகைப்படத் தொகுப்பு</p>
     <h2 class="reveal">மாநில தலைமை</h2>
     <p class="sub reveal">மாநில நிர்வாகிகள் · மாநில செயற்குழு உறுப்பினர்கள் · <a href="team.html">மாவட்ட நிர்வாகிகள் – 41 மாவட்டங்கள்</a></p>
     <div class="leaders"><article class="leader reveal"><div class="num">01</div><img src="assets/images/Map/selva.webp" alt="செல்வராஜ்" loading="eager" width="640" height="657"><h3>செல்வராஜ்</h3><p>மாநில தலைவர்</p><p><a href="tel:+918220554826">82205 54826</a></p></article><article class="leader reveal"><div class="num">02</div><img src="assets/images/Map/karthi.webp" alt="எஸ்.கார்த்திக்" loading="eager" width="640" height="640"><h3>எஸ்.கார்த்திக்</h3><p>மாநில செயலாளர்</p><p><a href="tel:+919597612301">95976 12301</a></p></article><article class="leader reveal"><div class="num">03</div><img src="assets/images/Map/chandru.webp" alt="தீ.சந்துரு" loading="eager" width="640" height="640"><h3>தீ.சந்துரு</h3><p>மாநில பொருளாளர்</p><p><a href="tel:+919884512215">9884512215</a></p></article><article class="leader reveal"><div class="num">04</div><img src="assets/images/Map/abirami.webp" alt="ஆர்.அபிராமி" loading="eager" width="700" height="776"><h3>ஆர்.அபிராமி</h3><p>மாநில துணைத்தலைவர்</p><p><a href="tel:+919444448030">94444 48030</a></p></article><article class="leader reveal"><div class="num">05</div><img src="assets/images/Map/aravind.webp" alt="கோ. அரவிந்தசாமி" loading="eager" width="1236" height="1272"><h3>கோ. அரவிந்தசாமி</h3><p>மாநில செயற்குழு உறுப்பினர்</p><p><a href="tel:+919751413188">97514 13188</a></p></article></div>
     <p style="margin-top:24px"><a class="btn red" href="team.html">நிர்வாகிகள் பக்கம்</a> <a class="btn ghost" href="gallery.html">படத்தொகுப்பைக் காண</a></p>
   </div></section>
-
-  <!-- 4. About split + full about content -->
-  <section class="section alt" id="about">
-    <div class="wrap">
-      <div class="split">
-        <div class="reveal">
-          <p class="eyebrow">எங்களைப் பற்றி</p>
-          <h2>DYFI தமிழ்நாடு</h2>
-          <p><strong>இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு</strong></p>
-          <p>Democratic Youth Federation of India, Tamil Nadu Commission</p>
-          <p class="sub">அனைவருக்கும் கல்வி, அனைவருக்கும் வேலை, அனைவருக்கும் சுகாதாரம் - இளைஞர்களின் இந்த உரிமைகளுக்காகக் களத்தில் நிற்கிறோம்.</p>
-          <p class="sub">இந்திய ஜனநாயக வாலிபர் சங்கத்தின் (Democratic Youth Federation of India) தமிழ் மாநிலக் குழு. அனைவருக்கும் கல்வி, அனைவருக்கும் வேலை, அனைவருக்கும் சுகாதாரம் என்ற முழக்கங்களுடன் இளைஞர்களை அணிதிரட்டுகிறோம்.</p>
-        </div>
-        <figure class="reveal">
-          <img class="rounded" src="assets/images/p3.webp" alt="DYFI தோழர்கள் முழக்கமிடும் பொதுப் பேரணி" loading="eager" width="1400" height="1050">
-          <figcaption>DYFI தோழர்கள் முழக்கமிடும் பொதுப் பேரணி · இயக்கத்தின் பயணம்</figcaption>
-        </figure>
-      </div>
-      <details class="about-full">
-        <summary>மேலும் அறிய — அமைப்பு அறிமுகம்</summary>
-        <p><strong>வேலை, கல்வி, ஜனநாயகம், சமூக நீதி, மதச்சார்பின்மை மற்றும் சமத்துவத்திற்காக செயல்படும் தேசிய இளைஞர் அமைப்பு.</strong></p>
-
-        <h3>1. DYFI என்றால் என்ன?</h3>
-        <p>இந்திய ஜனநாயக வாலிபர் சங்கம் (DYFI) என்பது இந்திய இளைஞர்களின் உரிமைகள், வேலைவாய்ப்பு, கல்வி, சமூக நீதி, மதச்சார்பின்மை, ஜனநாயகம் மற்றும் சமத்துவம் ஆகியவற்றிற்காக செயல்படும் மிகப்பெரிய இளைஞர் அமைப்புகளில் ஒன்றாகும்.</p>
-        <p>இந்தியா முழுவதும் பல மாநிலங்களில் கிளைகளைக் கொண்ட இவ்வமைப்பு, இளைஞர்களை ஒன்றிணைத்து சமூக மாற்றத்திற்காக செயல்படும் நோக்கத்துடன் இயங்குகிறது. DYFI, இந்தியாவின் இடதுசாரி அரசியல் மரபுடன் தொடர்புடைய இளைஞர் அமைப்பாக அறியப்படுகிறது.</p>
-
-        <h3>2. தோற்றம்</h3>
-        <p>DYFI அமைப்பு 1980 ஆம் ஆண்டு நவம்பர் 3 ஆம் தேதி பஞ்சாப் மாநிலம், லூதியானா மாவட்டத்தில் உள்ள ஷஹீத் கர்தார் சிங் சராபா கிராமத்தில் நடைபெற்ற முதல் அகில இந்திய மாநாட்டில் அதிகாரப்பூர்வமாக உருவாக்கப்பட்டது.</p>
-        <p>இந்தியாவின் பல மாநிலங்களில் இயங்கிய பல்வேறு முன்னேற்றவாத இளைஞர் அமைப்புகள் ஒன்றிணைந்து இந்த அமைப்பை உருவாக்கின.</p>
-
-        <h3>3. அமைப்பின் நோக்கம்</h3>
-        <ul>
-          <li>வேலைவாய்ப்பு கிடைக்க போராடுதல்.</li>
-          <li>தரமான கல்வியை உறுதி செய்தல்.</li>
-          <li>சமூக நீதி, சமத்துவம், மதச்சார்பின்மை பாதுகாத்தல்.</li>
-          <li>சாதி, மத, பாலின பாகுபாடுகளுக்கு எதிராக செயல்படுதல்.</li>
-          <li>ஜனநாயக உரிமைகளை பாதுகாத்தல்.</li>
-          <li>அறிவியல் சிந்தனையை ஊக்குவித்தல்.</li>
-          <li>சுற்றுச்சூழல் பாதுகாப்பு இயக்கங்களில் பங்கேற்பது.</li>
-          <li>பேரிடர் காலங்களில் நிவாரணப் பணிகளில் ஈடுபடுதல்.</li>
-          <li>இரத்ததானம், மருத்துவ முகாம்கள், கல்வி உதவி, நூலகங்கள், விளையாட்டு மற்றும் கலாச்சார நிகழ்ச்சிகள் போன்ற சமூகப் பணிகளை முன்னெடுத்தல்.</li>
-        </ul>
-
-        <h3>4. கொள்கைகள்</h3>
-        <ul>
-          <li>ஜனநாயகம்</li><li>மதச்சார்பின்மை</li><li>சமூக நீதி</li><li>சமத்துவம்</li>
-          <li>அறிவியல் மனப்பான்மை</li><li>மனித உரிமைகள்</li><li>தேசிய ஒற்றுமை</li>
-          <li>பெண்கள் சம உரிமை</li><li>இளைஞர் முன்னேற்றம்</li>
-        </ul>
-
-        <h3>5. முக்கிய கோரிக்கைகள்</h3>
-        <ul>
-          <li>அனைவருக்கும் வேலை.</li>
-          <li>இலவச மற்றும் தரமான கல்வி.</li>
-          <li>தனியார்மயத்திற்கு எதிர்ப்பு.</li>
-          <li>அரசு வேலை காலியிடங்களை நிரப்புதல்.</li>
-          <li>இளைஞர்களுக்கான திறன் மேம்பாட்டு திட்டங்கள்.</li>
-          <li>ஊழலுக்கு எதிரான நடவடிக்கைகள்.</li>
-          <li>பெண்கள் மற்றும் குழந்தைகள் பாதுகாப்பு.</li>
-          <li>விவசாயிகள் மற்றும் தொழிலாளர்களின் உரிமைகள் பாதுகாப்பு.</li>
-        </ul>
-
-        <h3>6. அமைப்பு செயல்படும் துறைகள்</h3>
-        <ul>
-          <li>வேலைவாய்ப்பு இயக்கங்கள்</li><li>கல்வி உரிமை இயக்கங்கள்</li>
-          <li>சுற்றுச்சூழல் பாதுகாப்பு</li><li>பேரிடர் நிவாரணப் பணிகள்</li>
-          <li>இரத்ததான முகாம்கள்</li><li>மருத்துவ முகாம்கள்</li>
-          <li>மரக்கன்று நடுதல்</li><li>விளையாட்டு போட்டிகள்</li>
-          <li>கலாச்சார நிகழ்ச்சிகள்</li><li>சமூக விழிப்புணர்வு பிரச்சாரங்கள்</li>
-          <li>மனித உரிமை பாதுகாப்பு இயக்கங்கள்</li>
-        </ul>
-
-        <h3>7. அமைப்பு கட்டமைப்பு</h3>
-        <p>DYFI இந்தியா முழுவதும் பல நிலைகளில் செயல்படுகிறது.</p>
-        <ul>
-          <li>அகில இந்திய மையக் குழு</li><li>மாநிலக் குழு</li><li>மாவட்டக் குழு</li>
-          <li>ஒன்றிய / தாலுகா குழு</li><li>நகர மற்றும் ஊராட்சி குழுக்கள்</li><li>கிளைக் குழுக்கள்</li>
-        </ul>
-
-        <h3>8. தமிழ்நாட்டில் DYFI</h3>
-        <p>தமிழ்நாட்டில் DYFI வேலைவாய்ப்பு, கல்வி, சமூக நீதி, சுற்றுச்சூழல் பாதுகாப்பு, இரத்ததானம், பேரிடர் நிவாரணம் போன்ற துறைகளில் செயல்பட்டு வருகிறது.</p>
-        <p>மாநில அளவில் "இளைஞர் முழக்கம்" என்ற இதழையும் வெளியிட்டு வருகிறது.</p>
-
-        <h3>9. அமைப்பின் முழக்கம்</h3>
-        <p><strong>“வேலை – கல்வி – ஜனநாயகம் – சமூக நீதி – மதச்சார்பின்மை – சமத்துவம்”</strong></p>
-        <p>இந்த இலக்குகளை முன்னிறுத்தி இந்திய இளைஞர்களை ஒன்றிணைத்து நாட்டின் முன்னேற்றத்திற்காக செயல்படுவது DYFI அமைப்பின் முக்கிய நோக்கமாகும்.</p>
-
-        <h3>10. DYFI பற்றி சுருக்கமாக</h3>
-        <p>DYFI என்பது இந்திய இளைஞர்களின் உரிமைகள், சமத்துவம், சமூக நீதி மற்றும் ஜனநாயக மதிப்புகளை முன்னிறுத்தும் ஒரு தேசிய இளைஞர் அமைப்பாகும். வேலைவாய்ப்பு, கல்வி, சமூக நலன் மற்றும் மனித உரிமைகள் தொடர்பான பல்வேறு பொதுநல நடவடிக்கைகளில் நாடு முழுவதும் செயல்பட்டு வருகிறது.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- 5. Services as numbered editorial rows -->
-  <section id="services" class="section">
-    <div class="wrap">
-      <p class="eyebrow reveal">DYFI TAMILNADU</p>
-      <h2 class="reveal">சேவைகள்</h2>
-      <p class="sub reveal">இயக்கங்கள் மற்றும் கழகங்கள்:</p>
-      <ul class="chips">
-        <li><a href="blood-donation.html">இரத்ததான கழகம்</a></li><li><a href="cultural-forum.html">பண்பாட்டு கழகம்</a></li>
-        <li><a href="sports-club.html">விளையாட்டு கழகம்</a></li><li><a href="anti-drugs.html">போதைக்கு எதிரான இயக்கங்கள்</a></li>
-        <li>சமத்துவம்</li><li>இளம் அரசியல்</li><li>வாசகர் வட்டம்</li><li>இயக்கங்கள்</li>
-        <li>தொழில் நுட்பம்</li><li>அறிவியல்</li><li>சமுக வலைதளம்</li>
-        <li><a href="ilangarmuzhakkam.html">இளைஞர் முழக்கம்</a></li><li>மக்கள் சேவை</li>
-        <li><a href="certification.html">திறன் மேம்பாட்டு பயிற்சி</a></li><li><a href="employment.html">வேலை வாய்ப்பு</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 7. Numbered card grid: 41 district units -->
-  <section id="districts" class="section">
-    <div class="wrap">
-      <p class="eyebrow reveal">உறுப்பினர் சேர்க்கை விபரம்</p>
-      <h2 class="reveal">தமிழ்நாடு முழுவதும் — 41 மாவட்டக்குழுக்கள்</h2>
-      <p class="sub reveal">மாவட்ட வாரியான உறுப்பினர்கள் விபரம் — உங்கள் மாவட்ட அலகைத் தேடிப் பாருங்கள். உறுப்பினராக இணைய கீழே உள்ள படிவத்தை நிரப்புங்கள்.</p>
-      <div class="search-row reveal">
-        <input type="text" id="districtSearch" placeholder="மாவட்டம் தேடுக… (எ.கா: மதுரை)" aria-label="மாவட்டம் தேடுக">
-      </div>
-      <p class="count-note" id="districtCount">மொத்தம் 41 மாவட்டக்குழுக்கள்</p>
-      <ul class="districts" id="districtList">
-        <li><span>01</span>திருவள்ளூர்</li>
-        <li><span>02</span>வடசென்னை</li>
-        <li><span>03</span>மத்தியசென்னை</li>
-        <li><span>04</span>தென்சென்னை</li>
-        <li><span>05</span>காஞ்சிபுரம்</li>
-        <li><span>06</span>செங்கல்பட்டு</li>
-        <li><span>07</span>ராணிப்பேட்டை</li>
-        <li><span>08</span>வேலூர்-திருப்பத்தூர்</li>
-        <li><span>09</span>விழுப்புரம்</li>
-        <li><span>10</span>கள்ளக்குறிச்சி</li>
-        <li><span>11</span>திருவண்ணாமலை</li>
-        <li><span>12</span>கடலூர்</li>
-        <li><span>13</span>அரியலூர்</li>
-        <li><span>14</span>பெரம்பலூர்</li>
-        <li><span>15</span>திருச்சி மாநகர்</li>
-        <li><span>16</span>திருச்சி புறநகர்</li>
-        <li><span>17</span>தஞ்சாவூர்</li>
-        <li><span>18</span>திருவாரூர்</li>
-        <li><span>19</span>மயிலாடுதுறை</li>
-        <li><span>20</span>நாகப்பட்டினம்</li>
-        <li><span>21</span>புதுக்கோட்டை</li>
-        <li><span>22</span>சிவகங்கை</li>
-        <li><span>23</span>ராமநாதபுரம்</li>
-        <li><span>24</span>மதுரை மாநகர்</li>
-        <li><span>25</span>மதுரை புறநகர்</li>
-        <li><span>26</span>விருதுநகர்</li>
-        <li><span>27</span>திண்டுக்கல்</li>
-        <li><span>28</span>தேனி</li>
-        <li><span>29</span>தென்காசி</li>
-        <li><span>30</span>திருநெல்வேலி</li>
-        <li><span>31</span>தூத்துக்குடி</li>
-        <li><span>32</span>கன்னியாகுமரி</li>
-        <li><span>33</span>கரூர்</li>
-        <li><span>34</span>சேலம்</li>
-        <li><span>35</span>நாமக்கல்</li>
-        <li><span>36</span>ஈரோடு</li>
-        <li><span>37</span>திருப்பூர்</li>
-        <li><span>38</span>கோயம்பத்தூர்</li>
-        <li><span>39</span>நீலகிரி</li>
-        <li><span>40</span>தர்மபுரி</li>
-        <li><span>41</span>கிருஷ்ணகிரி</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 6. Featured campaign split: membership -->
-  <section class="section campaign" id="join">
+<section class="section campaign" id="join">
     <div class="wrap campaign-grid">
       <div class="campaign-copy reveal">
         <p class="eyebrow light">இணைந்திடுங்கள்</p>
         <h2>DYFI-யில் இணைய</h2>
         <p class="sub light">அனைவருக்கும் கல்வி, அனைவருக்கும் வேலை, அனைவருக்கும் சுகாதாரம் - இந்த உரிமைகளுக்கான இயக்கத்தில் இணைய உங்கள் விவரங்களை அனுப்புங்கள்.</p>
-        <div class="big-stat"><b data-count="41">41</b><span>மாவட்டக்குழுக்கள்<br>தமிழ்நாடு முழுவதும்</span></div>
+        <div class="big-stat"><b>5.75 லட்சம்</b><span>உறுப்பினர்கள்<br>தமிழ்நாடு முழுவதும்</span></div>
         <p class="sub light">கூடுதல் விவரங்களுக்கு: <a href="mailto:info@tndyfi.com">info@tndyfi.com</a> · <a href="careers.html">இணைந்திட பக்கம்</a></p>
       </div>
       <div class="campaign-form reveal">
@@ -374,130 +212,12 @@
       </div>
     </div>
   </section>
-
-  <!-- 8. Vision: our inspiration, large statement -->
-  <section class="vision" id="inspiration">
-    <div class="wrap">
-      <p class="eyebrow light reveal">எங்கள் உத்வேகம்</p>
-      <p class="vision-name reveal">பகத்சிங்</p>
-      <p class="vision-en reveal">Bhagat Singh</p>
-      <img class="vision-img reveal" src="assets/images/bhagat.png" alt="பகத் சிங் உருவப்படம்" loading="lazy" width="1122" height="1402">
-      <p class="vision-statement reveal">“வேலை – கல்வி – ஜனநாயகம் – சமூக நீதி – மதச்சார்பின்மை – சமத்துவம்”</p>
-    </div>
-  </section>
-
-  <!-- 9. Scroll-story: big statements -->
-  <section class="story" aria-label="எங்கள் முழக்கம்">
-    <div class="wrap">
-      <p class="story-line reveal">அனைவருக்கும் கல்வி</p>
-      <p class="story-line reveal">அனைவருக்கும் வேலை</p>
-      <p class="story-line reveal">அனைவருக்கும் சுகாதாரம்</p>
-      <p class="story-sub reveal">இளைஞர்களின் இந்த உரிமைகளுக்காகக் களத்தில் நிற்கிறோம்.</p>
-    </div>
-  </section>
-
-  <!-- 10. Moments: photo stories, horizontal scroll cards -->
-  <section id="photos" class="section alt">
-    <div class="wrap">
-      <p class="eyebrow reveal">DYFI TAMILNADU · PHOTO STORIES</p>
-      <h2 class="reveal">இயக்கத்தின் பயணத் தருணங்கள்</h2>
-      <p class="sub reveal">12 புகைப்படங்கள் · பக்கவாட்டில் நகர்த்திப் பார்க்கலாம்<br>01 — 12 ← Swipe / Scroll →</p>
-      <div class="gallery" aria-label="புகைப்படத் தொகுப்பு">
-        <figure><img src="assets/images/p3.webp" alt="DYFI பேரணி" loading="eager" width="1400" height="1050"><figcaption>01 / 12 — DYFI பேரணி · மக்கள் இயக்கத்தின் புகைப்படம். · மக்கள் சந்திப்பு</figcaption></figure>
-        <figure><img src="assets/images/p1.webp" alt="DYFI களப்பணி" loading="lazy" width="720" height="900"><figcaption>02 / 12 — DYFI களப்பணி · இயக்கத்தின் செயல்பாடுகள் தொடர்பான புகைப்படம். · களப்பணி</figcaption></figure>
-        <figure><img src="assets/images/p2.webp" alt="DYFI உறுப்பினர் சந்திப்பு" loading="lazy" width="1400" height="1050"><figcaption>03 / 12 — DYFI உறுப்பினர் சந்திப்பு · இளைஞர் அமைப்பின் செயல்பாடுகள். · அமைப்புப் பணிகள்</figcaption></figure>
-        <figure><img src="assets/images/about.jpg" alt="அமைப்பு அறிமுகப் படம்" loading="lazy" width="4096" height="4096"><figcaption>04 / 12 — அமைப்பு அறிமுகப் படம் · அமைப்பு அறிமுகப் பக்கத்தில் உள்ள படம். · இளைஞர் இயக்கம்</figcaption></figure>
-        <figure><img src="assets/images/about-us.jpg" alt="அமைப்பு படம்" loading="lazy" width="4096" height="4096"><figcaption>05 / 12 — அமைப்பு படம் · தொடர்பு</figcaption></figure>
-        <figure><img src="assets/images/career.jpg" alt="இளைஞர் பங்கேற்பு" loading="lazy" width="4096" height="4096"><figcaption>06 / 12 — இளைஞர் பங்கேற்பு · இளைஞர் முன்னேற்றம்</figcaption></figure>
-        <figure><img src="assets/images/contact-us.jpg" alt="தொடர்பு" loading="lazy" width="4096" height="4096"><figcaption>07 / 12 — தொடர்பு · பகத்சிங்</figcaption></figure>
-        <figure><img src="assets/images/bhagat.png" alt="பகத் சிங் உருவப்படம்" loading="lazy" width="1122" height="1402"><figcaption>08 / 12 — பகத் சிங் உருவப்படம் · திட்டத்தில் உள்ள நினைவுப் படம். · இயக்கச் சின்னம்</figcaption></figure>
-        <figure><img src="assets/images/che.png" alt="சே குவேரா உருவப்படம்" loading="lazy" width="1122" height="1402"><figcaption>09 / 12 — சே குவேரா உருவப்படம் · முகப்புப் பின்னணி வடிவமைப்பில் பயன்படுத்தப்படும் உருவப்படம். · அமைப்பின் அடையாளம்</figcaption></figure>
-        <figure><img src="assets/images/emblem.png" alt="DYFI சின்னம்" loading="eager" width="515" height="322"><figcaption>10 / 12 — DYFI சின்னம் · இயக்கச் சின்னம் · அமைப்பின் அடையாளம் · மக்கள் இயக்கம்</figcaption></figure>
-        <figure><img src="assets/constitution/p01.webp" alt="அமைப்பு சட்ட ஆவணம் – பக்கம் 01" loading="lazy" width="1013" height="1521"><figcaption>11 / 12 — அமைப்பு சட்ட ஆவணம் – பக்கம் 01 · ஒற்றுமை</figcaption></figure>
-        <figure><img src="assets/images/Map/karthi.webp" alt="எஸ்.கார்த்திக்" loading="eager" width="640" height="640"><figcaption>12 / 12 — எஸ்.கார்த்திக் · மாநில செயலாளர்.</figcaption></figure>
-      </div>
-      <p style="margin-top:20px"><a class="btn red" href="gallery.html">படத்தொகுப்பைக் காண</a></p>
-    </div>
-  </section>
-
-  <!-- 11. Videos + events calendar -->
-  <section class="section" id="videos" data-dyfi-posts-section>
-    <div class="wrap">
-      <p class="eyebrow reveal">DYFI TAMILNADU</p>
-      <h2 class="reveal" data-i18n>காணொளிகள்</h2>
-      <p class="sub reveal">இயக்கக் காணொளிகள் — YouTube மற்றும் Facebook-இல் காணலாம். புதிய காணொளிகள் Admin panel வழியாக இங்கேயும் வரும்.</p>
-      <div class="press-grid" data-dyfi-posts data-categories="video" data-limit="6"></div>
-      <div class="video-grid">
-        <article class="video-card reveal"><p class="eyebrow">YouTube</p><h3>DYFI Tamil Nadu YouTube</h3><p>மாநாடுகள், போராட்டங்கள், பிரச்சாரக் காணொளிகள்.</p><p><a class="btn red" href="https://youtube.com/@dyfitamilnadu2231" target="_blank" rel="noopener">▶ YouTube-இல் காண</a></p></article>
-        <article class="video-card reveal"><p class="eyebrow">Facebook</p><h3>DYFI Tamil Nadu Facebook காணொளிகள்</h3><p>தினசரி இயக்கக் காணொளிகள் மற்றும் நேரலைகள்.</p><p><a class="btn red" href="https://www.facebook.com/DyfiTamilNadu/videos" target="_blank" rel="noopener">▶ Facebook-இல் காண</a></p></article>
-        <article class="video-card reveal"><p class="eyebrow">Instagram</p><h3>DYFI Tamil Nadu Reels</h3><p>குறுங்காணொளிகள் மற்றும் இயக்கத் தருணங்கள்.</p><p><a class="btn red" href="https://www.instagram.com/dyfitn" target="_blank" rel="noopener">▶ Instagram-இல் காண</a></p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section alt" id="events" data-dyfi-posts-section>
-    <div class="wrap">
-      <p class="eyebrow reveal">DYFI TAMILNADU · நாட்காட்டி</p>
-      <h2 class="reveal" data-i18n>வரவிருக்கும் நிகழ்ச்சிகள்</h2>
-      <p class="sub reveal">அடுத்து நடைபெறவுள்ள நிகழ்ச்சிகள் இங்கே தேதி வாரியாக வரும்.</p>
-      <div class="press-grid" data-dyfi-posts data-categories="event" data-upcoming="1" data-limit="9">
-        <article class="press-card"><p class="eyebrow">விரைவில்</p><h3>நிகழ்ச்சிகள் விரைவில்</h3><p>புதிய நிகழ்ச்சிகள் அறிவிக்கப்பட்டதும் இங்கே வெளியிடப்படும்.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="section alt" id="social"><div class="wrap"><h2 class="reveal" style="margin-top:56px">சமூக ஊடகப் பதிவுகள்</h2>
-      <p class="sub reveal">Instagram &amp; Facebook</p>
-      <div class="social-rows">
-        <a href="https://www.instagram.com/dyfitn?igsh=MXByY2lyajN2dXg2cg==" target="_blank" rel="noopener"><span>Instagram</span><span>Instagram-இல் காண →</span></a>
-        <a href="https://www.facebook.com/share/1ADzVWckXS/" target="_blank" rel="noopener"><span>Facebook</span><span>Facebook-இல் காண →</span></a>
-        <a href="https://x.com/DyfiNadu" target="_blank" rel="noopener"><span>X</span><span>X-இல் காண →</span></a>
-        <a href="https://youtube.com/@dyfitamilnadu2231?si=nk_zvnuIVfniMyXV" target="_blank" rel="noopener"><span>YouTube</span><span>YouTube-இல் காண →</span></a>
-        <a href="https://t.me/dyfi_tamilnadu" target="_blank" rel="noopener"><span>Telegram</span><span>Telegram-இல் காண →</span></a>
-        <a href="https://whatsapp.com/channel/0029Vb7NRzJIXnlqZtkAds2v" target="_blank" rel="noopener"><span>WhatsApp</span><span>WhatsApp-இல் காண →</span></a>
-      </div></div></section>
-
-  <!-- 12. App CTA band -->
-  <section class="app-band" id="app">
-    <div class="wrap">
-      <p class="eyebrow light reveal">DYFI TAMILNADU</p>
-      <h2 class="reveal">கிளை பதிவு app</h2>
-      <p class="sub light reveal">41 மாவட்டக்குழுகளின் கிளைகளைப் பதிவு செய்யும் அமைப்பு — <strong>dyfitamilnadu.org/app</strong>-இல் உள்ளது. Admin மற்றும் ஒவ்வொரு மாவட்டத் தலைவர் / செயலாளருக்கும் தனி login.</p>
-      <div class="app-box reveal">
-        <h3>ஒவ்வொரு கிளைப் பதிவிலும்</h3>
-        <p class="sub">கிளை எண் · மாவட்டம் · பகுதிக்குழு · கிளை பெயர் · கிளை நடத்திய நாள் — மீண்டும் நடத்தும் போது பழைய குழு வரலாறாகப் பாதுகாக்கப்படும்.</p>
-        <ul class="positions">
-          <li><b>1</b> கிளை தலைவர்</li>
-          <li><b>2</b> கிளை செயலாளர்</li>
-          <li><b>3–4</b> துணைத் தலைவர்கள்</li>
-          <li><b>5–6</b> துணைச் செயலாளர்கள்</li>
-          <li><b>7–12</b> உறுப்பினர்கள்</li>
-          <li><b>13</b> கிளை நடத்திய மாவட்டக்குழு உறுப்பினர்</li>
-        </ul>
-        <p style="margin-top:20px"><a class="btn white" href="app/">கிளை பதிவு app பக்கம்</a></p>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- Latest updates (daily CMS: Firestore posts, admin panel-la podalam) -->
-  <section class="section" id="latest-updates" data-dyfi-posts-section><div class="wrap">
-    <p class="eyebrow reveal">DYFI TAMILNADU · தினசரி புதுப்பிப்பு</p>
-    <h2 class="reveal">சமீபத்திய செய்திகள்</h2>
-    <p class="sub reveal">Latest updates — போராட்டங்கள், அறிக்கைகள், நிகழ்ச்சிகள் தினமும் இங்கு வரும்.</p>
-    <div class="press-grid" data-dyfi-posts data-limit="6">
-      <article class="press-card"><h3>செய்திகள் விரைவில்</h3><p>புதிய அறிக்கைகளும் நிகழ்ச்சிகளும் இங்கு தினமும் சேர்க்கப்படும். <a href="press.html">பத்திரிகை செய்திகள்</a> பக்கத்தையும் பாருங்கள்.</p></article>
-    </div>
+  <section class="app-band" id="app"><div class="wrap">
+    <p class="eyebrow light reveal">DYFI TAMILNADU</p>
+    <h2 class="reveal">மாவட்டக்குழு · பகுதிக்குழு · கிளை பதிவு App</h2>
+    <p class="sub light reveal">41 மாவட்டக்குழுக்களின் பதிவு அமைப்பு — <strong>dyfitamilnadu.org/app</strong>. Admin, மாநில நிர்வாகிகள், மாவட்டத் தலைவர் / செயலாளருக்கு தனி login.</p>
+    <p class="reveal"><a class="btn white" href="app/">App உள்நுழைக</a></p>
   </div></section>
-
-  <!-- 13. Join CTA -->
-  <section class="join-cta" id="join-cta">
-    <div class="wrap">
-      <h2 class="reveal">இணைந்திடுங்கள்</h2>
-      <p class="sub reveal">அனைவருக்கும் | கல்வி | அனைவருக்கும் | வேலை</p>
-      <p class="reveal" style="margin-top:24px"><a class="btn red" href="#join">DYFI-யில் இணைய</a></p>
-    </div>
-  </section>
 </main>
 <footer class="site" id="contact">
   <div class="wrap">
@@ -526,6 +246,9 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script src="assets/js/firebase-config.js"></script>
+<script src="assets/js/stats-data.js"></script>
+<script src="assets/js/feed-data.js"></script>
+<script src="assets/js/dyfi-feed.js"></script>
 <script src="assets/js/dyfi-posts.js"></script>
 <script src="assets/js/dyfi-v4.js"></script>
 <script src="assets/js/dyfi-enhance.js"></script>
