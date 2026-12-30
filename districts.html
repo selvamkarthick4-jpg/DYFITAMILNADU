@@ -37,7 +37,7 @@
 <section class="section"><div class="wrap">
 <p class="eyebrow reveal">DYFI TAMILNADU</p>
 <h1 class="reveal" data-i18n>தமிழ்நாடு முழுவதும் — 41 மாவட்ட அலகுகள்</h1>
-<p class="sub reveal">உங்கள் மாவட்ட அலகைத் தேர்வு செய்து விவரங்களைப் பாருங்கள். நிர்வாகிகள் விவரம் விரைவில் சேர்க்கப்படும்.</p>
+<p class="sub reveal">உங்கள் மாவட்ட அலகைத் தேர்வு செய்து மாவட்டத் தலைவர், செயலாளர் விவரங்களைப் பாருங்கள்.</p>
 <div class="search-row reveal"><input type="search" id="districtFilter" class="search-box" placeholder="மாவட்டம் தேடுக… (எ.கா: மதுரை / Madurai)" aria-label="மாவட்டம் தேடுக" autocomplete="off"></div>
 <p class="count-note" id="districtCardCount">41 / 41 மாவட்ட அலகுகள்</p>
 <div class="district-cards" id="districtCards"></div>
@@ -48,8 +48,8 @@
 <button type="button" class="modal-close" id="dmClose" aria-label="மூடுக">✕</button>
 <p class="eyebrow" id="dmCode">மாவட்ட அலகு</p>
 <h2 id="dmTitle">மாவட்டம்</h2>
-<p><b>மாவட்டத் தலைவர்:</b> விரைவில்</p>
-<p><b>மாவட்டச் செயலாளர்:</b> விரைவில்</p>
+<p><b>மாவட்டத் தலைவர்:</b> <span id="dmPresident">விரைவில்</span></p>
+<p><b>மாவட்டச் செயலாளர்:</b> <span id="dmSecretary">விரைவில்</span></p>
 <p><b>கிளைகள் எண்ணிக்கை:</b> விரைவில்</p>
 <p>இந்த மாவட்டத்தில் DYFI-யில் இணைய விரும்பினால் உறுப்பினர் படிவத்தை நிரப்புங்கள்.</p>
 <p style="margin-top:20px"><a class="btn red" href="index.html#join">DYFI-யில் இணைய</a></p>
@@ -61,6 +61,7 @@
 <div><h3>இணைப்புகள்</h3><p class="foot-links"><a href="index.html">முகப்பு</a><a href="activities.html">பணிகள்</a><a href="districts.html">மாவட்டங்கள்</a><a href="press.html">செய்திகள்</a><a href="search.html">தேடுக</a><a href="anti-drug-signature.html">கையெழுத்து இயக்கம்</a><a href="contact.html">தொடர்புகொள்ள</a></p></div>
 </div><div class="foot-bottom">© <span id="year">2026</span> DYFI TAMILNADU · அனைவருக்கும் கல்வி · அனைவருக்கும் வேலை · அனைவருக்கும் சுகாதாரம்</div></div></footer>
 <script src="assets/js/dyfi-v4.js"></script>
+<script src="assets/js/leaders-data.js"></script>
 <script src="assets/js/dyfi-enhance.js"></script>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})}</script>
 </body></html>
