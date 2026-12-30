@@ -2,10 +2,13 @@
 (function(){
 "use strict";
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-var sg=document.getElementById("statsGrid");
-if(sg&&window.DYFI_STATS)sg.innerHTML=window.DYFI_STATS.map(function(s){
-  return '<div class="stat-card"><b>'+esc(s.value)+'</b><span>'+esc(s.label)+'</span></div>'}).join("");
-var grid=document.getElementById("feedGrid"); if(!grid||!window.DYFI_FEED)return;
+/* Stats are hardcoded in index.html — do not overwrite. */
+if(!window.DYFI_FEED)return;
+document.querySelectorAll("[data-feed-grid]").forEach(function(g){
+  var cats=(g.getAttribute("data-cats")||"").split(","),lim=parseInt(g.getAttribute("data-limit")||"6",10)||6;
+  g.innerHTML=window.DYFI_FEED.filter(function(p){return cats.indexOf(p.cat)>-1}).slice(0,lim).map(card).join("");
+});
+var grid=document.getElementById("feedGrid"); if(!grid)return;
 var shown=12,filter="all";
 function card(p){
   return '<article class="feed-card"><a class="feed-img" href="'+esc(p.page)+'#'+esc(p.cat)+'"><img src="'+esc(p.img)+'" alt="'+esc(p.title)+'" loading="lazy"></a>'
@@ -15,7 +18,7 @@ function card(p){
   +(p.fb?' · <a href="'+esc(p.fb)+'" target="_blank" rel="noopener">Facebook பதிவு</a>':'')+'</p></div></article>';
 }
 function render(){
-  var list=window.DYFI_FEED.filter(function(p){return filter==="all"||p.cat===filter});
+  var list=window.DYFI_FEED.filter(function(p){return filter==="all"?(p.cat!=="protests"&&p.cat!=="press"):p.cat===filter});
   grid.innerHTML=list.slice(0,shown).map(card).join("")||'<p class="sub">பதிவுகள் விரைவில்.</p>';
   var more=document.getElementById("feedMore");
   if(more)more.hidden=list.length<=shown;
