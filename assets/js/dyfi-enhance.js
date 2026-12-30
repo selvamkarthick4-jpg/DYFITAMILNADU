@@ -1,0 +1,229 @@
+/* DYFI website enhancements: Tamil/English toggle, site search, membership
+   form -> Firestore `members`, district cards/modal. Glass+neo pages only.
+   Safe storage: localStorage may throw in some in-app previews. */
+(function () {
+  "use strict";
+  var store = {
+    get: function (k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+  };
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  /* ---------- 5. Tamil / English toggle (nav + headings) ---------- */
+  var I18N = {
+    "முகப்பு": "Home", "அறிமுகம்": "About", "நிர்வாகிகள்": "Leaders",
+    "மாவட்டங்கள்": "Districts", "படத்தொகுப்பு": "Gallery", "சேவைகள்": "Services",
+    "பணிகள்": "Activities", "செய்திகள்": "News", "கையெழுத்து இயக்கம்": "Signature Campaign",
+    "இளைஞர் முழக்கம்": "Ilangar Muzhakkam", "அமைப்பு சட்டம்": "Constitution",
+    "கிளை பதிவு App": "Branch App", "கிளை பதிவு": "Branch Registration",
+    "தொடர்புகொள்ள": "Contact", "இணைந்திட": "Join", "தேடுக": "Search",
+    "காணொளிகள்": "Videos", "நிகழ்ச்சிகள்": "Events",
+    "எங்கள் முழக்கம்": "Our Slogan", "இயக்கத்தின் செயல்பாடுகள்": "Our Activities",
+    "எங்கள் பணிகள்": "Our Work", "பத்திரிகை செய்திகள்": "Press News",
+    "சமீபத்திய செய்திகள்": "Latest News", "வரவிருக்கும் நிகழ்ச்சிகள்": "Upcoming Events",
+    "DYFI-யில் இணைய": "Join DYFI", "இணைந்திடுங்கள்": "Join Us",
+    "அனைவருக்கும் கல்வி.": "Education for All.", "அனைவருக்கும் வேலை.": "Employment for All.",
+    "அனைவருக்கும் சுகாதாரம்.": "Healthcare for All.",
+    "தமிழ்நாடு முழுவதும் — 41 மாவட்ட அலகுகள்": "Across Tamil Nadu — 41 District Units",
+    "மாவட்ட அலகுகள்": "District Units", "விரைவில்": "Coming Soon",
+    "இணையதளத்தில் தேடுக": "Search the Website"
+  };
+  var lang = store.get("dyfi-lang") === "en" ? "en" : "ta";
+  function applyLang(next) {
+    lang = next === "en" ? "en" : "ta";
+    store.set("dyfi-lang", lang);
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      if (!el.dataset.ta) el.dataset.ta = el.textContent.trim();
+      var ta = el.dataset.ta;
+      el.textContent = lang === "en" ? (el.dataset.en || I18N[ta] || ta) : ta;
+    });
+    document.querySelectorAll("nav.main a, .foot-links a").forEach(function (a) {
+      if (!a.dataset.ta) a.dataset.ta = a.textContent.trim();
+      var ta = a.dataset.ta;
+      if (I18N[ta]) a.textContent = lang === "en" ? I18N[ta] : ta;
+    });
+    document.querySelectorAll("h1,h2").forEach(function (h) {
+      if (h.children.length) return;
+      if (!h.dataset.ta) h.dataset.ta = h.textContent.trim();
+      var ta = h.dataset.ta;
+      if (I18N[ta]) h.textContent = lang === "en" ? I18N[ta] : ta;
+    });
+    var btn = document.getElementById("langToggle");
+    if (btn) { btn.textContent = lang === "en" ? "தமிழ்" : "English"; btn.setAttribute("aria-pressed", lang === "en" ? "true" : "false"); }
+  }
+  function injectHeaderTools() {
+    var bar = document.querySelector("header.site .bar");
+    if (!bar || document.getElementById("langToggle")) return;
+    var tools = document.createElement("span");
+    tools.className = "header-tools";
+    tools.innerHTML = '<a class="tool-btn" href="search.html" aria-label="தேடுக / Search">🔍 <span data-i18n>தேடுக</span></a>'
+      + '<button type="button" class="tool-btn" id="langToggle" aria-pressed="false">English</button>';
+    var menuBtn = document.getElementById("menuBtn");
+    if (menuBtn) bar.insertBefore(tools, menuBtn); else bar.appendChild(tools);
+    document.getElementById("langToggle").addEventListener("click", function () {
+      applyLang(lang === "en" ? "ta" : "en");
+    });
+  }
+
+  /* ---------- 4. Site search (pages / categories / districts) ---------- */
+  var DISTRICTS = [
+    ["திருவள்ளூர்", "Tiruvallur"], ["வடசென்னை", "North Chennai"], ["மத்தியசென்னை", "Central Chennai"],
+    ["தென்சென்னை", "South Chennai"], ["காஞ்சிபுரம்", "Kanchipuram"], ["செங்கல்பட்டு", "Chengalpattu"],
+    ["ராணிப்பேட்டை", "Ranipet"], ["வேலூர்-திருப்பத்தூர்", "Vellore-Tirupattur"], ["விழுப்புரம்", "Villupuram"],
+    ["கள்ளக்குறிச்சி", "Kallakurichi"], ["திருவண்ணாமலை", "Tiruvannamalai"], ["கடலூர்", "Cuddalore"],
+    ["அரியலூர்", "Ariyalur"], ["பெரம்பலூர்", "Perambalur"], ["திருச்சி மாநகர்", "Trichy City"],
+    ["திருச்சி புறநகர்", "Trichy Rural"], ["தஞ்சாவூர்", "Thanjavur"], ["திருவாரூர்", "Tiruvarur"],
+    ["மயிலாடுதுறை", "Mayiladuthurai"], ["நாகப்பட்டினம்", "Nagapattinam"], ["புதுக்கோட்டை", "Pudukkottai"],
+    ["சிவகங்கை", "Sivagangai"], ["ராமநாதபுரம்", "Ramanathapuram"], ["மதுரை மாநகர்", "Madurai City"],
+    ["மதுரை புறநகர்", "Madurai Rural"], ["விருதுநகர்", "Virudhunagar"], ["திண்டுக்கல்", "Dindigul"],
+    ["தேனி", "Theni"], ["தென்காசி", "Tenkasi"], ["திருநெல்வேலி", "Tirunelveli"],
+    ["தூத்துக்குடி", "Thoothukudi"], ["கன்னியாகுமரி", "Kanniyakumari"], ["கரூர்", "Karur"],
+    ["சேலம்", "Salem"], ["நாமக்கல்", "Namakkal"], ["ஈரோடு", "Erode"],
+    ["திருப்பூர்", "Tiruppur"], ["கோயம்பத்தூர்", "Coimbatore"], ["நீலகிரி", "Nilgiris"],
+    ["தர்மபுரி", "Dharmapuri"], ["கிருஷ்ணகிரி", "Krishnagiri"]
+  ];
+  window.DYFI_DISTRICTS = DISTRICTS;
+  var SEARCH_INDEX = [
+    { t: "முகப்பு Home", d: "DYFI Tamil Nadu முகப்பு பக்கம்", u: "index.html", k: "home main" },
+    { t: "அறிமுகம் About", d: "அமைப்பு பற்றி", u: "about.html", k: "about history" },
+    { t: "நிர்வாகிகள் Leaders", d: "மாநில நிர்வாகிகள்", u: "team.html", k: "leaders team president secretary" },
+    { t: "மாவட்டங்கள் Districts", d: "41 மாவட்ட அலகுகள்", u: "districts.html", k: "district units 41" },
+    { t: "பணிகள் Activities", d: "போராட்டங்கள் இயக்கங்கள் மாநாடுகள் சேவை", u: "activities.html", k: "protest movement conference service" },
+    { t: "போராட்டங்கள் Protests", d: "உள்ளூர் வேலைவாய்ப்பு மாநில தேசிய ஏகாதிபத்திய எதிர்ப்பு", u: "activities.html#protests", k: "protest struggle" },
+    { t: "இயக்கங்கள் Movements", d: "இயக்கங்கள் மற்றும் பிரச்சாரங்கள்", u: "activities.html#movements", k: "campaign movement" },
+    { t: "மாநாடுகள் Conferences", d: "மாநில மாவட்ட மாநாடுகள்", u: "activities.html#conferences", k: "conference" },
+    { t: "சேவைப் பணிகள் Service", d: "இரத்ததானம் நிவாரணம் மரம் நடுதல்", u: "activities.html#service", k: "blood donation relief service" },
+    { t: "நினைவு / அஞ்சலி Remembrance", d: "நினைவேந்தல் நிகழ்ச்சிகள்", u: "activities.html#memorial", k: "memorial tribute" },
+    { t: "கலாச்சாரம் / விளையாட்டு Culture & Sports", d: "கலாச்சாரம் விளையாட்டு போட்டிகள்", u: "activities.html#culture", k: "culture sports" },
+    { t: "போதையற்ற தமிழ்நாடு — கையெழுத்து இயக்கம்", d: "போதைக்கு எதிரான ஒரு கோடி கையெழுத்து இயக்கம்", u: "anti-drug-signature.html", k: "anti drug signature campaign" },
+    { t: "பத்திரிகை செய்திகள் Press", d: "அறிக்கைகள் செய்தி வெளியீடுகள்", u: "press.html", k: "press statement news" },
+    { t: "காணொளிகள் Videos", d: "YouTube Facebook காணொளிகள்", u: "index.html#videos", k: "video youtube facebook" },
+    { t: "வரவிருக்கும் நிகழ்ச்சிகள் Events", d: "நிகழ்ச்சி நாட்காட்டி", u: "index.html#events", k: "events calendar" },
+    { t: "சமீபத்திய செய்திகள் Latest News", d: "தினசரி புதுப்பிப்புகள்", u: "index.html#latest-updates", k: "latest updates daily" },
+    { t: "உறுப்பினராக இணைய Join", d: "உறுப்பினர் / தன்னார்வலர் படிவம்", u: "index.html#join", k: "join membership form" },
+    { t: "படத்தொகுப்பு Gallery", d: "புகைப்படங்கள்", u: "gallery.html", k: "gallery photos" },
+    { t: "இளைஞர் முழக்கம்", d: "இதழ்", u: "ilangarmuzhakkam.html", k: "magazine ilangar muzhakkam" },
+    { t: "அமைப்பு சட்டம் Constitution", d: "DYFI அமைப்பு சட்டம்", u: "constitution.html", k: "constitution rules" },
+    { t: "கிளை பதிவு App", d: "app.dyfitamilnadu.org", u: "https://app.dyfitamilnadu.org", k: "branch app login" },
+    { t: "தொடர்புகொள்ள Contact", d: "மாநிலக் குழு அலுவலகம் சென்னை", u: "contact.html", k: "contact address phone" },
+    { t: "இரத்ததானம் Blood Donation", d: "இரத்ததான முகாம்", u: "blood-donation.html", k: "blood" },
+    { t: "வேலைவாய்ப்பு Employment", d: "வேலை உரிமை", u: "employment.html", k: "employment jobs" },
+    { t: "விளையாட்டு Sports Club", d: "விளையாட்டு நிகழ்வுகள்", u: "sports-club.html", k: "sports" }
+  ].concat(DISTRICTS.map(function (d, i) {
+    return { t: d[0] + " " + d[1], d: "மாவட்ட அலகு " + ("0" + (i + 1)).slice(-2) + " · District unit", u: "districts.html#d" + (i + 1), k: "district " + d[1].toLowerCase() };
+  }));
+  function initSearch() {
+    var input = document.getElementById("siteSearch");
+    var out = document.getElementById("searchResults");
+    if (!input || !out) return;
+    function render(q) {
+      q = (q || "").trim().toLowerCase();
+      var hits = SEARCH_INDEX.filter(function (x) {
+        return !q || (x.t + " " + x.d + " " + x.k).toLowerCase().indexOf(q) !== -1;
+      }).slice(0, 40);
+      out.innerHTML = hits.length ? hits.map(function (x) {
+        return '<a class="search-hit" href="' + esc(x.u) + '"><b>' + esc(x.t) + "</b><span>" + esc(x.d) + "</span></a>";
+      }).join("") : '<p class="act-empty">முடிவுகள் இல்லை — வேறு சொல்லில் தேடிப் பாருங்கள்.</p>';
+      var n = document.getElementById("searchCount");
+      if (n) n.textContent = hits.length + " முடிவுகள்";
+    }
+    var params = new URLSearchParams(window.location.search);
+    if (params.get("q")) input.value = params.get("q");
+    render(input.value);
+    input.addEventListener("input", function () { render(input.value); });
+  }
+
+  /* ---------- 6. District cards + detail modal ---------- */
+  function initDistricts() {
+    var grid = document.getElementById("districtCards");
+    if (!grid) return;
+    grid.innerHTML = DISTRICTS.map(function (d, i) {
+      var code = ("0" + (i + 1)).slice(-2);
+      return '<button type="button" class="district-card" id="d' + (i + 1) + '" data-district="' + esc(d[0]) + '" data-en="' + esc(d[1]) + '" data-code="' + code + '">'
+        + "<span>" + code + "</span><b>" + esc(d[0]) + "</b><small>" + esc(d[1]) + "</small></button>";
+    }).join("");
+    var filter = document.getElementById("districtFilter");
+    if (filter) filter.addEventListener("input", function () {
+      var q = filter.value.trim().toLowerCase(), shown = 0;
+      grid.querySelectorAll(".district-card").forEach(function (c) {
+        var hit = !q || c.textContent.toLowerCase().indexOf(q) !== -1;
+        c.hidden = !hit; if (hit) shown++;
+      });
+      var n = document.getElementById("districtCardCount");
+      if (n) n.textContent = shown + " / 41 மாவட்ட அலகுகள்";
+    });
+    var modal = document.getElementById("districtModal");
+    function open(card) {
+      if (!modal) return;
+      document.getElementById("dmTitle").textContent = card.dataset.district + " · " + card.dataset.en;
+      document.getElementById("dmCode").textContent = card.dataset.code + " · மாவட்ட அலகு";
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      var close = document.getElementById("dmClose"); if (close) close.focus();
+    }
+    function closeModal() { if (modal) { modal.hidden = true; document.body.style.overflow = ""; } }
+    grid.addEventListener("click", function (e) {
+      var card = e.target.closest(".district-card"); if (card) open(card);
+    });
+    if (modal) {
+      modal.addEventListener("click", function (e) { if (e.target === modal) closeModal(); });
+      var cb = document.getElementById("dmClose");
+      if (cb) cb.addEventListener("click", closeModal);
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+    }
+    if (window.location.hash) {
+      var target = document.querySelector(window.location.hash + ".district-card");
+      if (target) { target.scrollIntoView({ block: "center" }); open(target); }
+    }
+  }
+
+  /* ---------- 3. Membership form -> Firestore `members` ---------- */
+  function initJoin() {
+    var form = document.getElementById("joinForm");
+    var notice = document.getElementById("joinNotice");
+    if (!form || !notice) return;
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      var name = (document.getElementById("jName") || {}).value || "";
+      var mobile = ((document.getElementById("jMobile") || {}).value || "").replace(/\D/g, "");
+      var district = (document.getElementById("jDistrict") || {}).value || "";
+      var age = parseInt((document.getElementById("jAge") || {}).value, 10);
+      var area = (document.getElementById("jArea") || {}).value || "";
+      function show(html) {
+        notice.innerHTML = html; notice.hidden = false;
+        notice.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      if (!/^[6-9]\d{9}$/.test(mobile)) { show("<strong>கைபேசி எண்ணைச் சரிபாருங்கள்.</strong><br>10 இலக்க சரியான எண்ணை உள்ளிடுங்கள்."); return; }
+      var cfg = (window.DYFI_CONFIG || {}).FIREBASE_CONFIG;
+      if (!cfg || !cfg.apiKey || !window.firebase) {
+        show("<strong>இப்போது அனுப்ப முடியவில்லை.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a> · <a href=\"mailto:info@tndyfi.com\">info@tndyfi.com</a>");
+        return;
+      }
+      var btn = form.querySelector("button[type=submit]");
+      if (btn) { btn.disabled = true; btn.textContent = "அனுப்பப்படுகிறது…"; }
+      try {
+        if (!firebase.apps.length) firebase.initializeApp(cfg);
+        firebase.firestore().collection("members").add({
+          name: name.trim(), mobile: mobile, district: district, age: age,
+          area: area.trim(), source: "website",
+          created_at: firebase.firestore.FieldValue.serverTimestamp()
+        }).then(function () {
+          form.reset();
+          show("<strong>நன்றி தோழர்! உங்கள் விவரங்கள் பதிவாகிவிட்டன.</strong><br>" + esc(district) + " மாவட்ட அலகில் இருந்து விரைவில் தொடர்பு கொள்வார்கள்.");
+        }).catch(function () {
+          show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>சிறிது நேரம் கழித்து முயற்சிக்கவும், அல்லது மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a>");
+        }).finally(function () {
+          if (btn) { btn.disabled = false; btn.textContent = "இணைய விண்ணப்பிக்க"; }
+        });
+      } catch (err) {
+        if (btn) { btn.disabled = false; btn.textContent = "இணைய விண்ணப்பிக்க"; }
+        show("<strong>அனுப்புவதில் சிக்கல்.</strong><br>மாநிலக் குழுவைத் தொடர்பு கொள்ளுங்கள்: <a href=\"tel:+914425611343\">044 - 2561 1343</a>");
+      }
+    });
+  }
+
+  function init() { injectHeaderTools(); applyLang(lang); initSearch(); initDistricts(); initJoin(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+})();

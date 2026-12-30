@@ -120,17 +120,7 @@
     });
   }
 
-  // Membership form: setup in progress, nothing is sent anywhere.
-  var form = document.getElementById("joinForm");
-  var notice = document.getElementById("joinNotice");
-  if (form && notice) {
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      if (!form.checkValidity()) { form.reportValidity(); return; }
-      notice.hidden = false;
-      notice.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "center" });
-    });
-  }
+  // Membership form: handled by dyfi-enhance.js (Firestore `members`).
 
   // Footer year
   var year = document.getElementById("year");
