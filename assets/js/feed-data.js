@@ -561,6 +561,16 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "நாமக்கல் மாவட்ட 10வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "30 செப்டம்பர் 2025",
+  "iso": "2025-09-30",
+  "img": "assets/images/activities/conferences/2025-09-30-namakkal-district-10th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ffYUjbsGRkBmZgPbQFhKP8dyofLHHHNHzdEHsN4dUVkBzUmDU1EdEauga1c8Bd6ol",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "மயிலாடுதுறை மாவட்ட 19வது மாநாடு — புதிய நிர்வாகிகள்",
   "date": "29 செப்டம்பர் 2025",
   "iso": "2025-09-29",
@@ -591,11 +601,41 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "மதுரை மாநகர் மாவட்ட 19வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "21 செப்டம்பர் 2025",
+  "iso": "2025-09-21",
+  "img": "assets/images/activities/conferences/2025-09-21-madurai-city-district-19th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0gER4xc3RsCi4BrBpnLTwHx69WDtLBUMDRjRZpqYnyRY65qpNnxr7nZYjPyUJ2AFwl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "விருதுநகர் மாவட்ட 18வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "21 செப்டம்பர் 2025",
+  "iso": "2025-09-21",
+  "img": "assets/images/activities/conferences/2025-09-21-virudhunagar-district-18th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02bNDUKgudXSkQnqCdUficESuudA84Zy7eVNqdekbv6WqKH8teWeb777QU7NU88ao3l",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "புதுக்கோட்டை மாவட்ட 17வது மாநாடு — இளைஞர் எழுச்சி பேரணி (10 புகைப்படங்களில் 6)",
   "date": "20 செப்டம்பர் 2025",
   "iso": "2025-09-20",
   "img": "assets/images/activities/conferences/2025-09-20-pudukkottai-district-17th-conference-rally-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0HxgK9T397LouvUv5GKzTJ9U5FTtiw2dW6ADC1HZWZ4fWYCuEVfjNFQrx7hsyE6yyl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "புதுக்கோட்டை மாவட்ட 17வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "18 செப்டம்பர் 2025",
+  "iso": "2025-09-18",
+  "img": "assets/images/activities/conferences/2025-09-18-pudukkottai-district-17th-conference-office-bearers-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0X8vx1ifyqm9e8jmF8m6mF4FanANGHfijak6uV9M8MXKLN25N3EiBKSXxGzCpqBwDl",
   "page": "activities.html"
  },
  {
@@ -613,11 +653,41 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "திருச்சி மாநகர் மாவட்ட 18வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/conferences/2025-09-16-trichy-city-district-18th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid033ciPSKJomZQsCcPsTgu5S39aahUpuL4vWYZ5Gi6swpAkFVBavbxHQsSVcrWSXKZ2l",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மதுரை புறநகர் மாவட்ட 18வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/conferences/2025-09-16-madurai-rural-district-18th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02YFURDWTiv9WSxVtjPNQVQQuUSdrw4m1K1UjURxYu1GN4dLF2DeYxuyX8CLsxhHyhl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "கடலூர் மாவட்ட 18வது மாவட்ட மாநாடு — மாவட்ட தலைவர் S.வினோத்குமார்",
   "date": "15 செப்டம்பர் 2025",
   "iso": "2025-09-15",
   "img": "assets/images/activities/conferences/2025-09-15-cuddalore-district-18th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023gkndoVXi86f8HrqjZNeDGAptrEWdD8yBeSv6e194kTzaa4otcRSGjQBStXYtUkpl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "திருவண்ணாமலை மாவட்ட 12வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "11 செப்டம்பர் 2025",
+  "iso": "2025-09-11",
+  "img": "assets/images/activities/conferences/2025-09-11-tiruvannamalai-district-12th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Ds368TUVPJurr3yJpmabSQySRW1B1ukRZY8nfKwuaH8esjPvjrqEUcMG6uYC2aS6l",
   "page": "activities.html"
  },
  {
@@ -633,11 +703,61 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "இராமநாதபுரம் மாவட்ட 18வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "1 செப்டம்பர் 2025",
+  "iso": "2025-09-01",
+  "img": "assets/images/activities/conferences/2025-09-01-ramanathapuram-district-18th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0AYid3YeS7rEGFVtRR5haFcQF9mQcKaWUm44rpK49KER5s3jZVHpDU6B7wL9ZPnMPl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "தூத்துக்குடி மாவட்ட 11வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-thoothukudi-district-11th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0kwssW5u6W4YRo3cPqsfPYgRME4A6kQuWAW5P7LJmK3p8iGEz7r2tyjgDnndohHJSl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கள்ளக்குறிச்சி மாவட்ட 17வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-kallakurichi-district-17th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0XQmRxLkQJ5n2nigayCTTMv6VeV2kU7m2efrNh4Skn8JPPXFc2DdxnfvQZw1w6mxEl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கோவை மாவட்ட 20வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-coimbatore-district-20th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0RLEeptpogEY6agm7ddGFLEcVXGe6i3DWHtWvXv7YvK1isirxHssYqoCRgE7dFATfl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "தேனி மாவட்ட 9வது மாநாடு — புதிய நிர்வாகிகள்",
   "date": "17 ஆகஸ்ட் 2025",
   "iso": "2025-08-17",
   "img": "assets/images/activities/conferences/2025-08-17-theni-district-9th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05qFpW4nmUqRrqv7Jwda4RTUWmEbHQ4kd1YWocipKSr64WAhTcXhkUAFxrSyTCGKjl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கரூர் மாவட்ட 13வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
+  "date": "10 ஆகஸ்ட் 2025",
+  "iso": "2025-08-10",
+  "img": "assets/images/activities/conferences/2025-08-10-karur-district-13th-conference-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031ChxgVjjbdwDb8XfeiGvuiyJznyYMxvSxC4iJR9MT2Q49xfMhxPWbJCCE8VUzNPSl",
   "page": "activities.html"
  },
  {
