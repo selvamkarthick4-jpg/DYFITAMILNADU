@@ -78,6 +78,7 @@
   function saveCache(){ try{ window.localStorage.setItem("dyfi-tr2",JSON.stringify(trCache)); }catch(e){} }
   var MONTHS={"ஜனவரி":"January","பிப்ரவரி":"February","மார்ச்":"March","ஏப்ரல்":"April","மே":"May","ஜூன்":"June","ஜூலை":"July","ஆகஸ்ட்":"August","செப்டம்பர்":"September","அக்டோபர்":"October","நவம்பர்":"November","டிசம்பர்":"December"};
   function translateText(ta){
+    if(window.DYFI_TITLE_EN&&DYFI_TITLE_EN[ta]) return Promise.resolve(DYFI_TITLE_EN[ta]);
     if(I18N[ta]) return Promise.resolve(I18N[ta]);
     var dm=ta.match(/^(\d+)\s+(\S+)\s+(\d{4})$/);
     if(dm&&MONTHS[dm[2]]) return Promise.resolve(dm[1]+" "+MONTHS[dm[2]]+" "+dm[3]);
