@@ -200,6 +200,18 @@ window.DYFI_FEED=[
   "body": "பத்திரிக்கை செய்தி — கடலூர் மாவட்டம் திட்டக்குடி பேரூராட்சி பகுதிகளில் வசிக்கும் பொதுமக்களுக்கு அத்தியாவசிய பொருட்களின் விலையேற்றத்தைக் கண்டித்து ஆர்ப்பாட்டம் நடைபெற்றது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வடசென்னை — ஏழை எளிய மக்களை பாதிக்கும் அத்தியாவசிய பொருட்களின் விலையேற்றத்தை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
+  "date": "12 நவம்பர் 2026",
+  "iso": "2026-11-12",
+  "img": "assets/images/activities/protests/2026-11-12-vadachennai-essential-commodities-price-rise-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0CN78tMc3qUgNAG8aHmC8x5E31rFK7iBr1J4yzKwqq43Zsh2jMvQDwXUHyLqtSH4zl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "திருப்பூர் மாவட்டம் அவிநாசியில் தூய்மை பணி",
@@ -524,6 +536,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/conferences/2025-12-07-nagai-district-19th-conference-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1278462334314832",
   "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னை அயனாவரம் பன்னீர் செல்வம் நகர் — மகப்பேறு மருத்துவமனை, மாநகராட்சி பள்ளிக்கு அருகில் உள்ள டாஸ்மாக் கடை எண் 317-ஐ உடனடியாக அகற்றக் கோரி ஆர்ப்பாட்டம்",
+  "date": "22 நவம்பர் 2025",
+  "iso": "2025-11-22",
+  "img": "assets/images/activities/protests/2025-11-22-ayanavaram-tasmac-shop-317-removal-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031K3LtFWfSbWYcVqVQCJGUCdWLsP5qpMroHGVV1preXJcTvTKk9bxQ6xABmqDLuW5l",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "conferences",
@@ -1170,6 +1194,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid045h2VatN6nNKNqN63zJHHFVypHqd5oFSRr15tJFNs94VuBDPphPXp5cQF4kTgKDkl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி 16/02/2025 — மயிலாடுதுறை கள்ளச்சாராய இரட்டைப் படுகொலை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தூத்துக்குடி காமராஜ் கல்லூரி — மாணவன் நேசமணி மீதான தாக்குதலை கண்டித்து ஆர்ப்பாட்டம்",
+  "date": "9 பிப்ரவரி 2025",
+  "iso": "2025-02-09",
+  "img": "assets/images/activities/protests/2025-02-09-thoothukudi-kamaraj-college-nesamani-attack-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid028GaFFZoB3KaRkBA2DpLuChNMPtt3oJ1ZbqWDRnd8mCiRoE9Jak81akcAMGthimw2l",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
@@ -2700,6 +2736,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சேலம் ஆட்சியர் அலுவலகம் எதிரில் — சாதி ஆணவ படுகொலைகளை தடுக்க தனி சட்டம் இயற்றக் கோரி மாநிலம் தழுவிய ஆர்ப்பாட்டம்",
+  "date": "20 டிசம்பர் 2021",
+  "iso": "2021-12-20",
+  "img": "assets/images/activities/protests/2021-12-20-salem-honour-killing-special-law-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Nfhk88ceSgiouLrN87adBBZ8TKDtKBhQQrp1EaQtWFkd97Pz1Pav3xuE6TfuGyQvl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -5230,5 +5278,17 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வேலூர் மாவட்டம் அரக்கோணம் வட்டம் பனப்பாக்கம் பள்ளி குறித்து ஆட்சியர் அலுவலகம் முன்பு ஆர்ப்பாட்டம்",
+  "date": "25 நவம்பர் 2017",
+  "iso": "2017-11-25",
+  "img": "assets/images/activities/protests/2017-11-25-arakkonam-panapakkam-school-collectorate-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023S84D7dvzH5hvCU4oWZ7nP2GPXQxf6qwAX73BjUgkXRo3uDSsSYfkxuoM56wAWbSl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  }
 ];
