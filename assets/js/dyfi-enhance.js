@@ -22,7 +22,7 @@
     "எங்கள் பணிகள்": "Our Work", "பத்திரிகை செய்திகள்": "Press News",
     "சமீபத்திய செய்திகள்": "Latest News", "வரவிருக்கும் நிகழ்ச்சிகள்": "Upcoming Events",
     "DYFI-யில் இணைய": "Join DYFI", "இணைந்திடுங்கள்": "Join Us",
-    "அனைவருக்கும் கல்வி.": "Education For All", "அனைவருக்கும் வேலை.": "Work For All",
+    "அனைவருக்கும் கல்வி.": "Education For All", "அனைவருக்கும் வேலை.": "Work For All", "அனைவருக்கும்": "For All", "கல்வி.": "Education", "வேலை.": "Work", "சுகாதாரம்.": "Healthcare",
     "அனைவருக்கும் சுகாதாரம்.": "Healthcare for all",
     "தமிழ்நாடு முழுவதும் — 41 மாவட்டக்குழுக்கள்": "Across Tamil Nadu — 41 District Units",
     "மாவட்டக்குழுக்கள்": "District Units", "விரைவில்": "Coming Soon",
@@ -90,7 +90,18 @@
         return ta;
       }).catch(function(){ return ta; });
   }
+  var EXACT=[
+    ["அனைவருக்கும்<br>கல்வி.","Education<br>For All"],
+    ["அனைவருக்கும்<br>வேலை.","Work<br>For All"],
+    ["அனைவருக்கும்<br>சுகாதாரம்.","Healthcare<br>for all"],
+    ["அனைவருக்கும் கல்வி · அனைவருக்கும் வேலை · அனைவருக்கும் சுகாதாரம்","Education For All · Work For All · Healthcare for all"]
+  ];
   function setGoogleLang(en){
+    document.querySelectorAll("h1,.foot-bottom").forEach(function(el){
+      if(!el._html) el._html=el.innerHTML;
+      if(!en){ el.innerHTML=el._html; return; }
+      EXACT.forEach(function(pair){ if(el._html.indexOf(pair[0])>=0) el.innerHTML=el._html.replace(pair[0],pair[1]); });
+    });
     var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
       acceptNode:function(n){
         if(!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
