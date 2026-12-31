@@ -2617,6 +2617,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "கன்னியாகுமரி மாவட்டம், மஞ்சாலுமூடு — அருண் S ராஜ் முதலாம் ஆண்டு நினைவு இரத்ததான முகாம்",
+  "date": "2 அக்டோபர் 2021",
+  "iso": "2021-10-02",
+  "img": "assets/images/activities/service/2021-10-02-kanyakumari-manjalmoodu-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0KwTZuguNfipL2GgQEDnh4LSTGKwMJcgUu4XjPEKG3FwnubV8ViRYuMv1do4jELTQl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "செங்கல்பட்டு மாவட்டம் — தேசிய தன்னார்வ இரத்ததான நாள் பாராட்டு",
   "date": "1 அக்டோபர் 2021",
   "iso": "2021-10-01",
@@ -2855,6 +2867,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=4062475957154743",
   "page": "press.html",
   "body": "தீக்கதிர் கட்டுரை — வேலைவாய்ப்பு வீழ்ச்சி மோடி அரசின் படுதோல்வி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கன்னியாகுமரி மாவட்டம், அருமனை — ஆசாரிபள்ளம் அரசு மருத்துவமனையில் அவசர இரத்ததானம் (6 யூனிட்)",
+  "date": "26 ஜூன் 2021",
+  "iso": "2021-06-26",
+  "img": "assets/images/activities/service/2021-06-26-kanyakumari-arumanai-asaripallam-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02W5LS5Rk2eZZULeTpJmQ1djijSZYFNbDbavudCkURgKokE4iPW8Kyi6RxZcqHRj8rl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -3745,6 +3769,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் மாவட்டம் — உலக இரத்ததான தினம் / சே குவேரா பிறந்த தினம் / அசோக் நினைவு இரத்ததான முகாம் (20 பேர்)",
+  "date": "14 ஜூன் 2020",
+  "iso": "2020-06-14",
+  "img": "assets/images/activities/service/2020-06-14-salem-ashok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Pazpw2vfVAz5H9YmsiRoTdcLdJpmSt53cVyPLZaTJRwPQujbinppZn6fv8GgQPdyl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "மதுரை புறநகர் உசிலம்பட்டி — தோழர் அசோக் முதலாம் ஆண்டு நினைவு நாள் மரக்கன்று நடுதல்",
@@ -3900,6 +3936,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை மாவட்டம், மேட்டுப்பாளையம் அரசு மருத்துவமனை — ஆறு தோழர்கள் இரத்ததானம் (அன்னூர்)",
+  "date": "25 ஏப்ரல் 2020",
+  "iso": "2020-04-25",
+  "img": "assets/images/activities/service/2020-04-25-coimbatore-mettupalayam-annur-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ffmAwF1v84svqECidXLowF8nV9bow3MsyWRXvHimzhfDB1masXfWYAy3yFGBEBAtl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பிரதமர் மோடி ஏன்? பத்திரிகையாளர்களை சந்திக்க அஞ்சுகிறார்!",
@@ -3918,6 +3966,18 @@ window.DYFI_FEED=[
   "iso": "2020-04-23",
   "img": "assets/images/activities/service/2020-04-23-madurai-villapuram-leelavathi-memorial-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02ApzP3kqnrTULkM7pCZtwRtLfqu6KsfVWojs5SSi1eqrNxSMXgxW1ASVYp1QhwKEil",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை மாவட்டம், பெரியநாயக்கன்பாளையம் — தோழர் எஸ். ஹரிஹரன் இரத்த தானம்",
+  "date": "20 ஏப்ரல் 2020",
+  "iso": "2020-04-20",
+  "img": "assets/images/activities/service/2020-04-20-coimbatore-periyanaickenpalayam-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02KPnbRh8a1TLXowHMte4puffm2kYxiUNqXsQKAK9zqTHMtMC2RPShX5xXaaEju9iJl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
