@@ -22,8 +22,8 @@
     "எங்கள் பணிகள்": "Our Work", "பத்திரிகை செய்திகள்": "Press News",
     "சமீபத்திய செய்திகள்": "Latest News", "வரவிருக்கும் நிகழ்ச்சிகள்": "Upcoming Events",
     "DYFI-யில் இணைய": "Join DYFI", "இணைந்திடுங்கள்": "Join Us",
-    "அனைவருக்கும் கல்வி.": "Education for All.", "அனைவருக்கும் வேலை.": "Employment for All.",
-    "அனைவருக்கும் சுகாதாரம்.": "Healthcare for All.",
+    "அனைவருக்கும் கல்வி.": "Education For All", "அனைவருக்கும் வேலை.": "Work For All",
+    "அனைவருக்கும் சுகாதாரம்.": "Healthcare for all",
     "தமிழ்நாடு முழுவதும் — 41 மாவட்டக்குழுக்கள்": "Across Tamil Nadu — 41 District Units",
     "மாவட்டக்குழுக்கள்": "District Units", "விரைவில்": "Coming Soon",
     "இணையதளத்தில் தேடுக": "Search the Website",
@@ -43,7 +43,7 @@
     "தூய்மைப் பணிகளில் DYFI": "DYFI in Cleanliness Work",
     "மாநாடுகள் · நினைவு · கலாச்சாரம்": "Conferences · Remembrance · Culture",
     "மாவட்டக்குழு · பகுதிக்குழு · கிளை பதிவு App": "District · Area · Branch App",
-    "அனைவருக்கும் கல்வி. அனைவருக்கும் வேலை.": "Education for All. Employment for All.",
+    "அனைவருக்கும் கல்வி. அனைவருக்கும் வேலை.": "Education For All. Work For All.",
     "இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு": "Democratic Youth Federation of India - Tamil Nadu State Committee",
     "எல்லா நிகழ்வுகளும்": "All Events", "எல்லா செய்திகளும்": "All News",
     "மேலும் பார்க்க": "See More", "படிக்க": "Read"
@@ -76,7 +76,11 @@
   var trCache={};
   try{ trCache=JSON.parse(window.localStorage.getItem("dyfi-tr2")||"{}"); }catch(e){}
   function saveCache(){ try{ window.localStorage.setItem("dyfi-tr2",JSON.stringify(trCache)); }catch(e){} }
+  var MONTHS={"ஜனவரி":"January","பிப்ரவரி":"February","மார்ச்":"March","ஏப்ரல்":"April","மே":"May","ஜூன்":"June","ஜூலை":"July","ஆகஸ்ட்":"August","செப்டம்பர்":"September","அக்டோபர்":"October","நவம்பர்":"November","டிசம்பர்":"December"};
   function translateText(ta){
+    if(I18N[ta]) return Promise.resolve(I18N[ta]);
+    var dm=ta.match(/^(\d+)\s+(\S+)\s+(\d{4})$/);
+    if(dm&&MONTHS[dm[2]]) return Promise.resolve(dm[1]+" "+MONTHS[dm[2]]+" "+dm[3]);
     if(trCache[ta]) return Promise.resolve(trCache[ta]);
     return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=ta&tl=en&dt=t&q="+encodeURIComponent(ta.slice(0,450)))
       .then(function(r){return r.json();})
