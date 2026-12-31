@@ -1654,6 +1654,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாவட்டம், திருவெறும்பூர் — DYFI இரத்ததான கழகம் இரத்ததான முகாம் (65 தோழர்கள் இரத்ததானம்)",
+  "date": "11 ஜூன் 2023",
+  "iso": "2023-06-11",
+  "img": "assets/images/activities/service/2023-06-11-trichy-thiruverumbur-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=638465614981177&set=pcb.638466021647803",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கை செய்தி — வட சென்னை மாதவரம் DYFI சார்பாக +2 மாணவர்களுக்கான உயர்கல்வி வழிகாட்டுதல் நிகழ்ச்சி",
@@ -1918,6 +1930,18 @@ window.DYFI_FEED=[
   "img": "assets/images/anti-drug/2023-02-22-kabilan-vairamuthu-signature-1734-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03561PQbknpgMEnQJnypxc9UnMJCds6duMEkTiWZNWRPBpsenZ6R315xnGVsvKcy6Ll",
   "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சிவகங்கை மாவட்டம், கருங்காலக்குடி — தோழர் தனசேகரன் நினைவு இரத்ததான முகாம் (21-02-2023; 60 தோழர்கள் இரத்தம் வழங்கினர்)",
+  "date": "22 பிப்ரவரி 2023",
+  "iso": "2023-02-22",
+  "img": "assets/images/activities/service/2023-02-22-sivagangai-karungalakudi-dhanasekaran-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=572002984960774&set=pcb.572003031627436",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "movements",
@@ -3626,6 +3650,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "செங்கல்பட்டு மாவட்டம், சித்தாமூர் ஒன்றியம் — இந்தலூர் — இரத்ததான முகாம் (45 பேர் இரத்த தானம்; கொரோனா ஊரடங்கு காலத்தில் மொத்தம் 257 யூனிட்)",
+  "date": "7 ஆகஸ்ட் 2020",
+  "iso": "2020-08-07",
+  "img": "assets/images/activities/service/2020-08-07-chengalpattu-sithamur-inthalur-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo?fbid=3148349271900754&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "இரயில்வேயில் தமிழக இளைஞர்களுக்கு மறுக்கப்பட்டு வரும் வேலைவாய்ப்பு, பிற மாநிலத்தவருக்கு முன்னுரிமை — வாலிபர் சங்கம் கடும் கண்டனம்",
@@ -4058,6 +4094,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "ஈரோடு மாவட்டம், பவானி தாலுகா கமிட்டி — ஈரோடு தலைமை அரசு மருத்துவமனையில் இரத்ததான முகாம்",
+  "date": "4 மே 2020",
+  "iso": "2020-05-04",
+  "img": "assets/images/activities/service/2020-05-04-erode-bhavani-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=2901605426575141&set=a.356289193198822",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "தர்மபுரி மாவட்டம், பென்னகரம் பகுதிக்குழு — இரத்த தான முகாம் (40 இளைஞர்கள் இரத்ததானம்)",
   "date": "1 மே 2020",
   "iso": "2020-05-01",
@@ -4075,6 +4123,18 @@ window.DYFI_FEED=[
   "iso": "2020-04-25",
   "img": "assets/images/activities/service/2020-04-25-coimbatore-mettupalayam-annur-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ffmAwF1v84svqECidXLowF8nV9bow3MsyWRXvHimzhfDB1masXfWYAy3yFGBEBAtl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் மாவட்டம், பொன்னேரி — மாபெரும் இரத்ததான முகாம் (100 தோழர்கள் இரத்ததானம்)",
+  "date": "25 ஏப்ரல் 2020",
+  "iso": "2020-04-25",
+  "img": "assets/images/activities/service/2020-04-25-tiruvallur-ponneri-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=2880954088640275&set=pcb.2880954418640242",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4663,6 +4723,18 @@ window.DYFI_FEED=[
   "iso": "2018-07-04",
   "img": "assets/images/activities/service/2018-07-04-salem-gmkmc-world-blood-donor-day-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid033w4WK8TqtsHCjdXGvHZQBDwyj5agKET1LuGPBWHdvKvCfqfpzfpjQWp6Qu7nsjE8l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "செங்கல்பட்டு — செயின்ட் கொலம்பா மேல்நிலைப் பள்ளி — மாபெரும் இரத்ததான முகாம் (58 பேர் இரத்ததானம்)",
+  "date": "17 டிசம்பர் 2017",
+  "iso": "2017-12-17",
+  "img": "assets/images/activities/service/2017-12-17-chengalpattu-st-columba-mega-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=1543762419026122&set=pcb.1543762519026112",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
