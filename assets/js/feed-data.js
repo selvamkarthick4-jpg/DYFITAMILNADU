@@ -401,6 +401,18 @@ window.DYFI_FEED=[
   "body": "கோவையில் 10 வயது சிறுமி கடத்தப்பட்டு, படுகொலை செய்யப்பட்டது கண்டன அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "விழுப்புரம் இரயில் நிலையம் — ரயில்வே துறையில் 30,000 பணியிடங்கள் காலி — ஒன்றிய அரசை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
+  "date": "2 மே 2026",
+  "iso": "2026-05-02",
+  "img": "assets/images/activities/protests/2026-05-02-villupuram-railway-vacancies-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02paYWLHAPaGet4kacixxRthj8jGA7nuDYh4YwaFzBv4g8qCxsN8bfz1pb8uNPUU3ul",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "தென்சென்னை, தந்தை பெரியார் நகர் (செம்மஞ்சேரி) — பகத்சிங் / ராஜ்குரு / சுக்தேவ் நினைவு இரத்ததான முகாம்",
@@ -1194,6 +1206,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "cleaning",
   "subLabel": "தூய்மைப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருவாரூர் புதிய இரயில் நிலையம் — வினேஷ் போகத் தகுதி நீக்கம் கண்டித்து, வெள்ளிப் பதக்கம் கோரி ஆர்ப்பாட்டம்",
+  "date": "9 ஆகஸ்ட் 2024",
+  "iso": "2024-08-09",
+  "img": "assets/images/activities/protests/2024-08-09-thiruvarur-vinesh-phogat-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02w5D6C3bygY8by5bwCUhoRyKGePVDHWMP5Cb68ZkSvErJ3CnxkCC9z4a2QUJqdijRl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -2474,6 +2498,18 @@ window.DYFI_FEED=[
   "body": "ஊடகங்களுக்கு விடுக்கும் அறிக்கை — அக்னி பாத் திட்டத்திற்கு எதிராக இளைஞர் மாணவர் ஆர்ப்பாட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அக்னிபாத் திட்டம், ராணுவ ஒப்பந்த ஆளெடுப்பு கைவிடக் கோரி இரயில் மறியல் போராட்டம்",
+  "date": "21 ஜூன் 2022",
+  "iso": "2022-06-21",
+  "img": "assets/images/activities/protests/2022-06-21-agnipath-rail-roko-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02WXSJZs8AXdyc6dPQ4ff3q9Qg9hDJNVMmdh4BVtDoZZHEiQqbtyPCzxHpq6S7Vv1il",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "ஊடக செய்தி",
   "title": "#தீக்கதிர் நாளிதழில் இன்று வெளியாகியுள்ள #கட்டுரை !",
@@ -2676,6 +2712,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருவாரூர் மாவட்டம், நன்னிலம் அரசு மருத்துவமனை — இளைஞர் பாண்டியன் மரணம், மருத்துவ அலட்சியம் கண்டித்து ஆர்ப்பாட்டம்",
+  "date": "7 டிசம்பர் 2021",
+  "iso": "2021-12-07",
+  "img": "assets/images/activities/protests/2021-12-07-thiruvarur-nannilam-hospital-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0kWS4BLKosTx1ugsRmviZQ7yCjJfWv7YbxTe1v7nR8aHWziGHfeVUB15ax29avnp3l",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -4869,6 +4917,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மேற்கு வங்கம், சிங்கூர் — TMC அடக்குமுறை, BJP மக்கள் விரோத கொள்கைகள் எதிர்த்து DYFI–SFI மாபெரும் பேரணி",
+  "date": "14 செப்டம்பர் 2019",
+  "iso": "2019-09-14",
+  "img": "assets/images/activities/protests/2019-09-14-singur-west-bengal-dyfi-sfi-rally-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02HJ8JyvMdoc4PrLQSJAAepuBbwNW5SY8NanWFzdAzhLSm1NvWUEM2eRQV5gBZEkr8l",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
