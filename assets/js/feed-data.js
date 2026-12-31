@@ -1656,6 +1656,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "உலக இரத்ததான தினம் (ஜூன் 14) — இரத்ததானம் செய்வோம்! உயிர் காப்போம்! — விழிப்புணர்வு போஸ்டர்",
+  "date": "13 ஜூன் 2023",
+  "iso": "2023-06-13",
+  "img": "assets/images/activities/service/2023-06-13-world-blood-donor-day-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02o6oUQ3PrqpdKcn3tbuMkyjGLRUTHLmqz4Ke7CrAeWbaZV3wU6cgMsG6Vsjdzawxl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "திருச்சி மாவட்டம், திருவெறும்பூர் — DYFI இரத்ததான கழகம் இரத்ததான முகாம் (65 தோழர்கள் இரத்ததானம்)",
   "date": "11 ஜூன் 2023",
   "iso": "2023-06-11",
@@ -2872,6 +2884,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் இரத்த தான கழகம் — கொரோனா காலத்தில் இரத்த தானம் செய்த தோழர்கள் மற்றும் தன்னார்வலர்களுக்கு பாராட்டு நிகழ்ச்சி, அடையாள அட்டை மற்றும் பாராட்டு சான்றிதழ் வழங்கல்",
+  "date": "8 ஆகஸ்ட் 2021",
+  "iso": "2021-08-08",
+  "img": "assets/images/activities/service/2021-08-08-dindigul-blood-donor-felicitation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02kFgt2kY57U9SHoNoEZUm8qd3Hz7GcF2xBWgpxCYXzdsXo8kUrLJZ6fCZ2Jsm1FV8l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "தஞ்சாவூர் மருத்துவக் கல்லூரி மருத்துவமனை — DYFI இரத்ததான கிளப் B+ இரத்த தானம்",
   "date": "31 ஜூலை 2021",
   "iso": "2021-07-31",
@@ -2925,6 +2949,18 @@ window.DYFI_FEED=[
   "iso": "2021-07-15",
   "img": "assets/images/activities/service/2021-07-15-madurai-arasaradi-pethaniyapuram-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05Xg3Jfv9rXd8MS9UNViwCCB8cDVTzxBbAezUQMAmuSbXM2ogetRy8xMxhhHGevTLl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருப்பூர் மாவட்டம், பல்லடம் — என். சங்கரய்யா நூற்றாண்டு — இரத்ததான முகாம்",
+  "date": "15 ஜூலை 2021",
+  "iso": "2021-07-15",
+  "img": "assets/images/activities/service/2021-07-15-tiruppur-palladam-sankaraiah-centenary-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0NZUkmoVexYpSkkyRrakHE2XkTmjT3UbvJMyYDwTtGh7A7U7fQANvLkUa5nmspyC1l",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -3843,6 +3879,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "DYFI இரத்த தான கழகம் — கொரோனா கால சுருக்கம்: 23 மார்ச்–24 ஜூன் 2020, 54 முகாம்கள் / 2286 யூனிட் + அவசர தேவைக்கு 972 யூனிட் = 3258 தானதாரர்கள்",
+  "date": "25 ஜூன் 2020",
+  "iso": "2020-06-25",
+  "img": "assets/images/activities/service/2020-06-25-dyfi-blood-donation-club-covid-summary-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0HTr7XBRjrxtFwoiou8jQgVMqw8EjzVHL9KJpswevhnGWcFqscQtCNd9z3wNRb29gl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "உடுமலை சங்கர் சாதி ஆணவப் படுகொலை மேல்முறையீட்டு வழக்கில் சென்னை உயர்நீதி மன்றத் தீர்ப்பை எதிர்த்து தமிழக அரசு உடனடியாக மேல்முறையீடு செய்ய வேண்டும்",
@@ -3861,6 +3909,18 @@ window.DYFI_FEED=[
   "iso": "2020-06-21",
   "img": "assets/images/activities/service/2020-06-21-coimbatore-singanallur-ashok-memorial-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02gF51nbfv18wTWAG2XbHBvAzYtjo7DzjcururKwUSbxXM71uSFvfQZwKYEbryZZ4Ml",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "மதுரை ராஜாஜி அரசு மருத்துவமனை — இரத்ததான முகாம் (36 யூனிட்)",
+  "date": "21 ஜூன் 2020",
+  "iso": "2020-06-21",
+  "img": "assets/images/activities/service/2020-06-21-madurai-rajaji-govt-hospital-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0xifEEQ9AWS54zmN5hQo4BCUHk4u5uDjxFFKLSiWRKSqMmXHwVhcdtGdfuTpK3NoMl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4106,6 +4166,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம், சின்னசேலம் மாத்தூர் கிளை — கள்ளக்குறிச்சி அரசு மருத்துவமனையில் இரத்ததானம் (10 யூனிட்)",
+  "date": "11 மே 2020",
+  "iso": "2020-05-11",
+  "img": "assets/images/activities/service/2020-05-11-kallakurichi-chinnasalem-mathur-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid022ep79WDrZ4QwoibUWbEPxvwZLDuDLTviViXbqSnzfMEHLcKKa1Q2ikPWdnmmv4Rl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "திருப்பூர் — காரல்மார்க்ஸ் பிறந்தநாள் இரத்த தானம் (40 யூனிட்) (8 புகைப்படங்களில் 6)",
   "date": "5 மே 2020",
   "iso": "2020-05-05",
@@ -4225,6 +4297,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் — தோழர் லீலாவதி நினைவு தினம் — திருவள்ளூர் அரசு பொது மருத்துவமனையில் இரத்ததானம் (14 பேர்)",
+  "date": "23 ஏப்ரல் 2020",
+  "iso": "2020-04-23",
+  "img": "assets/images/activities/service/2020-04-23-tiruvallur-leelavathi-memorial-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0k3TVC3GNj5znj1m6XLjzwQ3o8g9bKxi3VX4hYU8DzsSJx75Pbd2TjZT43QLGNgwel",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "கோவை மாவட்டம், பெரியநாயக்கன்பாளையம் — தோழர் எஸ். ஹரிஹரன் இரத்த தானம்",
   "date": "20 ஏப்ரல் 2020",
   "iso": "2020-04-20",
@@ -4245,6 +4329,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "flood-relief",
   "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை DYFI இரத்த தான கழகம் — இரத்ததானம் (7 யூனிட்)",
+  "date": "14 ஏப்ரல் 2020",
+  "iso": "2020-04-14",
+  "img": "assets/images/activities/service/2020-04-14-coimbatore-blood-donors-club-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0337mrRqwdb7UCdCcVtKWn84AgNxExLZ6Cn9ZiYQRaeEiDt5RJjgjsUpHbDEEmgKonl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
