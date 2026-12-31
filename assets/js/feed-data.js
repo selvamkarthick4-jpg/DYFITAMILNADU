@@ -1091,6 +1091,18 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தருமபுரி மாவட்டம், பாலக்கோடு–காரிமங்கலம் வட்டக்குழு — அண்ணல் அம்பேத்கர் பிறந்த நாள் இரத்ததான முகாம் (பாலக்கோடு)",
+  "date": "14 ஏப்ரல் 2025",
+  "iso": "2025-04-14",
+  "img": "assets/images/activities/service/2025-04-14-dharmapuri-palacode-karimangalam-ambedkar-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0rVHP6Y5phGMxxD4q23G1w18yWu9aRwzzWHLWHYwz8ERJVSeAX5WUCmygnLMCdpnLl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "பல்லடம் ஆணவப் படுகொலை கண்டன ஆர்ப்பாட்டம்",
@@ -2247,6 +2259,30 @@ window.DYFI_FEED=[
   "body": "மின்வாரிய பணி நியமனங்களில் வயது வரம்பை தளர்த்திட வாலிபர் சங்கம் வலியுறுத்தல்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் அரசு மருத்துவக்கல்லூரி — உலக இரத்த கொடையாளர் தினம் பாராட்டு விழா",
+  "date": "30 ஜூன் 2022",
+  "iso": "2022-06-30",
+  "img": "assets/images/activities/service/2022-06-30-dindigul-gmc-blood-donor-felicitation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid034CTeiwXAdcfeMT2d16QiFuyzPD6UrYtUzc5XBpeUfb9MQNQZnU6rEdyrVDfmaA3il",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை மாவட்டம், அன்னூர் — தியாகிகள் குமார்–ஆனந்தன் நினைவு இரத்ததான முகாம் (51 யூனிட்)",
+  "date": "30 ஜூன் 2022",
+  "iso": "2022-06-30",
+  "img": "assets/images/activities/service/2022-06-30-coimbatore-annur-kumar-ananthan-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0zYA42BDTKGo8kp7CbFrU6WrrW2xDLHjbYHiukSLyMTXnM78UN5SpAY8xL9WNC8oNl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "ஊடகங்களுக்கு விடுக்கும் அறிக்கை — அக்னி பாத் திட்டத்திற்கு எதிராக இளைஞர் மாணவர் ஆர்ப்பாட்டம்",
@@ -2378,6 +2414,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02bkAeGRcL8UoagvFbsfZ6NNe5bex6oiNsJWMU2e6Pj8jHDv8fJrfxrc2M1juzT2WNl",
   "page": "press.html",
   "body": "ஊடகங்களுக்கு விடுக்கும் அறிக்கை — கொரோனா காலத்தில் பணியமர்த்தப்பட்ட 800 செவிலியர்களை வெளியேற்றியதை திரும்பப் பெற்றிட வேண்டும்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தென்காசி மாவட்டம், அம்பாசமுத்திரம் — பகத்சிங் நினைவு 19வது இரத்ததான முகாம்",
+  "date": "27 மார்ச் 2022",
+  "iso": "2022-03-27",
+  "img": "assets/images/activities/service/2022-03-27-ambasamudram-19th-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid045oPK2HEsL4hkHfhXC6bse5mmU4cZ4bbHShBB7xuidsB2fG5yeUpJycshqW9NPGhl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -2796,6 +2844,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — இரத்ததான முகாம் (50 யூனிட்)",
+  "date": "14 மே 2021",
+  "iso": "2021-05-14",
+  "img": "assets/images/activities/service/2021-05-14-salem-gmkmc-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0LSj8W1AyUFdhkDByrtCgzjAG8dTkA4Ypj6BqfbDaX8zDZ4buirp7Vq2e6M8qNSHkl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "சமூக விரோதிகளுக்கு துணைபோகும் பாதிரிமேடு காவல்துறை மீது நடவடிக்கை எடுக்க வாலிபர் சங்கம் வலியுறுத்தல்",
@@ -3009,6 +3069,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=3541487439253600&set=a.356289196532155",
   "page": "press.html",
   "body": "விவசாயிகளின் ஜனநாயக உரிமையை பறிக்கும் கார்ப்பரேட் நிறுவனங்களின் கள்ளக்கூட்டு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சென்னை எழும்பூர் பகுதி, சூளை — வெண்மணி தியாகிகள் தினம் / தோழர் நந்தினி நினைவு இரத்த தான முகாம் (30 தானதாரர்கள்)",
+  "date": "21 டிசம்பர் 2020",
+  "iso": "2020-12-21",
+  "img": "assets/images/activities/service/2020-12-21-chennai-egmore-chooolai-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0keQRgtnFohKBVN4r5ir6sH5R3w7a3xCQvG5kUiUyeRwq3eGqKc5VbcwSReWY1m8Jl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
