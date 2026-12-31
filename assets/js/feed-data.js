@@ -2695,6 +2695,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் மாவட்டம், சேலம் வடக்கு — சின்னேரிவயல்காடு — பகத்சிங் பிறந்தநாள் இரத்ததான முகாம் (30 பேர்)",
+  "date": "27 செப்டம்பர் 2021",
+  "iso": "2021-09-27",
+  "img": "assets/images/activities/service/2021-09-27-salem-north-chinnerivayalkadu-bhagat-singh-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0aG7QxR4HgepoakpRi9DraoyDgBJqftaHkCesixhSmeXtNwApBTCpM71VzU77FBUPl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "விவசாயிகளுக்கு ஆதரவாக செப்-27 நடைபெறும் பாரத் பந்த் — DYFI பங்கேற்கிறது",
@@ -2739,6 +2751,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2021-09-05-coimbatore-voc-bharathi-tribute-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=4250870618315275&id=100064532328725",
   "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை மாவட்டம், அன்னூர் — வ.உ.சிதம்பரனார் 150வது பிறந்தநாள் இரத்ததான முகாம் (50+ பேர்)",
+  "date": "5 செப்டம்பர் 2021",
+  "iso": "2021-09-05",
+  "img": "assets/images/activities/service/2021-09-05-coimbatore-annur-voc-150-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid027erwe4Mmd9n2wKCVNpiMF3NVnsVizrqXCV2qvUxa2yELpGFsrn213ZjaavsyXwPVl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "protests",
@@ -2916,6 +2940,30 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வடசென்னை, R.K. நகர் — தோழர் அசோக் நினைவு இரத்ததான முகாம் (73 பேர்)",
+  "date": "13 ஜூன் 2021",
+  "iso": "2021-06-13",
+  "img": "assets/images/activities/service/2021-06-13-vadachennai-rk-nagar-ashok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0jG2TwjJ8XLEM5H7iQLW2wwhRjU5Q6NJjw4rCBeGBgvCTa2gVGcnF7U2kfaDzy5DPl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வடசென்னை — RSRM மருத்துவமனை உள்ளிட்ட இரத்ததானம் (19 பேர்)",
+  "date": "28 மே 2021",
+  "iso": "2021-05-28",
+  "img": "assets/images/activities/service/2021-05-28-vadachennai-rsrm-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0PQBoWC791U2s2YuakmtqjT1LqS2pdjvJ4iF3Q8zYwX2LeZzBQdrdt584FevjuNoil",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "வேலையின்மை எனும் தொடர் தொற்று — கட்டுரை (எஸ்.பாலா)",
@@ -2926,6 +2974,30 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கள்ளக்குறிச்சி வட்டக்குழு — அரசு மாவட்ட தலைமையக மருத்துவமனையில் இரத்ததானம் (10 யூனிட்)",
+  "date": "22 மே 2021",
+  "iso": "2021-05-22",
+  "img": "assets/images/activities/service/2021-05-22-kallakurichi-govt-hospital-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0NFEyHC6PkwAkUtWL6rV5L9uVD2REBWqaGVmRwJy2rLeDbcSpyXB7j6izaz3Bzqwzl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "ரிஷிவந்தியம் இடைக்கமிட்டி — கள்ளக்குறிச்சி அரசு மருத்துவமனையில் இரத்ததானம் (5 யூனிட்)",
+  "date": "22 மே 2021",
+  "iso": "2021-05-22",
+  "img": "assets/images/activities/service/2021-05-22-rishivandiyam-kallakurichi-govt-hospital-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0xUa7rFnEkSEcuJT9wwpTgWY1p71Zh1K3mUj7xWn9MbpU5FDJs8SqfLfdqoxztJ6nl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
@@ -3919,6 +3991,18 @@ window.DYFI_FEED=[
   "iso": "2020-05-05",
   "img": "assets/images/activities/service/2020-05-05-tiruppur-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02KJys9YHPKaVucEqCTKEePPJzZZo2USw23WbWbontb5TnYfxPhksEyGM7e67womMjl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் வடக்கு மாநகரக்குழு — கொரோனா ஊரடங்கு காலத்தில் சேலம் அரசு மருத்துவக்கல்லூரி மருத்துவமனையில் இரத்ததானம் (13 பேர்)",
+  "date": "4 மே 2020",
+  "iso": "2020-05-04",
+  "img": "assets/images/activities/service/2020-05-04-salem-north-govt-medical-college-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02s9Adty4DG1DyzBtdmV3CzSFthN5J4kmwTm13LrqmAvp7jTaKktFHqL8hgX8RKxQl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
