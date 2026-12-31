@@ -74,31 +74,41 @@
   }
 
   var trCache={};
-  function translateNode(el){
-    if(!el.dataset.ta) el.dataset.ta=el.textContent.trim();
-    var ta=el.dataset.ta;
-    if(!/[\u0B80-\u0BFF]/.test(ta)) return;
-    if(trCache[ta]){ el.textContent=trCache[ta]; return; }
-    fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(ta.slice(0,450))+"&langpair=ta|en")
+  try{ trCache=JSON.parse(window.localStorage.getItem("dyfi-tr")||"{}"); }catch(e){}
+  function saveCache(){ try{ window.localStorage.setItem("dyfi-tr",JSON.stringify(trCache)); }catch(e){} }
+  function translateText(ta){
+    if(trCache[ta]) return Promise.resolve(trCache[ta]);
+    return fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(ta.slice(0,450))+"&langpair=ta|en")
       .then(function(r){return r.json();})
       .then(function(j){
         var t=j&&j.responseData&&j.responseData.translatedText;
-        if(t && lang==="en"){ trCache[ta]=t; el.textContent=t; }
-      }).catch(function(){});
+        if(t){ trCache[ta]=t; saveCache(); }
+        return t||ta;
+      }).catch(function(){ return ta; });
   }
   function setGoogleLang(en){
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        if(!n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        if(!/[\u0B80-\u0BFF]/.test(n.nodeValue)) return NodeFilter.FILTER_REJECT;
+        var tag=n.parentElement&&n.parentElement.tagName;
+        if(tag==="SCRIPT"||tag==="STYLE"||tag==="TEXTAREA") return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }});
+    var nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
     if(!en){
-      document.querySelectorAll("[data-ta]").forEach(function(el){ el.textContent=el.dataset.ta; });
+      nodes.forEach(function(n){ if(n._ta) n.nodeValue=n._ta; });
       return;
     }
-    var nodes=document.querySelectorAll("h1,h2,h3,h4,p,li,.card-title,.feed-title,figcaption,span,a,button,label");
     var i=0;
-    nodes.forEach(function(el){
-      if(el.children.length) return;
-      var t=el.textContent.trim();
-      if(t.length<3||t.length>450) return;
-      if(!/[\u0B80-\u0BFF]/.test(t)) return;
-      setTimeout(function(){ if(lang==="en") translateNode(el); }, i*120);
+    nodes.forEach(function(n){
+      if(!n._ta) n._ta=n.nodeValue;
+      var ta=n._ta.trim();
+      if(ta.length>450) return;
+      setTimeout(function(){
+        if(lang!=="en") return;
+        translateText(ta).then(function(t){ if(lang==="en") n.nodeValue=n._ta.replace(ta,t); });
+      }, i*60);
       i++;
     });
   }
