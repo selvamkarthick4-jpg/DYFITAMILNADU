@@ -1668,6 +1668,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "கோவை, பெரியநாயக்கன்பாளையம் — உலக இரத்ததான தின முகாம் (52 பேர் இரத்ததானம்)",
+  "date": "18 ஜூன் 2023",
+  "iso": "2023-06-18",
+  "img": "assets/images/activities/service/2023-06-18-coimbatore-periyanaickenpalayam-world-blood-donor-day-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid01D35mYoPFKEbJtHKpWpFs5qhyyRr81sdVkBjVEGMzfxMsCeUUCAKMNstNrGg5q93l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "உலக இரத்ததான தினம் (ஜூன் 14) — இரத்ததானம் செய்வோம்! உயிர் காப்போம்! — விழிப்புணர்வு போஸ்டர்",
   "date": "13 ஜூன் 2023",
   "iso": "2023-06-13",
@@ -2827,6 +2839,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாநகர் — பொன்மலை தியாகிகள் 75வது நினைவு இரத்ததான முகாம் (DREU–DYFI)",
+  "date": "6 செப்டம்பர் 2021",
+  "iso": "2021-09-06",
+  "img": "assets/images/activities/service/2021-09-06-trichy-ponmalai-martyrs-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02hMHYK16Vj8Q8AFpEEbXreGFFpGssDXcjUw24ACxhcEJ7t4LPGH3hpPVzowMCwqjjl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "கோவை — வ.உ.சி. / பாரதி அஞ்சலி",
@@ -2856,6 +2880,18 @@ window.DYFI_FEED=[
   "iso": "2021-09-05",
   "img": "assets/images/activities/service/2021-09-05-vadachennai-perambur-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0zYhiwBzKxUeHUq5r7SryUguUSB2sNFCv52Yi5t8hPeAHHezDRm4spjtx8U5MbeBkl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "காஞ்சிபுரம் நகரம், முருகன் காலனி — தோழர் என். மோகன் 2வது நினைவு நாள் இரத்ததான முகாம் (56 யூனிட்)",
+  "date": "24 ஆகஸ்ட் 2021",
+  "iso": "2021-08-24",
+  "img": "assets/images/activities/service/2021-08-24-kanchipuram-murugan-colony-mohan-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0KRRfdxMMNCQtecTiaihTK9FnBydCG2Cakqefx6Ft5eA75tvTiQ6LMZeSmHZvzS2vl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -3201,6 +3237,30 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தென்சென்னை மாவட்டம், பல்லாவரம் — பகத்சிங் நினைவு நாள் இரத்ததான முகாம்",
+  "date": "14 மார்ச் 2021",
+  "iso": "2021-03-14",
+  "img": "assets/images/activities/service/2021-03-14-south-chennai-pallavaram-bhagat-singh-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid06XmpxVSFkEQ53GcG6YWCcG4y8R4xwn27187ccjgXNbybUkGXYb9AYUxJjwUz6nYVl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கன்னியாகுமரி மாவட்டம், செட்டிச்சர்விளை — மகளிர் தின இரத்ததான முகாம்",
+  "date": "6 மார்ச் 2021",
+  "iso": "2021-03-06",
+  "img": "assets/images/activities/service/2021-03-06-kanyakumari-chetticharvilai-womens-day-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023NjhLqEvCtxTYVBiAMduct29W2XgHZJZU49dun6MMNk6vwETZsX7w2ZuKLnEGTLbl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "இந்தி திணிப்பை அனுமதியோம் — மத்திய அரசுக்கு வாலிபர் சங்கம் கடும் கண்டனம்",
@@ -3544,6 +3604,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் — கொரோனா காலத்தில் 237 பேர் இரத்ததானம் — அரசு மருத்துவமனை இரத்த வங்கி பாராட்டுச் சான்றிதழ்",
+  "date": "8 அக்டோபர் 2020",
+  "iso": "2020-10-08",
+  "img": "assets/images/activities/service/2020-10-08-tiruvallur-blood-donation-certificate-237-donors-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3336422116426801&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -4267,6 +4339,18 @@ window.DYFI_FEED=[
   "iso": "2020-05-04",
   "img": "assets/images/activities/service/2020-05-04-erode-bhavani-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=2901605426575141&set=a.356289193198822",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "ஈரோடு நகரம் — அரசு தலைமை மருத்துவமனையில் இரத்ததான முகாம் (7 தோழர்கள்)",
+  "date": "2 மே 2020",
+  "iso": "2020-05-02",
+  "img": "assets/images/activities/service/2020-05-02-erode-government-hospital-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02FMy8H1tCD7UHv4SM8RBnkWRMXWHVfXfjFbq7SNfyuGHBUKRkiBhsfHrV4MV4UFYTl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
