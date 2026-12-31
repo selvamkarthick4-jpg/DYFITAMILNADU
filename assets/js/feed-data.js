@@ -2405,6 +2405,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் அரசு மருத்துவக் கல்லூரி மருத்துவமனை — DYFI & TNMSRA இணைந்து நடத்திய இரத்த தான முகாம்",
+  "date": "7 மே 2022",
+  "iso": "2022-05-07",
+  "img": "assets/images/activities/service/2022-05-07-dindigul-gmc-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05gdRG4Aa98jkChKSuWRTYRFPDdjXM6bjR3npGKfLBaN4uqL7AKgkQpTp9oCPkHbSl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "movements",
   "label": "இயக்கங்கள்",
   "title": "கோவை இளைஞர் வேலைவாய்ப்பு சைக்கிள் பிரச்சாரம்",
@@ -3118,6 +3130,18 @@ window.DYFI_FEED=[
   "body": "பழங்குடியின உண்டு உறைவிடப் பள்ளி மாணவர்களுக்கு, உணவிற்கான அரசின் உதவியை வாலிபர் சங்கம் வரவேற்கிறது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருப்பூர் மாவட்டம், ஊத்துக்குளி சமுதாயக் கூடம் — அம்பேத்கர் நினைவு தின இரத்த தான முகாம் (20 யூனிட்)",
+  "date": "7 டிசம்பர் 2020",
+  "iso": "2020-12-07",
+  "img": "assets/images/activities/service/2020-12-07-tiruppur-uthukuli-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3498996106836067&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "நிவர் புயலில் இருந்து மக்களை பாதுகாத்திடுக",
@@ -3312,6 +3336,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம் — 8 முகாம்களில் 310 பேர் + தனிநபர்களாக 198 பேர், மொத்தம் 508 பேர் இரத்த தானம்",
+  "date": "21 ஆகஸ்ட் 2020",
+  "iso": "2020-08-21",
+  "img": "assets/images/activities/service/2020-08-21-dindigul-blood-donation-summary-508-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3188033051265709&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -3589,6 +3625,30 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாநகர் — உலக இரத்த கொடையாளர்கள் தினம் / தோழர் அசோக் நினைவு நாள் இரத்ததான முகாம் (21 யூனிட்) (7 புகைப்படங்களில் 6)",
+  "date": "14 ஜூன் 2020",
+  "iso": "2020-06-14",
+  "img": "assets/images/activities/service/2020-06-14-trichy-ashok-memorial-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid026NbhLF92LAab3dvrmEisGmQQJqVXWgxTznJUHMj9yxVHEpwNz7oKGrj7RjMGjtQAl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "உதிரம் கொடுப்போம்! உயிர் காப்போம்!! — உலக இரத்த கொடையாளர் தின வாழ்த்து",
+  "date": "14 ஜூன் 2020",
+  "iso": "2020-06-14",
+  "img": "assets/images/activities/service/2020-06-14-world-blood-donor-day-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0382bPMAekwHvmVYGAj47nTBb3Gi3eThg5XgXcqcaZ1Ggz37SfPcebvaJsXSCFHJVml",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "மதுரை புறநகர் உசிலம்பட்டி — தோழர் அசோக் முதலாம் ஆண்டு நினைவு நாள் மரக்கன்று நடுதல்",
@@ -3617,6 +3677,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2020-06-12-ashok-first-year-memorial-poster-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0c3e9YqdLG767oLzHE3nRUPeuB3xEtswwMgqR6jwSRhcsQE7n1tb4Zcs5xnTXDWFml",
   "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "பெருந்துறை — தோழர் அசோக் முதலாம் ஆண்டு நினைவு நாள் வீரவணக்கம் மற்றும் இரத்ததான முகாம் (அரசு மருத்துவக் கல்லூரி இரத்த வங்கி)",
+  "date": "12 ஜூன் 2020",
+  "iso": "2020-06-12",
+  "img": "assets/images/activities/service/2020-06-12-perundurai-ashok-memorial-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02a22DfpA6esb7uEDxD5KkDSLhSDEKMpTBgqVRTKR6du8LEzLwVJtc7yvG86YC7WsKl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
