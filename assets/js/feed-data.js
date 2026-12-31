@@ -39,7 +39,7 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
-  "title": "கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனை — இரத்த தான முகாம் (20 தானதாரர்கள்) (13 புகைப்படங்களில் 6)",
+  "title": "கரூர் அரசு மருத்துவக் கல்லூரி மருத்துவமனை — இரத்த தான முகாம் (20 தானதாரர்கள்)",
   "date": "29 டிசம்பர் 2026",
   "iso": "2026-12-29",
   "img": "assets/images/activities/service/2026-12-29-karur-blood-donation-camp-01.webp",
@@ -1786,6 +1786,16 @@ window.DYFI_FEED=[
  {
   "cat": "movements",
   "label": "இயக்கங்கள்",
+  "title": "அரியலூர் மாவட்டம் — ஜெயங்கொண்டம் — 1 கோடி கையெழுத்து இயக்கம்",
+  "date": "24 பிப்ரவரி 2023",
+  "iso": "2023-02-24",
+  "img": "assets/images/anti-drug/2023-02-24-ariyalur-jayamkondam-signature-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0zt9D5GLDCsuqhAvrsCkqh4cHiBPeGo2cswpA5MmmVJxefD8izXfM3w3g4i1F6hTJl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
   "title": "புதுக்கோட்டை மாவட்டம் — கையெழுத்து இயக்கம் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம்",
   "date": "23 பிப்ரவரி 2023",
   "iso": "2023-02-23",
@@ -1811,6 +1821,26 @@ window.DYFI_FEED=[
   "iso": "2023-02-22",
   "img": "assets/images/anti-drug/2023-02-22-kabilan-vairamuthu-signature-1734-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03561PQbknpgMEnQJnypxc9UnMJCds6duMEkTiWZNWRPBpsenZ6R315xnGVsvKcy6Ll",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வடசென்னை மாவட்டம் — அம்பத்தூர் — கலை நிகழ்ச்சியுடன் கையெழுத்து இயக்கம் துவக்கம்",
+  "date": "21 பிப்ரவரி 2023",
+  "iso": "2023-02-21",
+  "img": "assets/images/anti-drug/2023-02-21-north-chennai-ambattur-signature-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0BH6K1R86AcYKBG35DEtFqctgATCuPUh4L9dKAYBHwpYgFMiVckpW6JmHhv1pfFNNl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "தென்சென்னை மாவட்டம் — பெசன்ட்நகர் கடற்கரை — 1 கோடி கையெழுத்து இயக்கம்",
+  "date": "20 பிப்ரவரி 2023",
+  "iso": "2023-02-20",
+  "img": "assets/images/anti-drug/2023-02-20-south-chennai-besant-nagar-beach-signature-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02zjJ5bdJJaVgyQ2XsYfzMMtdNqRgXiM5ChQ1qRVkGa2c25nbPnTo7GgL7xjZ9B89Ll",
   "page": "anti-drug-signature.html"
  },
  {
