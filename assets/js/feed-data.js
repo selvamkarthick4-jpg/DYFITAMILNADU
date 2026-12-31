@@ -3199,6 +3199,30 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாவட்டம், திருவெறும்பூர் — DYFI 40ஆம் ஆண்டு அமைப்பு தின இரத்த தான முகாம் (150+ பேர் பங்கேற்பு, 56 யூனிட்)",
+  "date": "9 நவம்பர் 2020",
+  "iso": "2020-11-09",
+  "img": "assets/images/activities/service/2020-11-09-trichy-thiruverumbur-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3424123494323329&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வேலூர் மாவட்டம், திமிரி–மாம்பாக்கம் அரசுப் பள்ளி — DYFI 40ஆம் ஆண்டு அமைப்பு தின இரத்த தான முகாம் (26 தானதாரர்கள்)",
+  "date": "9 நவம்பர் 2020",
+  "iso": "2020-11-09",
+  "img": "assets/images/activities/service/2020-11-09-vellore-thimiri-mampakkam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=3423732931029052&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "அரசுப் பள்ளிகளில் ஒப்பந்த அடிப்படையில் பணியாற்றும் தொழிற்கல்வி ஆசிரியர்கள் மற்றும் ஒருங்கிணைப்பாளர்களுக்கு ஊதியம் வழங்கிட உடனடி நடவடிக்கை எடு!",
@@ -3974,6 +3998,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "நாகப்பட்டினம் மாவட்டம், நாகை — நெல்லை தோழர் அசோக் நினைவு இரத்த தான முகாம்",
+  "date": "30 நவம்பர் 2019",
+  "iso": "2019-11-30",
+  "img": "assets/images/activities/service/2019-11-30-nagapattinam-asok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03TKmTLCWnnygaFcYxshMoN1tE6rJpfDPYPMcvPDWtTqEupd3RD7FmfVtoGjQ9EFVl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "திருவள்ளூர் மாவட்டம், கும்மிடிப்பூண்டி — இரத்ததான முகாம்",
   "date": "10 நவம்பர் 2019",
   "iso": "2019-11-10",
@@ -3997,6 +4033,30 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம் (விழுப்புரம் தெற்கு மாவட்டக்குழு) — இரத்த தான முகாம் (51 யூனிட்)",
+  "date": "2 நவம்பர் 2019",
+  "iso": "2019-11-02",
+  "img": "assets/images/activities/service/2019-11-02-kallakurichi-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02W8wSGt1VSjpfd81iBfndQzWq49esrihvVudrHRt7PbyKnK6TjawXhhcDiHJNDikzl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கன்னியாகுமரி மாவட்டம், ஆசாரிப்பள்ளம் — இரத்ததான பாராட்டு நிகழ்வு",
+  "date": "25 அக்டோபர் 2019",
+  "iso": "2019-10-25",
+  "img": "assets/images/activities/service/2019-10-25-kanyakumari-asaripallam-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03vJK1Pcr6k82nyZhtBNkDKSS1mNSqyJ7TQFuXo4cKU54yDk7u9vB1SLrcyyz1pUSl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "நெல்லை RSA நகர் — தோழர் அசோக் சொந்த ஊரில் இரத்ததான முகாம் (27 பேர் இரத்த தானம்)",
   "date": "13 அக்டோபர் 2019",
   "iso": "2019-10-13",
@@ -4014,6 +4074,18 @@ window.DYFI_FEED=[
   "iso": "2019-10-06",
   "img": "assets/images/activities/service/2019-10-06-virudhunagar-rajapalayam-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02phkYARLR1VWeRRXu2w4yADBCABQSXE6uyeBoVaLWiQD8EikJn4itaCnN8C4npaEul",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கன்னியாகுமரி மாவட்டம், மஞ்சால்மூடு — தோழர் அருண் எஸ்.ராஜ் முதலாம் ஆண்டு நினைவு இரத்த தான முகாம் (47 தானதாரர்கள், 3 பெண்கள் உட்பட)",
+  "date": "4 அக்டோபர் 2019",
+  "iso": "2019-10-04",
+  "img": "assets/images/activities/service/2019-10-04-kanyakumari-manjalmoodu-arun-raj-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02xbZSt1BejRYZXiJ1PcUhyKWhQtXAJ2UFKAA86BX6aNJiuMdpCt6rn4EE8MZPQ8qCl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4063,6 +4135,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid06Q8Qj4xvvQ21k9nc5HHpSTdxgD9cpfsh47G9hyhvut2LqXromtozyeL6eqDm9xG8l",
   "page": "press.html",
   "body": "செய்தி வெளியீடு — ஜம்மு காஷ்மீரில் ஜனநாயகமும், கூட்டாட்சிமுறையும் சிதைக்கப்பட்டிருக்கிறது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாவட்டம், ஸ்ரீரங்கம் — தோழர் அசோக் நினைவு இரத்த தான முகாம்",
+  "date": "21 ஜூலை 2019",
+  "iso": "2019-07-21",
+  "img": "assets/images/activities/service/2019-07-21-trichy-srirangam-asok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0LPfmnL3HUbu1QuP7ydxB7aX43kDf78M4M7QsEEDY2mionusXr2TfVmooRKS7Kdjcl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
