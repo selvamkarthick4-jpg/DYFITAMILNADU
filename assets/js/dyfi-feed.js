@@ -7,7 +7,7 @@ if(!window.DYFI_FEED)return;
 document.querySelectorAll("[data-sub-count]").forEach(function(el){el.textContent=window.DYFI_FEED.filter(function(p){return p.sub===el.getAttribute("data-sub-count")}).length});
 document.querySelectorAll("[data-feed-grid]").forEach(function(g){
   var cats=(g.getAttribute("data-cats")||"").split(","),subs=(g.getAttribute("data-subs")||"").split(","),lim=parseInt(g.getAttribute("data-limit")||"6",10)||6;
-  var list=window.DYFI_FEED.filter(function(p){return subs[0]?subs.indexOf(p.sub)>-1:cats.indexOf(p.cat)>-1});
+  var list=g.hasAttribute("data-latest")?window.DYFI_FEED.slice():window.DYFI_FEED.filter(function(p){return subs[0]?subs.indexOf(p.sub)>-1:cats.indexOf(p.cat)>-1});
   g.innerHTML=list.slice(0,lim).map(card).join("")||'<p class="sub">இந்தப் பிரிவில் பதிவுகள் இன்னும் சேர்க்கப்படவில்லை — விரைவில் சேர்க்கப்படும்.</p>';
 });
 var grid=document.getElementById("feedGrid"); if(!grid)return;
