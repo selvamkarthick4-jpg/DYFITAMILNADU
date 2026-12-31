@@ -1,5 +1,18 @@
 /* English translations of DYFI_FEED post titles (manual translation). */
 window.DYFI_TITLE_EN = {
+ "திருவாரூரில் நீதி கேட்டு DYFI போராட்டம் (காணொளி) — கள்ளக்குறிச்சி MLA அருள் விக்னேஷை கைது செய், பதவி விலக வேண்டும்": "DYFI Protest for Justice in Thiruvarur (Video) — Arrest Kallakurichi MLA Arul Vignesh, He Must Resign",
+ "பத்திரிகை செய்தி — தவெக MLA அருள் விக்னேஷ் உடனடியாகப் பதவி விலக வேண்டும்! குற்றவியல் நடவடிக்கை எடுத்து கைது செய்ய வேண்டும்!": "Press Release — TVK MLA Arul Vignesh Must Resign Immediately! Take Criminal Action and Arrest Him!",
+ "துறைமுகம் பகுதி பிரகாசம் சாலையில் விலைவாசி உயர்வுக்கு எதிரான கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise at Prakasam Salai, Thuraimugam Area",
+ "பல்லாவரத்தில் விலைவாசி உயர்வை கட்டுப்படுத்த கோரி கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest in Pallavaram Demanding Control of the Price Rise",
+ "கள்ளக்குறிச்சி MLA அருள்விக்னேஷை உடனடியாகக் கைது செய்ய வலியுறுத்தி DYFI கண்டன ஆர்ப்பாட்டம்": "DYFI Condemnation Protest Demanding the Immediate Arrest of Kallakurichi MLA Arulvignesh",
+ "மயிலாடுதுறை குத்தாலம் கிழக்கு ஒன்றியம் பெரம்பூர் கடைவீதியில் விலைவாசி உயர்வுக்கு எதிரான கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise at Perambur Bazaar, Kuthalam East Union, Mayiladuthurai",
+ "மயிலாடுதுறை கடலங்குடியில் விலைவாசி உயர்வை கட்டுப்படுத்த வலியுறுத்தி கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest at Kadalangudi, Mayiladuthurai, Demanding Control of the Price Rise",
+ "திருவாரூர் குடவாசல் தெற்கு ஒன்றியத்தில் விலைவாசி உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise in Kudavasal South Union, Thiruvarur",
+ "திருவாரூர் குடவாசல் வடக்கு மருதவாஞ்சேரி கடைத்தெருவில் விலைவாசி உயர்வை கண்டித்து ஆர்ப்பாட்டம்": "Protest Against the Price Rise at Maruthavanjeri Bazaar, Kudavasal North, Thiruvarur",
+ "குழந்தைகள் தின விழா கேக் ஏக்கத்தில் 21 லட்சம் அங்கன்வாடி குழந்தைகள் — அங்கன்வாடி குழந்தைகளுக்கும் உடனடியாக கேக் வழங்க வேண்டும்": "21 Lakh Anganwadi Children Longing for Children’s Day Cake — Provide Cake to Anganwadi Children Immediately",
+ "எழும்பூர் பகுதி புரசைவாக்கம் வெள்ளலார் தெருவில் விலைவாசி உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise at Vellalar Street, Purasaiwalkam, Egmore Area",
+ "விழுப்புரம் வட்டக்குழு சார்பாக விலைவாசி உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise by the Villupuram Block Committee",
+ "விழுப்புரம் மாவட்டம் கண்டாச்சிபுரம் வட்டக்குழு சார்பாக விலைவாசி உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்": "Condemnation Protest Against the Price Rise by the Kandachipuram Block Committee, Villupuram District",
  "திருச்செந்தூரில் DYFI கண்டன ஆர்ப்பாட்டம் — விலைவாசி உயர்வு, தூத்துக்குடி படுகொலைகள், கள்ளக்குறிச்சி MLA பதவி விலகல், உள்ளூர் பிரச்சனைகள்": "DYFI Condemnation Protest in Thiruchendur — Price Rise, Thoothukudi Murders, Kallakurichi MLA Resignation and Local Issues",
  "கள்ளக்குறிச்சி சட்டமன்ற உறுப்பினர் கைது — தொடர் போராட்டத்திற்கு கிடைத்த வெற்றி!": "Kallakurichi MLA Arrested — A Victory for the Sustained Protest!",
  "இந்திய அரசியல் சாசன தினம் — நவம்பர் 26: மதச்சார்பற்ற ஜனநாயக இந்திய அரசமைப்பை பாதுகாப்போம்!": "Indian Constitution Day — 26 November: Protect the Secular Democratic Constitution of India!",
