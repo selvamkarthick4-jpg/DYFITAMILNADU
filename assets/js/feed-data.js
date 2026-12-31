@@ -542,6 +542,18 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை — பணி நிரந்தரம் உள்ளிட்ட 10 அம்ச கோரிக்கைகளை வலியுறுத்தி போராடும் செவிலியர்களுக்கு DYFI ஆதரவு, அரசு மருத்துவக் கல்லூரி மருத்துவமனை முன்பு",
+  "date": "23 டிசம்பர் 2025",
+  "iso": "2025-12-23",
+  "img": "assets/images/activities/protests/2025-12-23-pudukkottai-nurses-protest-support-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0qEmXnSDfwEkywEVHkAWxFRCjTthup669aVuxkaAVs8He5B9yFE9MqvJfigJ9gUj2l",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "திண்டுக்கல் காத்திருப்பு போராட்டம் (ரயில்)",
   "date": "19 டிசம்பர் 2025",
   "iso": "2025-12-19",
@@ -550,6 +562,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தர்மபுரி — குடிப்பட்டி அரசு உயர்நிலைப் பள்ளி மாணவி பாலியல் கொடுமை: ஆசிரியரை கைது செய்யக்கோரி, குற்றத்தை மறைத்த கல்வித் துறை மற்றும் காவல் துறையை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
+  "date": "16 டிசம்பர் 2025",
+  "iso": "2025-12-16",
+  "img": "assets/images/activities/protests/2025-12-16-dharmapuri-gudipatti-school-teacher-arrest-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid035ppQuHFYav83kme9XZcHEhPkRfyTJ9ZwERY222ZAVZw1DfaUXxGYD1MtWcm89VC6l",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "conferences",
@@ -1335,6 +1359,18 @@ window.DYFI_FEED=[
   "iso": "2024-10-10",
   "img": "assets/images/activities/protests/2024-10-10-arakkonam-samsung-workers-protest-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0UeZCpGC8DNfAYb2yDRKkTRcRPVfUaysifA2psmJmAotfxcgLEYGDc28Xhzf8HM27l",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருப்பூர் — சாம்சங் தொழிலாளர்களுக்கு ஆதரவாக ஆர்ப்பாட்டம்",
+  "date": "10 அக்டோபர் 2024",
+  "iso": "2024-10-10",
+  "img": "assets/images/activities/protests/2024-10-10-tiruppur-samsung-workers-support-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03WbpNeUrUz7DV8DAyUtyYxp3pX6px3Z3B99SeQpdkME9qUGaLscHDDdDCwcXqU9jl",
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
@@ -3117,6 +3153,18 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "நாமக்கல் மாவட்டம் எருமப்பட்டி — நீட் தேர்வை நிரந்தரமாக ரத்து செய்யக் கோரி கண்டன ஆர்ப்பாட்டம்",
+  "date": "19 செப்டம்பர் 2021",
+  "iso": "2021-09-19",
+  "img": "assets/images/activities/protests/2021-09-19-namakkal-erumapatti-neet-cancel-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02muaGhTZ6Nx9mWzrBHxnfMjce7pNqwAWZdgt1kwcushAWqSUwZV4LdvQSWLPmTtXBl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "கடலூர் மாவட்டம், சிதம்பரம் பேருந்து நிலையம் எதிரில் — நீட் தேர்வை ரத்து செய்ய வலியுறுத்தியும், டெல்லியில் கொலை செய்யப்பட்ட காவல் துறை பெண் அதிகாரி ஷபியாவிற்கு நீதி கேட்டும் SFI–DYFI கண்டன ஆர்ப்பாட்டம்",
   "date": "12 செப்டம்பர் 2021",
   "iso": "2021-09-12",
@@ -3195,6 +3243,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கடலூர் மாவட்டம் ஸ்ரீமுஷ்ணம் — கேஸ், பெட்ரோல், டீசல் விலை உயர்வை கண்டித்து சிலிண்டருக்கு இறுதி சடங்கு நடத்தும் போராட்டம்",
+  "date": "5 செப்டம்பர் 2021",
+  "iso": "2021-09-05",
+  "img": "assets/images/activities/protests/2021-09-05-cuddalore-srimushnam-fuel-price-cylinder-funeral-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02mVL5iU18HPp2WM3TmFnNUA4afcfgZHGxFbHRCwpMsZUyf4jdDr3wT9uFNsfvP91Zl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
@@ -5386,6 +5446,18 @@ window.DYFI_FEED=[
   "iso": "2019-01-30",
   "img": "assets/images/activities/protests/2019-01-30-trichy-where-is-my-job-road-roko-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid021uShNYnw9n7V3gziGTvkhgAvvcNEiL6tknkDqXfDVWyg9kZUfq2AiBJKntPCatMpl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "நாகப்பட்டினம் — தமிழக வீதிகளில் வேலை கேட்டு இளைஞர்கள் #WhereIsMyJob (28–30 ஜனவரி 2019)",
+  "date": "28 ஜனவரி 2019",
+  "iso": "2019-01-28",
+  "img": "assets/images/activities/protests/2019-01-28-nagapattinam-whereismyjob-youth-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02GN4uvqQJ6mtLSNuQqW7LYuYFBfyQGHyMrhwwCSyh4CzDHadmcKojakDVatDf2FD3l",
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
