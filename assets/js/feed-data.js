@@ -2714,6 +2714,18 @@ window.DYFI_FEED=[
   "subLabel": "சுற்றுச்சூழல் செயல்பாட்டில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "மதுரை மாநகர் — அரசரடி பெத்தானியாபுரம் — தோழர் என்.சங்கரய்யா 100வது பிறந்தநாள் இரத்ததான முகாம் (அரசு ராஜாஜி மருத்துவமனையுடன்)",
+  "date": "15 ஜூலை 2021",
+  "iso": "2021-07-15",
+  "img": "assets/images/activities/service/2021-07-15-madurai-arasaradi-pethaniyapuram-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05Xg3Jfv9rXd8MS9UNViwCCB8cDVTzxBbAezUQMAmuSbXM2ogetRy8xMxhhHGevTLl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "நீட் தேர்வுக்கு எதிர்ப்பு தெரிவித்ததால் நடிகர் சூர்யாவை மிரட்டுவதா? பாஜக இளைஞர் அணிக்கு கடும் கண்டனம்",
@@ -3218,6 +3230,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் நகரம், சேவியர்பாளையம் — 74வது சுதந்திர தின இரத்ததான முகாம் (40 பேர் பங்கேற்பு, 23 பேர் இரத்ததானம்)",
+  "date": "16 ஆகஸ்ட் 2020",
+  "iso": "2020-08-16",
+  "img": "assets/images/activities/service/2020-08-16-dindigul-xavierpalayam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0i8VxG8TMW4WNAb57o9CgM4Fh9bEnw4Q4USnaNXQorJ55PSmoFZyukNVzqtPwiM3Cl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "மருத்துவப் படிப்புக்கான ஓ.பி.சி இட ஒதுக்கீட்டை வழங்க கோரி DYFI–SFI ஆகஸ்ட்-17 மாநிலம் தழுவிய போராட்ட அறைகூவல்",
@@ -3398,6 +3422,18 @@ window.DYFI_FEED=[
   "body": "உடுமலை சங்கர் சாதி ஆணவப் படுகொலை மேல்முறையீட்டு வழக்கில் சென்னை உயர்நீதி மன்றத் தீர்ப்பை எதிர்த்து தமிழக அரசு உடனடியாக மேல்முறையீடு செய்ய வேண்டும்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கோவை கிழக்கு, சிங்காநல்லூர் — தோழர் அசோக் நினைவு இரத்ததான முகாம் (பி.ஆர்.நடராஜன் எம்.எல்.ஏ. துவக்கி வைத்தார்; 33 யூனிட், 50+ பேர் பங்கேற்பு)",
+  "date": "21 ஜூன் 2020",
+  "iso": "2020-06-21",
+  "img": "assets/images/activities/service/2020-06-21-coimbatore-singanallur-ashok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02gF51nbfv18wTWAG2XbHBvAzYtjo7DzjcururKwUSbxXM71uSFvfQZwKYEbryZZ4Ml",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி — சாதி ஆணவப் படுகொலைக்கு உடந்தை என குற்றம் சாட்டப்பட்ட குளித்தலை காவல்துறை அதிகாரிகள் மீது நடவடிக்கை கோரி",
@@ -3407,6 +3443,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0X1itkLrrZtphvzDCzzqtsc7B7J4a8eiXvX4P2mEmfHqvj7CyF1bPL52MgQMeGmJbl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி — சாதி ஆணவப் படுகொலைக்கு உடந்தை என குற்றம் சாட்டப்பட்ட குளித்தலை காவல்துறை அதிகாரிகள் மீது நடவடிக்கை கோரி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம், சங்கராபுரம் — சே குவேரா பிறந்தநாள் இரத்ததான முகாம் (17 யூனிட்)",
+  "date": "15 ஜூன் 2020",
+  "iso": "2020-06-15",
+  "img": "assets/images/activities/service/2020-06-15-kallakurichi-sankarapuram-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Znv7jVb9FVorvrePR7APnEiDo6LajSWFDcWm6a1dYiXso5P2DyUrjG72rcEqWtaLl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "service",
@@ -3681,6 +3729,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031eoojhUmdzSr2QYskmd3dsBE6QmMGFpU5G5LHFqmRhQMSqM1kriHcdw2YmvinvSZl",
   "page": "press.html",
   "body": "#திருவள்ளுவரை_இழிவுபடுத்தியவர்கள் #மீது_நடவடிக்கை_எடுத்திடுக.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "விருதுநகர் மாவட்டம், ராஜபாளையம் திருவள்ளுவர் மன்றம் — காந்தி ஜெயந்தி இரத்ததான முகாம் (25 பேர் இரத்ததானம்)",
+  "date": "6 அக்டோபர் 2019",
+  "iso": "2019-10-06",
+  "img": "assets/images/activities/service/2019-10-06-virudhunagar-rajapalayam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02phkYARLR1VWeRRXu2w4yADBCABQSXE6uyeBoVaLWiQD8EikJn4itaCnN8C4npaEul",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
