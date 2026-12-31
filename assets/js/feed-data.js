@@ -1207,6 +1207,18 @@ window.DYFI_FEED=[
   "body": "மல்யுத்த வீராங்கனை வினேஷ் போகட் குறித்து மாநிலத் தலைவர் எஸ்.கார்த்திக், மாநிலச் செயலாளர் ஏ.வி.சிங்காரவேலன் அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மயிலாடுதுறை மாவட்டம், திருக்கடையூர் — இளைஞர்களுக்கு வேலைவாய்ப்பு உருவாக்காத ஒன்றிய BJP அரசு பட்ஜெட்டை கண்டித்து கண்டன ஆர்ப்பாட்டம் (29.07.2024)",
+  "date": "30 ஜூலை 2024",
+  "iso": "2024-07-30",
+  "img": "assets/images/activities/protests/2024-07-30-thirukkadaiyur-employment-budget-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0kwSZQWX6dY36hJTAE4YWWLSCACdnxz7kxva8y1oViQ59MB5mjtvHNthWQWohGYMgl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "கள்ளச்சாராயத்திற்கு எதிரான போராட்டத்தை காவல்துறைக்கு எதிரான போராட்டமாக மாற்ற நினைக்கிறதா காவல்துறை !",
@@ -1216,6 +1228,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0sFx4fRmeQ7wpa8m99ngxxKH1LcZdJYQp3hDPPNLGGa4YUgscSAd77nK9tBDBvjGol",
   "page": "press.html",
   "body": "கள்ளச்சாராயத்திற்கு எதிரான போராட்டத்தை காவல்துறைக்கு எதிரான போராட்டமாக மாற்ற நினைக்கிறதா காவல்துறை !\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "விருதுநகர் மாவட்டம் — கள்ளச்சாராய விற்பனையை தடுத்து நிறுத்தி உறுதியான நடவடிக்கை எடுக்க வலியுறுத்தி DYFI–AIDWA கண்டன ஆர்ப்பாட்டம்",
+  "date": "21 ஜூன் 2024",
+  "iso": "2024-06-21",
+  "img": "assets/images/activities/protests/2024-06-21-virudhunagar-illicit-liquor-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02WJmZbbDQgHqGKauWhaoh22rxGkARt77qicsn6LxpyNJMP3A7McRcBVUNm3N2mr3jl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -1678,6 +1702,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை மாவட்டக்குழு — திருச்சி காட்டூர் அம்மாக்குளம் கிளை செயலாளர் தவ்ஃபீக் மீது கொலைவெறி தாக்குதல் நடத்தியவர்களை கைது செய்ய வலியுறுத்தி ஆர்ப்பாட்டம்",
+  "date": "16 ஜூன் 2023",
+  "iso": "2023-06-16",
+  "img": "assets/images/activities/protests/2023-06-16-pudukkottai-trichy-kattur-attack-arrest-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid025DDW9CU5Xd9JyicJHZqwHsS7GRe6kyAo4MxGjs4PqMuJFQShcXXbwBvcQBiY4rcWl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "உலக இரத்ததான தினம் (ஜூன் 14) — இரத்ததானம் செய்வோம்! உயிர் காப்போம்! — விழிப்புணர்வு போஸ்டர்",
@@ -2110,6 +2146,18 @@ window.DYFI_FEED=[
   "img": "assets/images/anti-drug/2023-02-06-campaign-launch-poster-0913-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0yDpTSWezPDZonJzd8CqiJi4MiqAWQaqq4JFY15cLP7RWPxEe9PLD4C547xLVUykhl",
   "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருவள்ளூர் மாவட்டம் — வேங்கைவயல் குடிநீர் தொட்டியில் மலம் கலந்தவர்களை உடனடியாக கைது செய்ய வலியுறுத்தி கண்டன ஆர்ப்பாட்டம்",
+  "date": "22 ஜனவரி 2023",
+  "iso": "2023-01-22",
+  "img": "assets/images/activities/protests/2023-01-22-tiruvallur-vengaivayal-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0V432gbpZyaxDybjYE4ekESxg4vVn4i2FbL5ai1CYdLuxkU3pBkYX4fGK7xxZXGeEl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -3151,6 +3199,18 @@ window.DYFI_FEED=[
   "iso": "2021-05-22",
   "img": "assets/images/activities/service/2021-05-22-rishivandiyam-kallakurichi-govt-hospital-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0xUa7rFnEkSEcuJT9wwpTgWY1p71Zh1K3mUj7xWn9MbpU5FDJs8SqfLfdqoxztJ6nl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வடசென்னை, R.K. நகர் பகுதி — RSRM மருத்துவமனையில் இரத்ததானம் (3 பெண் தோழர்கள் உட்பட 10 பேர்)",
+  "date": "20 மே 2021",
+  "iso": "2021-05-20",
+  "img": "assets/images/activities/service/2021-05-20-vadachennai-rk-nagar-rsrm-hospital-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02wwfWUuvxRqyaxwoSzDWwjJmq66PU6MiSQJfX7Ss2WUgd9HaRM2zoydjKsi97pZcLl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
