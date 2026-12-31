@@ -72,6 +72,28 @@
     var btn = document.getElementById("langToggle");
     if (btn) { btn.textContent = lang === "en" ? "தமிழ்" : "English"; btn.setAttribute("aria-pressed", lang === "en" ? "true" : "false"); }
   }
+
+  function loadGoogleTranslate(){
+    if(document.getElementById("google_translate_element")) return;
+    var d=document.createElement("div"); d.id="google_translate_element"; d.style.display="none";
+    document.body.appendChild(d);
+    window.googleTranslateElementInit=function(){
+      new google.translate.TranslateElement({pageLanguage:"ta",includedLanguages:"en,ta",autoDisplay:false},"google_translate_element");
+    };
+    var sc=document.createElement("script");
+    sc.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    document.body.appendChild(sc);
+  }
+  function setGoogleLang(en){
+    loadGoogleTranslate();
+    var tries=0;
+    var iv=setInterval(function(){
+      var sel=document.querySelector(".goog-te-combo");
+      tries++;
+      if(sel){ sel.value=en?"en":"ta"; sel.dispatchEvent(new Event("change")); clearInterval(iv); }
+      else if(tries>40) clearInterval(iv);
+    },300);
+  }
   function injectHeaderTools() {
     var bar = document.querySelector("header.site .bar");
     if (!bar || document.getElementById("langToggle")) return;
@@ -82,7 +104,7 @@
     var menuBtn = document.getElementById("menuBtn");
     if (menuBtn) bar.insertBefore(tools, menuBtn); else bar.appendChild(tools);
     document.getElementById("langToggle").addEventListener("click", function () {
-      applyLang(lang === "en" ? "ta" : "en");
+      var next=lang === "en" ? "ta" : "en"; applyLang(next); setGoogleLang(next==="en");
     });
   }
 
@@ -269,6 +291,6 @@
     });
   }
 
-  function init() { injectHeaderTools(); applyLang(lang); initSearch(); initDistricts(); initJoin(); }
+  function init() { injectHeaderTools(); applyLang(lang); if(lang==="en") setGoogleLang(true); initSearch(); initDistricts(); initJoin(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
 })();
