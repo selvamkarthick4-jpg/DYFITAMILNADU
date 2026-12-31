@@ -1598,6 +1598,16 @@ window.DYFI_FEED=[
   "page": "anti-drug-signature.html"
  },
  {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "ஆசிய கபடி சாம்பியன்ஷிப் — ஜப்பானை வீழ்த்தி இந்தியா வெற்றி — வாழ்த்துக்கள் (21:49)",
+  "date": "29 ஜூன் 2023",
+  "iso": "2023-06-29",
+  "img": "assets/images/activities/culture/2023-06-29-asian-kabaddi-championship-india-win-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid09x6ghJPspv5K312fK3m8M671fZXxifWa3zdqkB9MXUcv3ogEPAFHUngbrSjzk4NKl",
+  "page": "activities.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கை செய்தி — வட சென்னை மாதவரம் DYFI சார்பாக +2 மாணவர்களுக்கான உயர்கல்வி வழிகாட்டுதல் நிகழ்ச்சி",
@@ -1756,6 +1766,16 @@ window.DYFI_FEED=[
  {
   "cat": "movements",
   "label": "இயக்கங்கள்",
+  "title": "திரைக்கலைஞர் யோகி பாபு கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (10:34)",
+  "date": "3 மார்ச் 2023",
+  "iso": "2023-03-03",
+  "img": "assets/images/anti-drug/2023-03-03-yogi-babu-signature-1034-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0387Hkot74rgqUsBkRWbFr3tFrQyENjebQnYqb46Kh4dEUygaGFGtDyLwvomXM6Vb6l",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
   "title": "நியூஸ் தமிழ் ஊடக ஊழியர்கள் கையெழுத்திட்டனர் — ஊடகவியலாளர் தினேஷ் தலைமை — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம்",
   "date": "27 பிப்ரவரி 2023",
   "iso": "2023-02-27",
@@ -1786,11 +1806,51 @@ window.DYFI_FEED=[
  {
   "cat": "movements",
   "label": "இயக்கங்கள்",
+  "title": "பாடலாசிரியர் எழுத்தாளர் கபிலன் வைரமுத்து கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (17:34)",
+  "date": "22 பிப்ரவரி 2023",
+  "iso": "2023-02-22",
+  "img": "assets/images/anti-drug/2023-02-22-kabilan-vairamuthu-signature-1734-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03561PQbknpgMEnQJnypxc9UnMJCds6duMEkTiWZNWRPBpsenZ6R315xnGVsvKcy6Ll",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
   "title": "திரைக்கலைஞர் மைம் கோபி கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் (சுவரொட்டி)",
   "date": "19 பிப்ரவரி 2023",
   "iso": "2023-02-19",
   "img": "assets/images/anti-drug/2023-02-19-mime-gopi-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0EccVLYWjEoe3pxdrBzWkF3aeLcV5bC2yBKUvgveCJZk9FbsxLPQH5KSUCGpkY4ozl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நடிகர் கார்த்தி கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (19:23)",
+  "date": "18 பிப்ரவரி 2023",
+  "iso": "2023-02-18",
+  "img": "assets/images/anti-drug/2023-02-18-karthi-signature-1923-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02eYZbw2YJTRbNbdD7Qd6ZjRTrkW9n6XhhxjbAuAaMr1BUGipWtgStfZzeeYzKqSWhl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மக்கள் செல்வன் விஜய்சேதுபதி கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (10:01)",
+  "date": "18 பிப்ரவரி 2023",
+  "iso": "2023-02-18",
+  "img": "assets/images/anti-drug/2023-02-18-vijay-sethupathi-signature-1001-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0WFvtF5DEHt7TSskBjFP8BGbUpZdnZkMeaqB7rqFbWwo9XeDvuveuN7fxuQHgXFf4l",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "ஊடகவியலாளர் எழுத்தாளர் சமஸ் கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (08:34)",
+  "date": "18 பிப்ரவரி 2023",
+  "iso": "2023-02-18",
+  "img": "assets/images/anti-drug/2023-02-18-samas-signature-0834-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid036MiwNAZZdfgvjusX4FJEANbBjABafyJkFLGbYx9h8R3SnZNeHbsB1W9PeLiUxRr2l",
   "page": "anti-drug-signature.html"
  },
  {
@@ -1824,6 +1884,26 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0mKPhv1ahPoJVQFafArFzvj7GLDmZT43TLP4bm1MTtcAsvvGhL1MvNKQcMXaaDcWjl",
   "page": "press.html",
   "body": "ஊடகங்களுக்கு ஒரு வழிகாட்டியாய் புதிய தலைமுறை தொலைக்காட்சி — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் (சுவரொட்டி)\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "திரைக்கலைஞர் ஆவுடையப்பன் கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (20:20)",
+  "date": "16 பிப்ரவரி 2023",
+  "iso": "2023-02-16",
+  "img": "assets/images/anti-drug/2023-02-16-avudaiyappan-signature-2020-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0XXY9guYRrYXjurdWqEezpm6KuyVpjVy5JzcGTvPUX7aW3coujr5Lu4hGDNs4RrJVl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "திரைக்கலைஞர் கார்த்திகேயன் கையெழுத்திட்டார் — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (14:21)",
+  "date": "16 பிப்ரவரி 2023",
+  "iso": "2023-02-16",
+  "img": "assets/images/anti-drug/2023-02-16-karthikeyan-signature-1421-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0hTjHvwtG6AC54HFUgzsMBZojpJaLKLJSXwZKThfgTfvsLGxshdxyjhcExmJbD38ml",
+  "page": "anti-drug-signature.html"
  },
  {
   "cat": "press",
