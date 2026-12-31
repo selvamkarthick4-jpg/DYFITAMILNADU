@@ -2122,6 +2122,30 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தஞ்சாவூர் மாவட்டம் — 2021–2022 சிறந்த இரத்ததானதாரர்களுக்கு மாவட்ட ஆட்சித்தலைவர் விருது மற்றும் சான்றிதழ்",
+  "date": "8 டிசம்பர் 2022",
+  "iso": "2022-12-08",
+  "img": "assets/images/activities/service/2022-12-08-thanjavur-blood-donor-felicitation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0yBk5jRgAuYEyveGgS366nk7tx4ybYX6PDFMdz5yMcc2FdGtSU27TW5uFwPhznTitl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாவட்டம் — உலக எய்ட்ஸ் தினம் — இரத்ததான சேவைக்கு மாவட்ட ஆட்சியர் அலுவலகத்தில் பாராட்டு",
+  "date": "6 டிசம்பர் 2022",
+  "iso": "2022-12-06",
+  "img": "assets/images/activities/service/2022-12-06-trichy-blood-donor-felicitation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid09BeftpDbysUK9jB5FU6g4fiWRPfDxv14EYCGcD4XhMCpzoEF3FaqEUHcBSvqQndwl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "மரடோனா நினைவு",
@@ -3244,6 +3268,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம், கன்னிவாடி — வ.உ.சி. பிறந்த தின இரத்த தான முகாம் (40 பேர் பங்கேற்பு, 21 பேர் இரத்ததானம்)",
+  "date": "6 செப்டம்பர் 2020",
+  "iso": "2020-09-06",
+  "img": "assets/images/activities/service/2020-09-06-dindigul-kannivadi-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0LLwRDGAvGVBRUycwjYzR3E5rMEF3GpJoze3tQetvWjgEY2Gqp6EQmesLi22y9gC6l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "நீட் தேர்வை ரத்து செய்",
@@ -3370,6 +3406,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid021prcRZpCUhvKSPkYNKQF88gQxWAfzVLb7Ts8FrkWRidPep3AVGSr7qJnzf2EkpiHl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி:13/07/2020 — UGC செமஸ்டர் தேர்வை திரும்பப் பெறுக\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கரூர் மாவட்டம், கிருஷ்ணராயபுரம் — சே குவேரா பிறந்த நாள் இரத்த தான முகாம் (26 பேர் இரத்ததானம்)",
+  "date": "11 ஜூலை 2020",
+  "iso": "2020-07-11",
+  "img": "assets/images/activities/service/2020-07-11-karur-krishnarayapuram-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0nUZFmtPCBJo9aeBTRfUszxdx5aHUW84WayVpeidNjmVFwaLULSTdBkVeTBbAZfEhl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -3569,6 +3617,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2020-06-12-ashok-first-year-memorial-poster-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0c3e9YqdLG767oLzHE3nRUPeuB3xEtswwMgqR6jwSRhcsQE7n1tb4Zcs5xnTXDWFml",
   "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "விழுப்புரம் மாவட்டம், முண்டியம்பாக்கம் அரசு மருத்துவக்கல்லூரி மருத்துவமனை — இரத்த தான முகாம் (20 பேர் இரத்ததானம்)",
+  "date": "5 ஜூன் 2020",
+  "iso": "2020-06-05",
+  "img": "assets/images/activities/service/2020-06-05-villupuram-mundiyambakkam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0CkPJyha5Dvy5hmjj4Dm2SdikfcZZ4rkCZP3hRhUPhewsXsExAeHijCuxvL7UbY9sl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
