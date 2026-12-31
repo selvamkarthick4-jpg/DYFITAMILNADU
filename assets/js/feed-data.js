@@ -550,6 +550,18 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மதுரை மாநகர் — போக்சோ வழக்கில் குற்றவாளிகளை கைது செய்ய மறுக்கும் காவல்துறையை கண்டித்து DYFI–AIDWA காவல்நிலைய முற்றுகை போராட்டம்",
+  "date": "10 நவம்பர் 2025",
+  "iso": "2025-11-10",
+  "img": "assets/images/activities/protests/2025-11-10-madurai-pocso-police-station-siege-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0DsUV8VPkXnS9fAxFYaadFD6cKVQir2irdKyQ1EUm6McQ5KFSMrdhLYKE78Ksrbfhl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "திருவாரூர் மாவட்ட பேரவை — புதிய நிர்வாகிகள்",
@@ -2314,6 +2326,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஆளுநர் ஆர்.என்.ரவியை கண்டித்து DYFI–SFI ஆளுநர் மாளிகை முற்றுகை போராட்டம்",
+  "date": "28 டிசம்பர் 2022",
+  "iso": "2022-12-28",
+  "img": "assets/images/activities/protests/2022-12-28-governor-house-siege-rn-ravi-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ZUF2k4Rqvs2RpDhsvbGNREqXKE2U21cWSPf5Vmrgg1TmVsLSawBRiMdr6T1yfTiyl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "விருதுநகர் நகரக் குழு, பாத்திமா நகர் கிளை — தோழர் பிலிப் முதலாம் ஆண்டு நினைவு இரத்த தான முகாம் — அரசு மருத்துவமனை இரத்த வங்கி",
@@ -3507,6 +3531,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0usrv9Lc9m9cNqDV9xh7By24PPgxhTWDTcvtSbEyh8gYncjHrwV6PbvoKJC2sgzoil",
   "page": "press.html",
   "body": "ஊரக வளர்ச்சித் துறையில் முறைகேடான முறையில் ஓவர்சியர் பணியிடங்கள் நிரப்பும் தமிழக அரசு — DYFI கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "இராயபுரம் — வேளாண் சட்டங்களை திரும்ப பெற வலியுறுத்தி பொதுக்கூட்டம்",
+  "date": "6 பிப்ரவரி 2021",
+  "iso": "2021-02-06",
+  "img": "assets/images/activities/protests/2021-02-06-royapuram-farm-laws-protest-rights-meeting-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0BhSror4w2tBVYW4FFFNBn35JJrhFMoCbypSjTtH82zY6M1QaJjep69aKG5G7RDskl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -5150,6 +5186,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை — மாவட்ட காவல் கண்காணிப்பாளரை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
+  "date": "16 மார்ச் 2019",
+  "iso": "2019-03-16",
+  "img": "assets/images/activities/protests/2019-03-16-pudukkottai-sp-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0KUbPB4sv8QmKPT4bxHEMUeRjJSGC4wNWSf2zUs6UbeqdFYtrV87BXxrrnWYwp1pil",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
