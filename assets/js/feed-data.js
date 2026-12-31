@@ -401,6 +401,18 @@ window.DYFI_FEED=[
   "body": "கோவையில் 10 வயது சிறுமி கடத்தப்பட்டு, படுகொலை செய்யப்பட்டது கண்டன அறிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தென்சென்னை, தந்தை பெரியார் நகர் (செம்மஞ்சேரி) — பகத்சிங் / ராஜ்குரு / சுக்தேவ் நினைவு இரத்ததான முகாம்",
+  "date": "23 மார்ச் 2026",
+  "iso": "2026-03-23",
+  "img": "assets/images/activities/service/2026-03-23-south-chennai-periyar-nagar-bhagat-singh-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid04z7V7LSPPxfspq8TYqiWRp6nkhRoK46mNUneBK99b2ZX6KwTYbDMAjviPQe1qNHAl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "கும்பகோணம் DYFI–AIDWA அமெரிக்க–இஸ்ரேல் ஈரான் தாக்குதல் / LPG எதிர்ப்பு போராட்டம்",
@@ -2206,6 +2218,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "இராணிப்பேட்டை மாவட்டம், அரக்கோணம் — இரத்ததான முகாம்",
+  "date": "5 டிசம்பர் 2022",
+  "iso": "2022-12-05",
+  "img": "assets/images/activities/service/2022-12-05-ranipet-arakkonam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0SAj5fMCwZ3LDGgmWTVit8AEuENxbK49AFYwptNxExjWDDHLJjq9bqWjxT5bUCNnVl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "மரடோனா நினைவு",
@@ -3108,6 +3132,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருப்பூர் மாவட்ட இரத்ததான கழகம் — திருப்பூர் அரசு மருத்துவமனை இரத்த வங்கிக்கு குளிர்சாதனப் பெட்டி வழங்கல்",
+  "date": "11 மே 2021",
+  "iso": "2021-05-11",
+  "img": "assets/images/activities/service/2021-05-11-tiruppur-govt-hospital-blood-bank-refrigerator-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0tYKfngPGTYo9eZHRzANfT1vBpuyTyBqstmLGyNe34VTBJvrKAKtEhpDTcRJ2UJ35l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "சமூக விரோதிகளுக்கு துணைபோகும் பாதிரிமேடு காவல்துறை மீது நடவடிக்கை எடுக்க வாலிபர் சங்கம் வலியுறுத்தல்",
@@ -3266,6 +3302,18 @@ window.DYFI_FEED=[
   "body": "பத்திரிகை செய்தி — மதுரை AIIMS பேரணி\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவாரூர் மாவட்டம், நன்னிலம் — இரத்ததான முகாம் (30 பேர் இரத்ததானம்)",
+  "date": "20 ஜனவரி 2021",
+  "iso": "2021-01-20",
+  "img": "assets/images/activities/service/2021-01-20-thiruvarur-nannilam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0ibaqCPdTjqNjLkFrgwimqXNwB9z8bVviPWngGS1JRWBothmgJkKgZQYmhSjSsaAel",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "அஞ்சலக கணக்கர் தேர்வு தமிழிலும் எழுதலாம் என மத்திய அரசு அறிவிப்பு — வாலிபர் சங்க போராட்டம் வெற்றி",
@@ -3422,6 +3470,18 @@ window.DYFI_FEED=[
   "iso": "2020-11-09",
   "img": "assets/images/activities/service/2020-11-09-vellore-thimiri-mampakkam-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=3423732931029052&set=a.356289196532155",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "நாகை மாவட்டம், தரங்கம்பாடி ஒன்றியம், செம்பனார்கோயில் — இரத்ததான முகாம் (30 பேர் இரத்ததானம்)",
+  "date": "30 அக்டோபர் 2020",
+  "iso": "2020-10-30",
+  "img": "assets/images/activities/service/2020-10-30-mayiladuthurai-tharangambadi-sembanarkoil-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Yry7XqHjucipSwHHSMwahbExKCbAJSwxLxNL3rm4DDRqhFys9Wr4x5NS2CHNUyBzl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4463,6 +4523,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/culture/2020-01-25-madurai-state-athletic-meet-prize-distribution-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02dicsSpa94ai3RQg82acACgrxtA6aEtbKjSti2277yRUrpBvMB1rRhWpJJhVVZybxl",
   "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவாரூர் மாவட்டம், நன்னிலம் ஒன்றியம் — தோழர் ஜெ. நாவலன் 9வது நினைவு நாள் இரத்ததான முகாம் (40 பேர் இரத்ததானம்)",
+  "date": "19 ஜனவரி 2020",
+  "iso": "2020-01-19",
+  "img": "assets/images/activities/service/2020-01-19-thiruvarur-nannilam-navalan-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0sD14mC2qB1QE6kojb33XvL9iRTuL561xTbPg482jgKsqmVYXgvKQ3kFEkykFrbfql",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
