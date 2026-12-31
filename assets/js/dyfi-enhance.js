@@ -26,7 +26,27 @@
     "அனைவருக்கும் சுகாதாரம்.": "Healthcare for All.",
     "தமிழ்நாடு முழுவதும் — 41 மாவட்டக்குழுக்கள்": "Across Tamil Nadu — 41 District Units",
     "மாவட்டக்குழுக்கள்": "District Units", "விரைவில்": "Coming Soon",
-    "இணையதளத்தில் தேடுக": "Search the Website"
+    "இணையதளத்தில் தேடுக": "Search the Website",
+    "இயக்கங்கள்": "Movements", "போராட்டங்கள்": "Protests", "மாநாடுகள்": "Conferences",
+    "சேவைப் பணிகள்": "Service Work", "நினைவு / அஞ்சலி": "Remembrance", "கலாச்சாரம் / விளையாட்டு": "Culture / Sports",
+    "நிகழ்வுகள்": "Events", "பத்திரிக்கை செய்தி": "Press News", "பத்திரிகை அறிக்கைகள்": "Press Statements",
+    "சமீபத்திய அறிக்கைகள்": "Latest Statements", "ஊடக வெளியீடுகள்": "Media Releases",
+    "போதையற்ற தமிழ்நாடு": "Drug-Free Tamil Nadu", "மாநில தலைமை": "State Leadership",
+    "உள்ளூர் பிரச்சனைகளில் DYFI": "DYFI on Local Issues",
+    "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI": "DYFI for Employment",
+    "மாநில அரசியல் பிரச்சனைகளில் DYFI": "DYFI on State Politics",
+    "தேசிய அரசியல் பிரச்சனைகளில் DYFI": "DYFI on National Politics",
+    "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI": "DYFI Against Imperialism",
+    "இரத்ததான பணியில் DYFI": "DYFI in Blood Donation",
+    "சுற்றுச்சூழல் செயல்பாட்டில் DYFI": "DYFI for Environment",
+    "வெள்ள நிவாரணப் பணிகளில் DYFI": "DYFI in Flood Relief",
+    "தூய்மைப் பணிகளில் DYFI": "DYFI in Cleanliness Work",
+    "மாநாடுகள் · நினைவு · கலாச்சாரம்": "Conferences · Remembrance · Culture",
+    "மாவட்டக்குழு · பகுதிக்குழு · கிளை பதிவு App": "District · Area · Branch App",
+    "அனைவருக்கும் கல்வி. அனைவருக்கும் வேலை.": "Education for All. Employment for All.",
+    "இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு": "Democratic Youth Federation of India - Tamil Nadu State Committee",
+    "எல்லா நிகழ்வுகளும்": "All Events", "எல்லா செய்திகளும்": "All News",
+    "மேலும் பார்க்க": "See More", "படிக்க": "Read"
   };
   var lang = store.get("dyfi-lang") === "en" ? "en" : "ta";
   function applyLang(next) {
@@ -43,7 +63,7 @@
       var ta = a.dataset.ta;
       if (I18N[ta]) a.textContent = lang === "en" ? I18N[ta] : ta;
     });
-    document.querySelectorAll("h1,h2").forEach(function (h) {
+    document.querySelectorAll("h1,h2,h3,.btn,a").forEach(function (h) {
       if (h.children.length) return;
       if (!h.dataset.ta) h.dataset.ta = h.textContent.trim();
       var ta = h.dataset.ta;
