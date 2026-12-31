@@ -3972,6 +3972,18 @@ window.DYFI_FEED=[
   "body": "#JNUவில் ஏபிவிபி குண்டர்கள் காட்டுதர்பார்.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் மாவட்டம், கும்மிடிப்பூண்டி — இரத்ததான முகாம்",
+  "date": "10 நவம்பர் 2019",
+  "iso": "2019-11-10",
+  "img": "assets/images/activities/service/2019-11-10-gummidipoondi-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02uaw5mwN2GksUniSrdPNDLz1wPPBcdhgDfjpdTNuqSSU2feF2AaF8aktAgychWhu2l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "#திருவள்ளுவரை_இழிவுபடுத்தியவர்கள் #மீது_நடவடிக்கை_எடுத்திடுக.",
@@ -3985,11 +3997,47 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "நெல்லை RSA நகர் — தோழர் அசோக் சொந்த ஊரில் இரத்ததான முகாம் (27 பேர் இரத்த தானம்)",
+  "date": "13 அக்டோபர் 2019",
+  "iso": "2019-10-13",
+  "img": "assets/images/activities/service/2019-10-13-nellai-rsa-nagar-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Qta5qHChvAHCXuKFYVPKKKinz8grUVXsAozqYtkQAedV1wgSBbHywryKEdxibC4ml",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "விருதுநகர் மாவட்டம், ராஜபாளையம் திருவள்ளுவர் மன்றம் — காந்தி ஜெயந்தி இரத்ததான முகாம் (25 பேர் இரத்ததானம்)",
   "date": "6 அக்டோபர் 2019",
   "iso": "2019-10-06",
   "img": "assets/images/activities/service/2019-10-06-virudhunagar-rajapalayam-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02phkYARLR1VWeRRXu2w4yADBCABQSXE6uyeBoVaLWiQD8EikJn4itaCnN8C4npaEul",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி — தேசிய தன்னார்வ இரத்த தான நாள் — DYFI இரத்ததான கழகம் பாராட்டு",
+  "date": "1 அக்டோபர் 2019",
+  "iso": "2019-10-01",
+  "img": "assets/images/activities/service/2019-10-01-trichy-national-voluntary-blood-donation-day-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0UhHXx6RPasoYwYvyRrENAC7e5saLvKRNYmFzFS8tv7wYNKa6Xewo3UULePdnexLBl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருப்பூர் மாவட்டம், அவினாசி — இரத்த தான முகாம் அறிவிப்பு (29.09.2019 முகாம்)",
+  "date": "27 செப்டம்பர் 2019",
+  "iso": "2019-09-27",
+  "img": "assets/images/activities/service/2019-09-27-avinasi-blood-donation-camp-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0XqmwBWwh3rqDPTjLJanQNAQ6MtoSLS5kUgb2wkcStNTi7caj6GzwADjP8LnM9bUjl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4049,6 +4097,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "உலக இரத்த கொடையாளர் தினம் — அதிக முகாம்கள் நடத்தியதற்கு DYFI-க்கு பாராட்டு விருது",
+  "date": "14 ஜூன் 2019",
+  "iso": "2019-06-14",
+  "img": "assets/images/activities/service/2019-06-14-world-blood-donor-day-felicitation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02R63B2ZT3Q6oo7hBKJpS8adzLMw2Boo252XBQbVJbGasKcxciR5PuVhcZnXXk89Nyl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி 13/06/2019 — திருநெல்வேலி DYFI மாவட்ட பொருளாளர் தோழர் அசோக் சாதிவெறியர்களால் படுகொலை — கண்டனம் முழங்குவோம்!",
@@ -4058,6 +4118,30 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=2256448497757507",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி 13/06/2019 — திருநெல்வேலி DYFI மாவட்ட பொருளாளர் தோழர் அசோக் சாதிவெறியர்களால் படுகொலை — கண்டனம் முழங்குவோம்!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் மாவட்டம், பெரியபாளையம் — இரத்ததான முகாம்",
+  "date": "3 ஜூன் 2019",
+  "iso": "2019-06-03",
+  "img": "assets/images/activities/service/2019-06-03-periyapalayam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02WQZFT6aN3MfpXSF9kHrEBso7Vnk6avq9YY13E26RFxMagQkFkJUYQ5htiQu7oV46l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம், சாணார்பட்டி ஒன்றியம் — இரத்ததான முகாம் (21 பேர் இரத்ததானம்)",
+  "date": "2 ஜூன் 2019",
+  "iso": "2019-06-02",
+  "img": "assets/images/activities/service/2019-06-02-dindigul-sanarpatti-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid09F9PaY1VXWJdY16TZq6zEstjFPXFNzP1U6aRehqYZJwJ6pTZuRBHVaZzFaxuNdkGl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -4123,6 +4207,30 @@ window.DYFI_FEED=[
   "iso": "2018-10-01",
   "img": "assets/images/activities/service/2018-10-01-dindigul-national-voluntary-blood-donation-day-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vnVwBoVMoYP7dwE7Mz3ckWsBijhuE6BUr9oxhGb55NF99K6DY9T7D1xfDqKByZiWl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — உலக இரத்தக் கொடையாளர்கள் தின விழா (4.7.18)",
+  "date": "5 ஜூலை 2018",
+  "iso": "2018-07-05",
+  "img": "assets/images/activities/service/2018-07-05-salem-gmkmc-world-blood-donor-day-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0tRmcpX6nkobvdmYHdmEJkq5xTCRXPQ8kVRYRKpY1bBGtTZaDWWNMon9GS4NJWRuel",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — உலக இரத்த கொடையாளர் தின விழா (மாவட்ட ஆட்சியர் தலைமை)",
+  "date": "4 ஜூலை 2018",
+  "iso": "2018-07-04",
+  "img": "assets/images/activities/service/2018-07-04-salem-gmkmc-world-blood-donor-day-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid033w4WK8TqtsHCjdXGvHZQBDwyj5agKET1LuGPBWHdvKvCfqfpzfpjQWp6Qu7nsjE8l",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
