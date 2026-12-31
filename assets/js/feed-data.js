@@ -554,6 +554,42 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "மயிலாடுதுறை மாவட்டம் — “தலை நிமிருமா? தமிழக இளைஞர்களின் வாழ்வு?” வேலை கேட்டு காத்திருப்பு இயக்கம் (19 டிசம்பர் நிகழ்வு)",
+  "date": "20 டிசம்பர் 2025",
+  "iso": "2025-12-20",
+  "img": "assets/images/activities/protests/2025-12-20-mayiladuthurai-thalai-nimiruma-waiting-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02TWoxu2wduNMvBPRXo5WtCc2rYBH2qwtKBTmx1sYB4zSev272LGcFhaxpF8vknC6Vl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருவாரூர் மாவட்டம் — 2026 சட்டமன்றத் தேர்தலுக்கு முன் TNPSC தேர்வுகள் மூலம் 1 லட்சம் காலிப்பணியிடங்களை நிரப்பக் கோரி “தலை நிமிருமா?” காத்திருப்பு இயக்கம் (11 புகைப்படங்களில் 6)",
+  "date": "20 டிசம்பர் 2025",
+  "iso": "2025-12-20",
+  "img": "assets/images/activities/protests/2025-12-20-thiruvarur-thalai-nimiruma-tnpsc-waiting-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0nTMbztimorsqjtBuLpEzuENeCXLAAfZvSnWxYjQRVzXyNFQUgLVe41rxo9u31mWFl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம் — “தலை நிமிருமா?” வேலை கேட்டு காத்திருப்பு இயக்கம் (19 டிசம்பர் நிகழ்வு)",
+  "date": "20 டிசம்பர் 2025",
+  "iso": "2025-12-20",
+  "img": "assets/images/activities/protests/2025-12-20-kallakurichi-thalai-nimiruma-waiting-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0AU8dqWE6ojzgoHRh3Gm9xeZHz9mazXJcDZYUX4hXQXzmX98fwagZAh3LANj49Bdwl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "திண்டுக்கல் காத்திருப்பு போராட்டம் (ரயில்)",
   "date": "19 டிசம்பர் 2025",
   "iso": "2025-12-19",
@@ -583,6 +619,30 @@ window.DYFI_FEED=[
   "iso": "2025-12-19",
   "img": "assets/images/activities/protests/2025-12-19-dharmapuri-thalai-nimiruma-tnpsc-dharna-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02tGGV3fYEZ7iUVenvPz412t56Acp7mgJoh3t75BqoFHQhcZ9bzm6vFRedGmmFedJwl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கன்னியாகுமாரி மாவட்டம் — “தலை நிமிருமா?” வேலை கேட்டு காத்திருப்பு இயக்கம்",
+  "date": "19 டிசம்பர் 2025",
+  "iso": "2025-12-19",
+  "img": "assets/images/activities/protests/2025-12-19-kanyakumari-thalai-nimiruma-waiting-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02PuZe1VEMJxeu55okyAjxqYMWQ8kTfN2DZ9mAeZFkAHwmZ8smkgSHApTYb8XmADtcl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கரூர் மாவட்டம் — “தலை நிமிருமா?” வேலை கேட்டு காத்திருப்பு போராட்டம்",
+  "date": "19 டிசம்பர் 2025",
+  "iso": "2025-12-19",
+  "img": "assets/images/activities/protests/2025-12-19-karur-thalai-nimiruma-waiting-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02eQvD8qi5UEwGwrNy8nq3savpVPXEp3Mv84kGL5K3WhUs9xdwJHhY2HpcnrQG75kul",
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
