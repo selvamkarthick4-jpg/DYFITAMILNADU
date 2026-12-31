@@ -2124,6 +2124,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "விருதுநகர் நகரக் குழு, பாத்திமா நகர் கிளை — தோழர் பிலிப் முதலாம் ஆண்டு நினைவு இரத்த தான முகாம் — அரசு மருத்துவமனை இரத்த வங்கி",
+  "date": "11 டிசம்பர் 2022",
+  "iso": "2022-12-11",
+  "img": "assets/images/activities/service/2022-12-11-virudhunagar-fathima-nagar-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Dx4VmmTBgap5jAkBezRbNz6CPU3m7acRx9h2aemXeSB1KKz6kgzc16wTEcp6U12Pl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "தஞ்சாவூர் மாவட்டம் — 2021–2022 சிறந்த இரத்ததானதாரர்களுக்கு மாவட்ட ஆட்சித்தலைவர் விருது மற்றும் சான்றிதழ்",
   "date": "8 டிசம்பர் 2022",
   "iso": "2022-12-08",
@@ -2238,6 +2250,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/remembrance/2022-09-01-ashok-memorial-library-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Mbta2Bo79P8MTvPRxA5uqB7ixGAkmrvwyvQs7AJA3HDFR7x48R3VmENYvovcbkPgl",
   "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "காஞ்சிபுரம் நகரம், முருகன் நெசவாளர் நகர் கிளை — தோழர் முருகன் நினைவு இரத்த தான முகாம் (51 பேர் தானம்)",
+  "date": "21 ஆகஸ்ட் 2022",
+  "iso": "2022-08-21",
+  "img": "assets/images/activities/service/2022-08-21-kanchipuram-murugan-nesavalar-nagar-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0GFQYBDz1DsxhF28MCRhfGNiBNbvM5xyuVh1VEvn83ToJ9ptTDxYS5YBqtozHQZAql",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "culture",
@@ -2981,6 +3005,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம், சங்கராபுரம் அரசு மருத்துவமனை — காதலர் தின இரத்த தான முகாம் (25 யூனிட்)",
+  "date": "14 பிப்ரவரி 2021",
+  "iso": "2021-02-14",
+  "img": "assets/images/activities/service/2021-02-14-kallakurichi-sankarapuram-valentines-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02SpwwJbBhNZrrNCJEQJbutYJmiey5KMNqvauxBQ7EGGhsDfqXpkXdMLQfpqYhehnrl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -3805,6 +3841,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "மதுரை வில்லாபுரம் — தோழர் லீலாவதி நினைவு நாள் இரத்த தானம் (27 யூனிட்)",
+  "date": "23 ஏப்ரல் 2020",
+  "iso": "2020-04-23",
+  "img": "assets/images/activities/service/2020-04-23-madurai-villapuram-leelavathi-memorial-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02ApzP3kqnrTULkM7pCZtwRtLfqu6KsfVWojs5SSi1eqrNxSMXgxW1ASVYp1QhwKEil",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "சேலம் வடக்கு மாநகரம் — 18வது நாள் மதிய உணவு வழங்கல் (ஆதரவற்றோர், துப்புரவு பணியாளர்கள், பிறமாநில தொழிலாளர்கள்)",
   "date": "18 ஏப்ரல் 2020",
   "iso": "2020-04-18",
@@ -4066,5 +4114,17 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "local",
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம் — தேசிய தன்னார்வ இரத்ததான நாள் — பாராட்டு விருது மற்றும் இரத்த தான முகாம் — அரசு மருத்துவமனை இரத்த வங்கி",
+  "date": "1 அக்டோபர் 2018",
+  "iso": "2018-10-01",
+  "img": "assets/images/activities/service/2018-10-01-dindigul-national-voluntary-blood-donation-day-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vnVwBoVMoYP7dwE7Mz3ckWsBijhuE6BUr9oxhGb55NF99K6DY9T7D1xfDqKByZiWl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  }
 ];
