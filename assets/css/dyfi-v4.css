@@ -924,3 +924,5 @@ iframe{border:0}
 .feed-grid>*,.slot-grid>*,.press-grid>*{flex:0 0 min(82vw,340px);scroll-snap-align:start}
 .feed-grid::-webkit-scrollbar,.slot-grid::-webkit-scrollbar,.press-grid::-webkit-scrollbar{height:6px}
 .feed-grid::-webkit-scrollbar-thumb,.slot-grid::-webkit-scrollbar-thumb,.press-grid::-webkit-scrollbar-thumb{background:#d90429;border-radius:3px}
+
+.see-all-card{display:flex;align-items:center;justify-content:center;min-height:180px;background:#d90429;color:#fff!important;font-weight:800;text-align:center;border-radius:16px;text-decoration:none;font-size:1.1rem}
