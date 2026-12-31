@@ -1,5 +1,16 @@
 /* English translations of DYFI_FEED post titles (manual translation). */
 window.DYFI_TITLE_EN = {
+ "கிட்னி மோசடியை அம்பலப்படுத்திய தமிழ் ஊடகவியலாளர் தோழர் மதன் — “ராம்நாத் கோயங்கா” விருது வாழ்த்து": "Greetings to Tamil Journalist Comrade Madhan, Who Exposed the Kidney Scam, on the Ramnath Goenka Award",
+ "மயிலாடுதுறை வைத்தீஸ்வரன் கோயில் குடிமனைப் பட்டா போராட்டம் — காவல்துறை தாக்குதலில் காயமடைந்த தோழர்களை மாநிலத் தலைவர் தோழர் செல்வராஜ் நேரில் சந்தித்து நலம் விசாரிப்பு": "Mayiladuthurai Vaitheeswaran Koil House-Site Patta Protest — State President Comrade Selvaraj Visits Comrades Injured in the Police Attack",
+ "மயிலாடுதுறை குடிமனைப் பட்டா போராட்டம் — காவல்துறை தாக்குதலில் காயமடைந்து மருத்துவமனையில் உள்ள தோழர்களை நேரில் சந்தித்து நலம் விசாரிப்பு": "Mayiladuthurai House-Site Patta Protest — Visiting Comrades in Hospital After the Police Attack",
+ "மயிலாடுதுறை காவல்துறையின் கொடூர தாக்குதலுக்கு DYFI தமிழ்நாடு மாநிலக்குழு கடும் கண்டனம்": "DYFI Tamil Nadu State Committee Strongly Condemns the Brutal Mayiladuthurai Police Attack",
+ "வாழ்த்துகள் தோழர் சச்சின்! — தேசிய அளவிலான டேக்வாண்டோ போட்டியில் வெண்கலப் பதக்கம்": "Congratulations Comrade Sachin! — Bronze Medal at the National-Level Taekwondo Competition",
+ "டிசம்பர் 6 — பாபர் மசூதி இடிப்பு நினைவு நாள்: மதவாதம் ஒழியட்டும், மதச்சார்பின்மை பாதுகாக்கப்படட்டும்": "6 December — Babri Masjid Demolition Remembrance Day: Down With Communalism, Protect Secularism",
+ "சட்ட மாமேதை புரட்சியாளர் டாக்டர் அம்பேத்கர் நினைவு நாள் — டிசம்பர் 6": "Remembrance Day of Legal Luminary and Revolutionary Dr Ambedkar — 6 December",
+ "தொகுதி மறுவரையறை (Delimitation) — தமிழ்நாட்டின் உரிமைகள், மக்கள் ஒற்றுமை": "Delimitation — Tamil Nadu’s Rights and People’s Unity",
+ "பத்திரிக்கைச் செய்தி — பழங்குடியின இளைஞரைத் தாக்கி, காலில் விழவைத்து காலணியை நக்கச் செய்த சாதிய வன்கொடுமை!": "Press Release — Caste Atrocity: Tribal Youth Attacked and Forced to Lick Footwear!",
+ "பத்திரிக்கைச் செய்தி — உயர் நீதிமன்றம் தீர்ப்பின் அடிப்படையில் 4,000 உதவிப் பேராசிரியர் பணியிடங்களையும் உடனடியாக நிரப்பிடுக!": "Press Release — Fill All 4,000 Assistant Professor Posts Immediately as per the High Court Judgment!",
+ "பத்திரிக்கைச் செய்தி — தமிழகத்தில் தலைவிரித்தாடும் போதைப்பொருள் கடத்தல்": "Press Release — Drug Trafficking Rampant in Tamil Nadu",
  "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்) — நேரலை காணொளி": "Let Us Join Hands With Socialist Cuba! — Online Seminar (Comrade I. Arumuga Nainar) — Live Video",
  "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்) — அறிவிப்பு காணொளி": "Let Us Join Hands With Socialist Cuba! — Online Seminar (Comrade I. Arumuga Nainar) — Announcement Video",
  "சோசலிச கியூபாவுடன் கரம் கோர்ப்போம்! — இணையவழிக் கருத்தரங்கம் (தோழர் ஐ.ஆறுமுக நயினார்)": "Let Us Join Hands With Socialist Cuba! — Online Seminar (Comrade I. Arumuga Nainar)",
