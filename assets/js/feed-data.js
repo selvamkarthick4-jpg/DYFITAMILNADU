@@ -1713,6 +1713,16 @@ window.DYFI_FEED=[
   "body": "கொலைகள் அதிகரிக்கிறது. தாமதத்தை அனுமதிக்க மாட்டோம்..\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "திண்டுக்கல் மாவட்டக்குழு — பகத் சிங்–ராஜ்குரு–சுகதேவ் நினைவு தினம் — போதை விழிப்புணர்வு இருசக்கர வாகனப் பேரணி, பொதுக்கூட்டம், கலை நிகழ்ச்சிகள் (10:00)",
+  "date": "24 மார்ச் 2023",
+  "iso": "2023-03-24",
+  "img": "assets/images/anti-drug/2023-03-24-dindigul-anti-drug-awareness-rally-1000-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Ur2F95AG1tQdf2vfsU5xULTX6zq2dbbYwfA6ijMrGdXkvs2DM1YLvqYk6NaPSSGdl",
+  "page": "anti-drug-signature.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கை செய்தி — கிருஷ்ணகிரி ஜெகன் படுகொலைக்கு கண்டனம்",
@@ -1731,6 +1741,16 @@ window.DYFI_FEED=[
   "iso": "2023-03-20",
   "img": "assets/images/anti-drug/2023-03-20-campaign-song-release-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02oat1LoPBiWV2kzfWECRV99p3i8WoWKakh9v9n38BtZq9Sve18uHBtiqkzPGJ2kGul",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வடசென்னை மாவட்டம் — போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் (16:00)",
+  "date": "17 மார்ச் 2023",
+  "iso": "2023-03-17",
+  "img": "assets/images/anti-drug/2023-03-17-north-chennai-signature-1600-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031yvHjAZL6qeVrqzorXw5roawrMWnaEwy84Yj2wfwSPU3mAyyo3VjRe6oi5RfbnD2l",
   "page": "anti-drug-signature.html"
  },
  {
@@ -1761,6 +1781,16 @@ window.DYFI_FEED=[
   "iso": "2023-03-10",
   "img": "assets/images/anti-drug/2023-03-10-karu-palaniappan-poster-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0W7XBChjgeZWMZQwrSni87mZoT6w6zqHmkf414UvZadco9A2ibwBDoTxZgZcBKGPGl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "திருப்பூர் மாவட்டம் தெற்கு மாநகரம் மற்றும் தெற்கு ஒன்றியம் — போதைக்கு எதிரான 1 கோடி கையெழுத்து இயக்கம் (17:45)",
+  "date": "8 மார்ச் 2023",
+  "iso": "2023-03-08",
+  "img": "assets/images/anti-drug/2023-03-08-tiruppur-south-signature-1745-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0RFeeBcmNXWXDweLt5LLWpEjUmXdar9gtVg1qjY1KgsG8qDBkoMpSWYp6JV894jMwl",
   "page": "anti-drug-signature.html"
  },
  {
@@ -1831,6 +1861,16 @@ window.DYFI_FEED=[
   "iso": "2023-02-21",
   "img": "assets/images/anti-drug/2023-02-21-north-chennai-ambattur-signature-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0BH6K1R86AcYKBG35DEtFqctgATCuPUh4L9dKAYBHwpYgFMiVckpW6JmHhv1pfFNNl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "தென்சென்னை மாவட்டம் — சோழிங்கநல்லூர் ஒன்றியம் — மேடவாக்கம் காயிதேமில்லத் கல்வி நிலையம் — 1 கோடி கையெழுத்து இயக்கம் (16:00)",
+  "date": "21 பிப்ரவரி 2023",
+  "iso": "2023-02-21",
+  "img": "assets/images/anti-drug/2023-02-21-south-chennai-medavakkam-quaide-milleth-signature-1600-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0RnzZ3nNgyBgrPjhSKK3sPL98FpJ1XYkJu8KDD7anJMBjSz2wPFSx7AGES64y8rQyl",
   "page": "anti-drug-signature.html"
  },
  {
