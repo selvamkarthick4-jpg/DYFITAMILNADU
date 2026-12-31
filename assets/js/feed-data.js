@@ -566,6 +566,30 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை — “தலை நிமிருமா?” TNPSC 1 லட்சம் காலிப்பணியிடங்களை நிரப்பக் கோரி மாநிலம் தழுவிய தர்ணா",
+  "date": "19 டிசம்பர் 2025",
+  "iso": "2025-12-19",
+  "img": "assets/images/activities/protests/2025-12-19-pudukkottai-thalai-nimiruma-tnpsc-dharna-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0XzjPSc7QrdMUTSNtPkRumVUZysVpvyAJEVb9QBbUrqYsdi2QgBsAN1EtKbxB1svzl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தருமபுரி — “தலை நிமிருமா?” TNPSC 1 லட்சம் காலிப்பணியிடங்களை நிரப்பக் கோரி மாநிலம் தழுவிய தர்ணா (8 புகைப்படங்களில் 6)",
+  "date": "19 டிசம்பர் 2025",
+  "iso": "2025-12-19",
+  "img": "assets/images/activities/protests/2025-12-19-dharmapuri-thalai-nimiruma-tnpsc-dharna-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02tGGV3fYEZ7iUVenvPz412t56Acp7mgJoh3t75BqoFHQhcZ9bzm6vFRedGmmFedJwl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "தர்மபுரி — குடிப்பட்டி அரசு உயர்நிலைப் பள்ளி மாணவி பாலியல் கொடுமை: ஆசிரியரை கைது செய்யக்கோரி, குற்றத்தை மறைத்த கல்வித் துறை மற்றும் காவல் துறையை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
   "date": "16 டிசம்பர் 2025",
   "iso": "2025-12-16",
@@ -584,6 +608,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/conferences/2025-12-07-nagai-district-19th-conference-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1278462334314832",
   "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை, அண்ணா சிலை — SFI–DYFI–AIDWA கண்டன ஆர்ப்பாட்டம்: நீதிபதி ஜி.ஆர். சுவாமிநாதன் உத்தரவை எதிர்த்து, மதநல்லிணக்கம் காக்க",
+  "date": "4 டிசம்பர் 2025",
+  "iso": "2025-12-04",
+  "img": "assets/images/activities/protests/2025-12-04-pudukkottai-anna-statue-swaminathan-order-condemnation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0jDqnHgCdxMxb51Ym4vKU1RpkQVB7BnvAedUQWTetEpajz6TJLLzNY7waDLDhZbaEl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -1350,6 +1386,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "cleaning",
   "subLabel": "தூய்மைப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழகம் முழுவதும் — சாம்சங் தொழிலாளர்களுக்கு ஆதரவாக DYFI–SFI–AIDWA போராட்டம் (18 புகைப்படங்களில் 6)",
+  "date": "16 அக்டோபர் 2024",
+  "iso": "2024-10-16",
+  "img": "assets/images/activities/protests/2024-10-16-statewide-samsung-workers-support-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02KdmNRdjiqfw7d7AwYTDaLyDxnp1dqwz1fgqsAhE4tDB9wWfoabgtGPaPa8Fxj6aYl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "protests",
@@ -2428,6 +2476,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Co7e7XoLbMyi38LGtUG7RZdST5UAbatDkNBAZPVj7QMiR915o19VPCZS9g9fvQZul",
   "page": "press.html",
   "body": "தமிழக அரசே குற்றவாளிகளை கைது செய் ! — வேங்கைவயல் தண்ணீர் தொட்டி இடிப்பு போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வேங்கைவயல் — தண்ணீர்த் தொட்டி இடிப்பு போராட்டம்: ஜனவரி 21 போராட்ட அறிவிப்பு (தொல். திருமாவளவன் ஆதரவு ட்வீட்)",
+  "date": "14 ஜனவரி 2023",
+  "iso": "2023-01-14",
+  "img": "assets/images/activities/protests/2023-01-14-vengaivayal-tank-demolition-protest-jan21-announcement-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0c72ZHbJYinjXaX8ofTntF5iTQvjWPNxJQLoQ5K8y1UG9cJsXQ35gJiYqsWjQgc3fl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "culture",
@@ -5437,6 +5497,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0tTdGtjHrhRVGJPMbzY8YXetPLvj5oxRjeWR4MxDx4sEt4en13hJjcrJFbtFPMz5ul",
   "page": "press.html",
   "body": "சுற்றுச்சூழல் ஆர்வலர் முகிலனை உடனடியாக கண்டுபிடித்திடு.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுச்சேரி — #WhereIsMyJob சட்டமன்றம் முற்றுகை: 2 கோடி வேலை, 7000 காலிப்பணியிடங்கள், ரூ.3000 நிவாரணம் கோரி",
+  "date": "8 பிப்ரவரி 2019",
+  "iso": "2019-02-08",
+  "img": "assets/images/activities/protests/2019-02-08-puducherry-whereismyjob-assembly-siege-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Pm9vy7kofXUAy4D9tQ6uKPQNLc8cJ5fYYTPjbhVnBqhZLoCUGHao79ZwDbEbqFLUl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "protests",
