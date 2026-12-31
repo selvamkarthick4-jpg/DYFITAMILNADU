@@ -74,16 +74,16 @@
   }
 
   var trCache={};
-  try{ trCache=JSON.parse(window.localStorage.getItem("dyfi-tr")||"{}"); }catch(e){}
-  function saveCache(){ try{ window.localStorage.setItem("dyfi-tr",JSON.stringify(trCache)); }catch(e){} }
+  try{ trCache=JSON.parse(window.localStorage.getItem("dyfi-tr2")||"{}"); }catch(e){}
+  function saveCache(){ try{ window.localStorage.setItem("dyfi-tr2",JSON.stringify(trCache)); }catch(e){} }
   function translateText(ta){
     if(trCache[ta]) return Promise.resolve(trCache[ta]);
-    return fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(ta.slice(0,450))+"&langpair=ta|en")
+    return fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=ta&tl=en&dt=t&q="+encodeURIComponent(ta.slice(0,450)))
       .then(function(r){return r.json();})
       .then(function(j){
-        var t=j&&j.responseData&&j.responseData.translatedText;
-        if(t){ trCache[ta]=t; saveCache(); }
-        return t||ta;
+        var t=j&&j[0]&&j[0].map(function(x){return x[0];}).join("");
+        if(t && t.indexOf("MYMEMORY")<0){ trCache[ta]=t; saveCache(); return t; }
+        return ta;
       }).catch(function(){ return ta; });
   }
   function setGoogleLang(en){
