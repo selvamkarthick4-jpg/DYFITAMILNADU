@@ -278,6 +278,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னை — SIR வாக்கு திருட்டு: தலைமை தேர்தல் ஆணையர் ஞானேஷ் குமார் பதவி விலகக் கோரி, டெல்லியில் போராடிய மாணவர்-இளைஞர்கள் கைது/தாக்குதலைக் கண்டித்து கண்டன ஆர்ப்பாட்டம் (மாநில நிர்வாகிகள் கைது)",
+  "date": "16 அக்டோபர் 2026",
+  "iso": "2026-10-16",
+  "img": "assets/images/activities/protests/2026-10-16-chennai-sir-vote-theft-gyanesh-kumar-resign-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Uq9bWgmARmTrfLrK5chtjJ5Svvt8bvFvKFxQboRC38ofky3m35zm2g8xRkmvbhXUl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "Group-4 10,000 பணியிடங்கள் அறிக்கை",
@@ -1072,6 +1084,18 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழகம் முழுவதும் — மீண்டும் மீண்டும் அரங்கேறும் சாதி ஆணவப் படுகொலைகளைத் தடுக்க தனிச்சட்டம் இயற்ற வலியுறுத்தி கண்டன ஆர்ப்பாட்டம்",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/protests/2025-08-01-statewide-honour-killing-special-law-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0242xdtXkwJHYRVviXaYivayVQLE37NPGz9nwEiRb85x8U78dpfw7CUWsiGhRp4zQml",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "திருப்பூர் மாவட்ட 20வது மாநாடு — புதிய நிர்வாகிகள்",
@@ -1254,6 +1278,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "cleaning",
   "subLabel": "தூய்மைப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுக்கோட்டை — இந்திய மல்யுத்த வீராங்கனை வினேஷ் போகத்துக்கு நீதி வழங்கக் கோரி கண்டன ஆர்ப்பாட்டம்",
+  "date": "10 ஆகஸ்ட் 2024",
+  "iso": "2024-08-10",
+  "img": "assets/images/activities/protests/2024-08-10-pudukkottai-vinesh-phogat-justice-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid029CxeTG1qXcCbQLSRk4Be2beHfG4HHEaw6bcR9yF8apjwcY4sMnVpxKPmCWFMhwqPl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "protests",
@@ -4870,6 +4906,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid036qnpkFXeE5Fux1MKLpZqzGLdW6FWADuxWPNvfYBNsem2gx4XUbPJhDaAy9aGZnq1l",
   "page": "press.html",
   "body": "#JNUவில் ஏபிவிபி குண்டர்கள் காட்டுதர்பார்.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சேலம் மாநகரம் — குடியுரிமை சட்டத் திருத்த மசோதா நகல் எரிப்பு போராட்டம்",
+  "date": "14 டிசம்பர் 2019",
+  "iso": "2019-12-14",
+  "img": "assets/images/activities/protests/2019-12-14-salem-cab-bill-copy-burning-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0b1aRK5SbBAJH8GsETEGHEfcnymhSvFMgk2wEU2EAUMAkTTQxrWUB3aZcUPPqDjXLl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
