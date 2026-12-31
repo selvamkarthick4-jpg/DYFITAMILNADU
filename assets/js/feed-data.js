@@ -564,6 +564,18 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "திருப்பூர் — SIR என்ற பெயரில் ஓட்டுரிமையை பறிக்கும் ஒன்றிய அரசை கண்டித்து சிறப்பு கருத்தரங்கம் (20.11.2025, வெள்ளியம்பாளையம்)",
+  "date": "22 நவம்பர் 2025",
+  "iso": "2025-11-22",
+  "img": "assets/images/activities/protests/2025-11-22-tiruppur-sir-vote-rights-special-seminar-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02VZrE9wbyq51qU2CcuyBbMmZFZA38pDWPQfEWQJ7Dgb8nGSx4q1bpYxqyWyTRbDFFl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "மதுரை மாநகர் — போக்சோ வழக்கில் குற்றவாளிகளை கைது செய்ய மறுக்கும் காவல்துறையை கண்டித்து DYFI–AIDWA காவல்நிலைய முற்றுகை போராட்டம்",
   "date": "10 நவம்பர் 2025",
   "iso": "2025-11-10",
@@ -1062,6 +1074,18 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/conferences/2025-08-04-central-chennai-district-20th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02mmVYNThmgSop7zki1FKcGPRuiAKjMc8C1hifGVPrUw7EDidmJ9JHPEDHMiMbdGgnl",
   "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழகம் முழுவதும் — தூத்துக்குடி இளைஞர் கவின் சாதி ஆணவப் படுகொலையை கண்டித்தும், ஆணவப் படுகொலைகளைத் தடுக்க தனிச்சட்டம் இயற்றக் கோரியும் கண்டன ஆர்ப்பாட்டம்",
+  "date": "3 ஆகஸ்ட் 2025",
+  "iso": "2025-08-03",
+  "img": "assets/images/activities/protests/2025-08-03-statewide-kavin-honour-killing-special-law-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0xBKKNEXr4pQgQg2JzVCJPyWC75ZuNYLTqhuenXhZoWMKMuMQiNQWFy94Ek8b4kufl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "conferences",
@@ -3928,6 +3952,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஈரோடு கோபி — மாணவி ஹேமாமாலினி மரணத்திற்கு நீதி கேட்டு கோபி பேருந்து நிலையத்தில் ஆர்ப்பாட்டம்",
+  "date": "21 செப்டம்பர் 2020",
+  "iso": "2020-09-21",
+  "img": "assets/images/activities/protests/2020-09-21-erode-gobi-student-hemamalini-justice-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02jF3Q2gbzje4ANjD2P1Q85AQ5dDX7jBf7mujb81n5UB8YmPVBgP1kkkDfD3BA34btl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "சேலம் வடக்கு மாநகர், சின்னேரிவயல்காடு — DYFI இரத்ததான கழகம் இரத்ததான முகாம் (லீ உடற்பயிற்சி மையம்)",
@@ -4918,6 +4954,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "national",
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "புதுச்சேரி லாஸ்பேட்டை — காவல் நிலைய முற்றுகை: கல்வி தனியார்மயம், வேலையின்மை, மதவெறி அரசியலுக்கு எதிராக கண்டன ஆர்ப்பாட்டம்",
+  "date": "4 டிசம்பர் 2019",
+  "iso": "2019-12-04",
+  "img": "assets/images/activities/protests/2019-12-04-puducherry-laspet-police-station-siege-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02CACg8H5Z3qxr947NpTDwgSjXPtqdd1Fz4EfX89cuGdKC6KX1ErJzmq8e7aU4vQcQl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
