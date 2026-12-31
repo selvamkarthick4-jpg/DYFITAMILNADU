@@ -2765,6 +2765,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வடசென்னை, பெரம்பூர் — இரத்ததான முகாமில் தொடர் தானதாரர்களுக்கு பாராட்டு (கணேசன் 55, ஜாஃபர் 51, முரளி 51, விஜயகுமார் 48 முறை)",
+  "date": "5 செப்டம்பர் 2021",
+  "iso": "2021-09-05",
+  "img": "assets/images/activities/service/2021-09-05-vadachennai-perambur-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0zYhiwBzKxUeHUq5r7SryUguUSB2sNFCv52Yi5t8hPeAHHezDRm4spjtx8U5MbeBkl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "ஆப்கானிஸ்தான் மக்கள் ஆதரவு",
@@ -4102,6 +4114,18 @@ window.DYFI_FEED=[
   "body": "பத்திரிகை செய்தி — தன்னார்வலர்கள் உணவு வழங்கல் மிரட்டலுக்கு கண்டனம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாநகர் — ஊரடங்கு காலத்தில் முசிரி அரசு மருத்துவமனை நோயாளிக்காக திருச்சி அரசு மருத்துவமனையில் இரத்ததானம்",
+  "date": "8 ஏப்ரல் 2020",
+  "iso": "2020-04-08",
+  "img": "assets/images/activities/service/2020-04-08-trichy-musiri-patient-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid034bwW2WniEX4Qw7kKSxXyvMSQDB6kpEXriVRxbj7HbkxtcBcHYVHBX3KYBhuZqJoUl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "தனியார் மருத்துவமனைகளிலும் இலவசமாக சிகிச்சை தர இந்திய ஜனநாயக வாலிபர் சங்கம் வேண்டுகோள்",
@@ -4522,6 +4546,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=2009338622468497",
   "page": "press.html",
   "body": "அரசுத்துறை வேலைவாய்ப்பை அழித்தொழிக்கும் எடப்பாடி அரசு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் வடக்கு மாநகரம் — DYFI இரத்ததான கழக இரத்ததான முகாம் (100+ பேர் இரத்ததானம்)",
+  "date": "23 டிசம்பர் 2018",
+  "iso": "2018-12-23",
+  "img": "assets/images/activities/service/2018-12-23-salem-north-blood-donation-club-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0be3zJJF7a5P86qJpDBEkWSpb64hVhhDc8vEamGvQzhNRJnwJPV3crByMJrAyYRsnl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "protests",
