@@ -1220,6 +1220,18 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னை நேரு விளையாட்டு அரங்கம் — வினேஷ் போகத் ஆதரவு ஆர்ப்பாட்டம்",
+  "date": "9 ஆகஸ்ட் 2024",
+  "iso": "2024-08-09",
+  "img": "assets/images/activities/protests/2024-08-09-chennai-nehru-stadium-vinesh-phogat-support-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02fBhE5w9g6mEY283pvg1Fu9w9b41hTkbSwG5GefYp5yESdiVkSQMzxgdP1kxJUxYMl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "மல்யுத்த வீராங்கனை வினேஷ் போகட் குறித்து மாநிலத் தலைவர் எஸ்.கார்த்திக், மாநிலச் செயலாளர் ஏ.வி.சிங்காரவேலன் அறிக்கை",
@@ -2761,6 +2773,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி மாவட்டம், சங்கராபுரம் — வங்கி லாக்கர் நகை பொறுப்பு / கோராவையூர் நீதி கோரி கண்டன ஆர்ப்பாட்டம்",
+  "date": "1 நவம்பர் 2021",
+  "iso": "2021-11-01",
+  "img": "assets/images/activities/protests/2021-11-01-kallakurichi-sankarapuram-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid023wHFyzWf2B2hHHRo4yVdhBpJXSDNrL9Nd6ZY1rMsboce3KJGH5Ad3HNYbaqSWh1sl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "திருச்சி வெள்ள நிவாரணம் / வேலைவாய்ப்பு — ஆட்சியர் மனு",
@@ -3586,6 +3610,18 @@ window.DYFI_FEED=[
   "body": "பழங்குடியின உண்டு உறைவிடப் பள்ளி மாணவர்களுக்கு, உணவிற்கான அரசின் உதவியை வாலிபர் சங்கம் வரவேற்கிறது\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வேளாண் சட்டங்கள் எதிர்ப்பு — விஜேந்தர் சிங் கேல்ரத்னா விருது திருப்பி ஒப்படைப்பு அறிவிப்பு",
+  "date": "8 டிசம்பர் 2020",
+  "iso": "2020-12-08",
+  "img": "assets/images/activities/protests/2020-12-08-farm-laws-vijender-singh-khel-ratna-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid09q7KdZjQFawp1vExkJSbXNLLviz4MRt96oTesdihpDnrjLLegZmhgws6S6q3xR8Nl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "திருப்பூர் மாவட்டம், ஊத்துக்குளி சமுதாயக் கூடம் — அம்பேத்கர் நினைவு தின இரத்த தான முகாம் (20 யூனிட்)",
@@ -3829,6 +3865,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0adWs7fhuxvgiGDRyoGpo8GjUUUJp2aQ1ztBEAwgxaXgd37xqboFD1sNPxZFn1hn9l",
   "page": "press.html",
   "body": "நீட் தேர்வை ரத்து செய்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கன்னியாகுமரி மாவட்டம் — திருவனந்தபுரம் DYFI தோழர்கள் படுகொலை கண்டன ஆர்ப்பாட்டம்",
+  "date": "2 செப்டம்பர் 2020",
+  "iso": "2020-09-02",
+  "img": "assets/images/activities/protests/2020-09-02-kanyakumari-thiruvananthapuram-murder-condemnation-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02fPNz3cuZSAAAM6xqXne2MtyXKmZzUi9cR4dLep48TLezzyULUhoBzjHRKw9hJnofl",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -5065,6 +5113,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0tTdGtjHrhRVGJPMbzY8YXetPLvj5oxRjeWR4MxDx4sEt4en13hJjcrJFbtFPMz5ul",
   "page": "press.html",
   "body": "சுற்றுச்சூழல் ஆர்வலர் முகிலனை உடனடியாக கண்டுபிடித்திடு.\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருச்சி மாநகர், அரியமங்கலம் — “என் வேலை எங்கே?” DYFI தொடர் மறியல் போராட்டம்",
+  "date": "30 ஜனவரி 2019",
+  "iso": "2019-01-30",
+  "img": "assets/images/activities/protests/2019-01-30-trichy-where-is-my-job-road-roko-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid021uShNYnw9n7V3gziGTvkhgAvvcNEiL6tknkDqXfDVWyg9kZUfq2AiBJKntPCatMpl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "press",
