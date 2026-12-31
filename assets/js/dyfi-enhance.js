@@ -73,26 +73,34 @@
     if (btn) { btn.textContent = lang === "en" ? "தமிழ்" : "English"; btn.setAttribute("aria-pressed", lang === "en" ? "true" : "false"); }
   }
 
-  function loadGoogleTranslate(){
-    if(document.getElementById("google_translate_element")) return;
-    var d=document.createElement("div"); d.id="google_translate_element"; d.style.display="none";
-    document.body.appendChild(d);
-    window.googleTranslateElementInit=function(){
-      new google.translate.TranslateElement({pageLanguage:"ta",includedLanguages:"en,ta",autoDisplay:false},"google_translate_element");
-    };
-    var sc=document.createElement("script");
-    sc.src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
-    document.body.appendChild(sc);
+  var trCache={};
+  function translateNode(el){
+    if(!el.dataset.ta) el.dataset.ta=el.textContent.trim();
+    var ta=el.dataset.ta;
+    if(!/[\u0B80-\u0BFF]/.test(ta)) return;
+    if(trCache[ta]){ el.textContent=trCache[ta]; return; }
+    fetch("https://api.mymemory.translated.net/get?q="+encodeURIComponent(ta.slice(0,450))+"&langpair=ta|en")
+      .then(function(r){return r.json();})
+      .then(function(j){
+        var t=j&&j.responseData&&j.responseData.translatedText;
+        if(t && lang==="en"){ trCache[ta]=t; el.textContent=t; }
+      }).catch(function(){});
   }
   function setGoogleLang(en){
-    loadGoogleTranslate();
-    var tries=0;
-    var iv=setInterval(function(){
-      var sel=document.querySelector(".goog-te-combo");
-      tries++;
-      if(sel){ sel.value=en?"en":"ta"; sel.dispatchEvent(new Event("change")); clearInterval(iv); }
-      else if(tries>40) clearInterval(iv);
-    },300);
+    if(!en){
+      document.querySelectorAll("[data-ta]").forEach(function(el){ el.textContent=el.dataset.ta; });
+      return;
+    }
+    var nodes=document.querySelectorAll("h1,h2,h3,h4,p,li,.card-title,.feed-title,figcaption,span,a,button,label");
+    var i=0;
+    nodes.forEach(function(el){
+      if(el.children.length) return;
+      var t=el.textContent.trim();
+      if(t.length<3||t.length>450) return;
+      if(!/[\u0B80-\u0BFF]/.test(t)) return;
+      setTimeout(function(){ if(lang==="en") translateNode(el); }, i*120);
+      i++;
+    });
   }
   function injectHeaderTools() {
     var bar = document.querySelector("header.site .bar");
