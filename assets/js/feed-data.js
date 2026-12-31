@@ -3352,6 +3352,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தர்மபுரி மாவட்டம், பென்னகரம் பாப்பாரப்பட்டி — மார்க்சிய அறிஞர் தேவ. பேரின்பன் 7ம் ஆண்டு நினைவு இரத்த தான முகாம் (21 பேர் இரத்ததானம்)",
+  "date": "15 செப்டம்பர் 2020",
+  "iso": "2020-09-15",
+  "img": "assets/images/activities/service/2020-09-15-dharmapuri-pennagaram-papparapatti-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02onZnjinAtiYEUG4iVtqoGsVrA7WtZEGgSDvCvQA65yZgTB1dLWsRxurToQ7LdZQMl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "நீட் தேர்வு, NEP-2020-ஐ திரும்பப் பெறு — கல்வியை மாநிலப் பட்டியலில் இணைத்திடு, புதிய வேலைவாய்ப்பை உருவாக்கு — நாளை செப்-15 கண்டன போராட்டம்",
@@ -3432,6 +3444,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம், பழனி நகர் — தோழர் கே.வி. பெரியசாமி நினைவு இரத்த தானம் (47 பேர் பங்கேற்பு, 26 யூனிட் இரத்தம்)",
+  "date": "20 ஆகஸ்ட் 2020",
+  "iso": "2020-08-20",
+  "img": "assets/images/activities/service/2020-08-20-dindigul-palani-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0MQXu7ZqosF5kGTivGwH1TURJi1TKhpqfJwexecL8ici4iuxtJXHq72XeZP6RfKj8l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -3864,6 +3888,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தர்மபுரி மாவட்டம், பென்னகரம் பகுதிக்குழு — இரத்த தான முகாம் (40 இளைஞர்கள் இரத்ததானம்)",
+  "date": "1 மே 2020",
+  "iso": "2020-05-01",
+  "img": "assets/images/activities/service/2020-05-01-dharmapuri-pennagaram-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0en76sP2X1DT21ab3VB6Pg9Aj9hWjmgPZTAYURkGdNZaTQxeeh2t8ttuGJT5WKUcPl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பிரதமர் மோடி ஏன்? பத்திரிகையாளர்களை சந்திக்க அஞ்சுகிறார்!",
@@ -4015,6 +4051,18 @@ window.DYFI_FEED=[
   "iso": "2019-11-30",
   "img": "assets/images/activities/service/2019-11-30-nagapattinam-asok-memorial-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid03TKmTLCWnnygaFcYxshMoN1tE6rJpfDPYPMcvPDWtTqEupd3RD7FmfVtoGjQ9EFVl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "மதுரை புறநகர், அவனியாபுரம் — இரத்ததான முகாம்",
+  "date": "17 நவம்பர் 2019",
+  "iso": "2019-11-17",
+  "img": "assets/images/activities/service/2019-11-17-madurai-avaniyapuram-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02UDYZpABNWTBWa9Zti6TNgqEh6aFz8azJp6Yp6ZXkJndscvHkMknGXF941YCGM6x3l",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
