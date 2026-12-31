@@ -257,6 +257,18 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருச்செந்தூரில் DYFI கண்டன ஆர்ப்பாட்டம் — விலைவாசி உயர்வு, தூத்துக்குடி படுகொலைகள், கள்ளக்குறிச்சி MLA பதவி விலகல், உள்ளூர் பிரச்சனைகள்",
+  "date": "30 நவம்பர் 2026",
+  "iso": "2026-11-30",
+  "img": "assets/images/activities/protests/2026-11-30-thiruchendur-condemnation-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ZNLx38QxCtV8SNS3Hxej5TGDxtXhro89uPQYfj5dsoa1rBeovM2PFcfdWAhZwWptl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகைச் செய்தி — மதநல்லிணக்கத்தையும் மக்கள் ஒற்றுமையையும் பாதுகாக்க நவம்பர் 28 தமிழகம் முழுவதும் நடைபெறும் பேரணி! ஆயிரக்கணக்கான DYFI இளைஞர்கள் பங்கேற்போம்! – இந்திய ஜனநாயக வாலிபர் சங்கம் அறைகூவல்",
@@ -268,6 +280,86 @@ window.DYFI_FEED=[
   "body": "பத்திரிகைச் செய்தி — மதநல்லிணக்கத்தையும் மக்கள் ஒற்றுமையையும் பாதுகாக்க நவம்பர் 28 தமிழகம் முழுவதும் நடைபெறும் பேரணி! ஆயிரக்கணக்கான DYFI இளைஞர்கள் பங்கேற்போம்! – இந்திய ஜனநாயக வாலிபர் சங்கம் அறைகூவல்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி சட்டமன்ற உறுப்பினர் கைது — தொடர் போராட்டத்திற்கு கிடைத்த வெற்றி!",
+  "date": "27 நவம்பர் 2026",
+  "iso": "2026-11-27",
+  "img": "assets/images/activities/protests/2026-11-27-kallakurichi-mla-arrest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02TFQpVDtKAfDfBJWev7wq6XC2FpQRdRpH8HDxDofTb9Neruq7pPXCCygEEpsNtAbql/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "இந்திய அரசியல் சாசன தினம் — நவம்பர் 26: மதச்சார்பற்ற ஜனநாயக இந்திய அரசமைப்பை பாதுகாப்போம்!",
+  "date": "26 நவம்பர் 2026",
+  "iso": "2026-11-26",
+  "img": "assets/images/activities/protests/2026-11-26-constitution-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02XXkkz69pHAW7wm5psw2f38sECVFFpFEwRG4xxchv5isUohGKV3AZqEmfkRebx8pTl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி MLA அருள் விக்னேஷை கைது செய்ய வலியுறுத்தி பேரணி — MLA அலுவலகம் முற்றுகை போராட்டம்",
+  "date": "25 நவம்பர் 2026",
+  "iso": "2026-11-25",
+  "img": "assets/images/activities/protests/2026-11-25-kallakurichi-mla-office-siege-rally-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02gCtMZnDXGz9wcRzdBbgUYaYvexPvvx47u7yyWHhAnTK5jwM3yvwk1bbSqBJ7ArDil/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கூத்துப்பறம்பா தியாகிகள் நினைவு தினம் — நவம்பர் 25",
+  "date": "25 நவம்பர் 2026",
+  "iso": "2026-11-25",
+  "img": "assets/images/activities/remembrance/2026-11-25-koothuparamba-martyrs-remembrance-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xxkJaZF2gBrkY4y3cSXR744SN4tRjRhHwKG5DPzBqUsc4pRqDmHrjNaNAJCeYSs1l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "புரட்சியாளர் தோழர் பிடல் காஸ்ட்ரோ நினைவு தினம் — நவம்பர் 25",
+  "date": "25 நவம்பர் 2026",
+  "iso": "2026-11-25",
+  "img": "assets/images/activities/remembrance/2026-11-25-fidel-castro-remembrance-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0McL1tgzZyGbTuid5BS4VGPbBV3GtwFCJ8ynpFZhB2hKdkoFWYgrVKLY1QxYN8hxcl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி MLA அலுவலகம் முற்றுகை — பேரணி அறிவிப்பு பதிவு",
+  "date": "25 நவம்பர் 2026",
+  "iso": "2026-11-25",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0cZ8TDGKnSPzXekYvGiBsHLMBQ1VUTy65TyqXmhBA2YeFbNoYK5czEz5RjGBpn2Dwl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழக அரசே! முதல்வர் விஜயே!! — கள்ளக்குறிச்சி MLA அருள் விக்னேஷை உடனடியாக கைது செய், பதவி விலக வேண்டும்",
+  "date": "24 நவம்பர் 2026",
+  "iso": "2026-11-24",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0xjXvjFpTmvHPwCxp7dMyqdsNAaZtF6nReeFY4uzZJMDy6GfT2m9KVrhY9D4KPNYLl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "culture",
   "label": "கலாச்சாரம் / விளையாட்டு",
   "title": "மாநில விளையாட்டு போட்டி poster வெளியீடு",
@@ -276,6 +368,54 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/culture/2026-11-23-state-sports-competition-poster-release-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1598455572315505&id=100064532328725",
   "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கார்பரேட் சுரண்டலில் கரையும் இளைஞர்களின் வேலைவாய்ப்பு கருத்தரங்கம் — ராமநாதபுரம்",
+  "date": "22 நவம்பர் 2026",
+  "iso": "2026-11-22",
+  "img": "assets/images/activities/protests/2026-11-22-ramanathapuram-youth-employment-seminar-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid033vWtGayAvuEM851tT9FeS3YPrewVaXwo2NEaWrPRm3sVbtTp3dj76BJgeebZioezl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "உளுந்தூர்பேட்டை வட்டாட்சியர் அலுவலகம் முன்பு கண்டன ஆர்ப்பாட்டம் — கள்ளக்குறிச்சி MLA அருள்விக்னேஷை கைது செய்!",
+  "date": "20 நவம்பர் 2026",
+  "iso": "2026-11-20",
+  "img": "assets/images/activities/protests/2026-11-20-ulundurpet-kallakurichi-mla-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02TcpLxBTEy1TiiNj9cwryAXUWWWAgXbDG59y2fYx97PaFqhcwhzJZZ5gWwhjCKt9Sl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "நாகை பாப்பா கோவில் கடைத்தெருவில் கண்டன ஆர்ப்பாட்டம் — கள்ளக்குறிச்சி MLA அருள் விக்னேஷ் மீது நடவடிக்கை எடு!",
+  "date": "20 நவம்பர் 2026",
+  "iso": "2026-11-20",
+  "img": "assets/images/activities/protests/2026-11-20-nagai-pappakovil-kallakurichi-mla-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02uRsNSMMq4HPvtfxDcmAKk1fXqrNJA3WAfGso3TcTzwJPMFTYpQ7AYwdgiqkFw2zsl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஈரோட்டில் நீதி கேட்டு போராட்டம் — TVK MLA அருள் விக்னேஷ் உடனடியாக பதவி விலகு, கைது செய்!",
+  "date": "20 நவம்பர் 2026",
+  "iso": "2026-11-20",
+  "img": "assets/images/activities/protests/2026-11-20-erode-kallakurichi-mla-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02fnCrVDHZJezDAGkaA4FLkeQS2CEiuPM8bRaz7itcDeXMd6gaKPyRyffVL9kHXvAPl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
@@ -298,6 +438,30 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vfBX6zHMmEjimHpTjAwSPCNjbc9Z2smBZkf3XZLJpL8hQLp3M8BqQnKouChQHRjXl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி — கடலூர் மாவட்டம் காட்டுமன்னார்கோவில் — அத்தியாவசிய பொருட்கள் விலை உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஈரோடு கடம்பூர் மலைக்கம்பட்டி கரளையம் — விலைவாசி உயர்வுக்கு எதிரான கண்டன ஆர்ப்பாட்டம்",
+  "date": "15 நவம்பர் 2026",
+  "iso": "2026-11-15",
+  "img": "assets/images/activities/protests/2026-11-15-erode-kadambur-price-rise-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02J5Lgu4TRzDcCZgeVtd7JP4QiwNRrFz81q7gVRkHmJDCovebrYsuTfXoNvFs53iNyl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மயிலாடுதுறை செம்பானார்கோவில் ஆக்கூர் கடைவீதி — விலைவாசி உயர்வை கண்டித்து கண்டன ஆர்ப்பாட்டம்",
+  "date": "15 நவம்பர் 2026",
+  "iso": "2026-11-15",
+  "img": "assets/images/activities/protests/2026-11-15-sembanarkoil-akkur-price-rise-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid022ccggxKy9WE9UMEhpSrn1KHEfkPEg5uYwBydtiSa2AragujxwPzGJZXgnEHEr99pl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "press",
