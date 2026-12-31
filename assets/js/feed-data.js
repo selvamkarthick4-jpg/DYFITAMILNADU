@@ -3155,6 +3155,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சென்னை எழும்பூர் பகுதி, சூலை கிளை — வெண்மணி தியாகிகள் தினம் + தோழர் நந்தினி நினைவு இரத்த தான முகாம் (30 கொடையாளர்கள், எழும்பூர் அரசு குழந்தைகள் மருத்துவமனை)",
+  "date": "21 டிசம்பர் 2020",
+  "iso": "2020-12-21",
+  "img": "assets/images/activities/service/2020-12-21-chennai-egmore-choolai-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02M7GNAR2ugGuKccD6GmZZfz2SR5vW3vhKyqkbuG13Xa1oMawrgm2YK4s3kR9wfQSl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பழங்குடியின உண்டு உறைவிடப் பள்ளி மாணவர்களுக்கு, உணவிற்கான அரசின் உதவியை வாலிபர் சங்கம் வரவேற்கிறது",
@@ -4069,6 +4081,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "மதுரை ஆரப்பாளையம் பகுதி — DYFI இரத்ததான முகாம்",
+  "date": "9 அக்டோபர் 2019",
+  "iso": "2019-10-09",
+  "img": "assets/images/activities/service/2019-10-09-madurai-arapalayam-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=2463642133704808&set=pcb.2463642340371454",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "விருதுநகர் மாவட்டம், ராஜபாளையம் திருவள்ளுவர் மன்றம் — காந்தி ஜெயந்தி இரத்ததான முகாம் (25 பேர் இரத்ததானம்)",
   "date": "6 அக்டோபர் 2019",
   "iso": "2019-10-06",
@@ -4105,11 +4129,35 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "திருப்பூர் மாவட்டம், அவிநாசி ஒன்றியம் — DYFI இரத்ததான கழகம் இரத்ததான முகாம் (45 பேர் இரத்த தானம்)",
+  "date": "30 செப்டம்பர் 2019",
+  "iso": "2019-09-30",
+  "img": "assets/images/activities/service/2019-09-30-tiruppur-avinasi-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=2446765132059175&set=pcb.2446765295392492",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "திருப்பூர் மாவட்டம், அவினாசி — இரத்த தான முகாம் அறிவிப்பு (29.09.2019 முகாம்)",
   "date": "27 செப்டம்பர் 2019",
   "iso": "2019-09-27",
   "img": "assets/images/activities/service/2019-09-27-avinasi-blood-donation-camp-poster-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0XqmwBWwh3rqDPTjLJanQNAQ6MtoSLS5kUgb2wkcStNTi7caj6GzwADjP8LnM9bUjl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருச்சி மாநகர், முக்கொம்பு — DYFI இரத்த தான கழகம் + மகாத்மா காந்தி நினைவு அரசு மருத்துவமனை இரத்த வங்கி இரத்ததான முகாம் (50 யூனிட்)",
+  "date": "15 செப்டம்பர் 2019",
+  "iso": "2019-09-15",
+  "img": "assets/images/activities/service/2019-09-15-trichy-mukkombu-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/photo/?fbid=2419280351474320&set=pcb.2419280438140978",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4223,6 +4271,18 @@ window.DYFI_FEED=[
   "iso": "2019-06-02",
   "img": "assets/images/activities/service/2019-06-02-dindigul-sanarpatti-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid09F9PaY1VXWJdY16TZq6zEstjFPXFNzP1U6aRehqYZJwJ6pTZuRBHVaZzFaxuNdkGl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "விழுப்புரம் தெற்கு மாவட்டம், சங்கராபுரம் வட்டம் விரியூர் — இரத்ததான முகாம் (28 பேர் இரத்த தானம்)",
+  "date": "1 மே 2019",
+  "iso": "2019-05-01",
+  "img": "assets/images/activities/service/2019-05-01-villupuram-south-sankarapuram-viriyur-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0DQpwj3Ek1aRbwo5r2AKMEmXEvSDtQGzAXR6JXD4qBWKbTrFFgxJGuWqK9LSBVjbTl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
