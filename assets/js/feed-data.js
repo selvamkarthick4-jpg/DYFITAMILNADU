@@ -1162,6 +1162,18 @@ window.DYFI_FEED=[
  {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
+  "title": "சேலம் கிழக்கு மாநகரக் குழு — அம்மாபேட்டை — இரத்த தான முகாம் (51 பேர் இரத்த தானம்)",
+  "date": "10 நவம்பர் 2024",
+  "iso": "2024-11-10",
+  "img": "assets/images/activities/service/2024-11-10-salem-ammapettai-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02vVTpuRPcpGDQ54xRKcvRFuF4n3sPaKnit1Ai36nXKjjYbiqerKJuYS6PA1eRHcA7l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
   "title": "திருவாரூர் மாவட்டம் — திருவாரூர், திருத்துறைப்பூண்டி, மன்னார்குடி — சுற்றுச்சூழல் தூய்மைப் பணி இயக்கம்",
   "date": "3 நவம்பர் 2024",
   "iso": "2024-11-03",
@@ -3865,6 +3877,18 @@ window.DYFI_FEED=[
   "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தென்காசி மாவட்டம், சங்கரன்கோவில் — திருவேங்கடம் — தோழர் அசோக் முதலாம் ஆண்டு நினைவு இரத்ததான முகாம் (20 பேர்)",
+  "date": "14 ஜூன் 2020",
+  "iso": "2020-06-14",
+  "img": "assets/images/activities/service/2020-06-14-tenkasi-sankarankovil-thiruvenkadam-ashok-memorial-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0cVk4ukHfpYyVGUQ8GNNFo1xaFYi7toXEvmjLWRfHrsHMguCKfei2r4d6m4zueTr9l",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "memorial",
   "label": "நினைவு / அஞ்சலி",
   "title": "மதுரை புறநகர் உசிலம்பட்டி — தோழர் அசோக் முதலாம் ஆண்டு நினைவு நாள் மரக்கன்று நடுதல்",
@@ -3902,6 +3926,18 @@ window.DYFI_FEED=[
   "iso": "2020-06-12",
   "img": "assets/images/activities/service/2020-06-12-perundurai-ashok-memorial-blood-donation-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02a22DfpA6esb7uEDxD5KkDSLhSDEKMpTBgqVRTKR6du8LEzLwVJtc7yvG86YC7WsKl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை — இரத்ததான முகாம் (47 பேர் இரத்த தானம்)",
+  "date": "7 ஜூன் 2020",
+  "iso": "2020-06-07",
+  "img": "assets/images/activities/service/2020-06-07-dindigul-gujiliyamparai-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02QL8q963eC6ywToRZkqgBVJUhGpMDcLQDxrK5wDhh5JaM65D31Qiw2fN2xtHqaG4Hl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
@@ -4135,6 +4171,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Muai324bYTdWhfaNASyFdrn6G4j2Km4TmvfN6WaCN8RVLhBcfr2Bd4Xd53wBsyEUl",
   "page": "press.html",
   "body": "தனியார் மருத்துவமனைகளிலும் இலவசமாக சிகிச்சை தர இந்திய ஜனநாயக வாலிபர் சங்கம் வேண்டுகோள்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருவள்ளூர் அரசு தலைமை மருத்துவமனை — மெய்யூர் கிளை சார்பாக 4 தோழர்கள் இரத்த தானம் (4 புகைப்படங்களில் 3)",
+  "date": "2 ஏப்ரல் 2020",
+  "iso": "2020-04-02",
+  "img": "assets/images/activities/service/2020-04-02-tiruvallur-meyyur-blood-donation-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid021tTfVVMrxHqcjs8WaF6afqwo9mnJkCKC7vFzg1Y8zfqzjpRZoniQGgLq3UoDyFuKl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
@@ -4374,6 +4422,18 @@ window.DYFI_FEED=[
   "iso": "2019-09-15",
   "img": "assets/images/activities/service/2019-09-15-trichy-mukkombu-blood-donation-camp-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=2419280351474320&set=pcb.2419280438140978",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தர்மபுரி மாவட்டம், பாப்பாரப்பட்டி — DYFI இரத்த தான முகாம் (25 பேர் இரத்த தானம்)",
+  "date": "14 செப்டம்பர் 2019",
+  "iso": "2019-09-14",
+  "img": "assets/images/activities/service/2019-09-14-dharmapuri-papparapatti-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02LpZubKDjiFBQg8Dedsaz3mdJDrPfnmAoF2hfZDpycn11jjpknPomMthVCqHbryGPl",
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"

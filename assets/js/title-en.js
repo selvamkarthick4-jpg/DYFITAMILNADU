@@ -412,5 +412,10 @@ window.DYFI_TITLE_EN = {
  "கோவை அன்னூர் உண்ணாவிரதம்": "Coimbatore Annur Hunger Strike",
  "திண்டுக்கல் மாவட்டம் — தேசிய தன்னார்வ இரத்ததான நாள் — பாராட்டு விருது மற்றும் இரத்த தான முகாம் — அரசு மருத்துவமனை இரத்த வங்கி": "Dindigul District — National Voluntary Blood Donation Day — Appreciation Award and Blood Donation Camp — Government Hospital Blood Bank",
  "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — உலக இரத்தக் கொடையாளர்கள் தின விழா (4.7.18)": "Salem Government Mohan Kumaramangalam Medical College Hospital — World Blood Donors Day Celebration (4.7.18)",
- "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — உலக இரத்த கொடையாளர் தின விழா (மாவட்ட ஆட்சியர் தலைமை)": "Salem Government Mohan Kumaramangalam Medical College Hospital — World Blood Donor Day Celebration (Chaired by the District Collector)"
+ "சேலம் அரசு மோகன் குமாரமங்கலம் மருத்துவக்கல்லூரி மருத்துவமனை — உலக இரத்த கொடையாளர் தின விழா (மாவட்ட ஆட்சியர் தலைமை)": "Salem Government Mohan Kumaramangalam Medical College Hospital — World Blood Donor Day Celebration (Chaired by the District Collector)",
+ "சேலம் கிழக்கு மாநகரக் குழு — அம்மாபேட்டை — இரத்த தான முகாம் (51 பேர் இரத்த தானம்)": "Salem East City Committee — Ammapettai — Blood Donation Camp (51 Donors)",
+ "தென்காசி மாவட்டம், சங்கரன்கோவில் — திருவேங்கடம் — தோழர் அசோக் முதலாம் ஆண்டு நினைவு இரத்ததான முகாம் (20 பேர்)": "Tenkasi District, Sankarankovil — Thiruvenkadam — Comrade Ashok First Death Anniversary Blood Donation Camp (20 Donors)",
+ "திண்டுக்கல் மாவட்டம், குஜிலியம்பாறை — இரத்ததான முகாம் (47 பேர் இரத்த தானம்)": "Dindigul District, Gujiliyamparai — Blood Donation Camp (47 Donors)",
+ "திருவள்ளூர் அரசு தலைமை மருத்துவமனை — மெய்யூர் கிளை சார்பாக 4 தோழர்கள் இரத்த தானம் (4 புகைப்படங்களில் 3)": "Tiruvallur Government Headquarters Hospital — 4 Comrades From Meyyur Branch Donate Blood (3 of 4 Photos)",
+ "தர்மபுரி மாவட்டம், பாப்பாரப்பட்டி — DYFI இரத்த தான முகாம் (25 பேர் இரத்த தானம்)": "Dharmapuri District, Papparapatti — DYFI Blood Donation Camp (25 Donors)"
 };
