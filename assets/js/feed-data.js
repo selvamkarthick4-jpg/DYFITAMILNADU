@@ -403,6 +403,18 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மயிலாடுதுறை மாவட்டம், தரங்கம்பாடி தாலுக்கா சாத்தங்குடி கிராமத்தில் இரட்டை சாதி ஆணவப் படுகொலைக்கு உள்ளான பார்த்திபன், திவ்யதர்ஷினி மரணத்திற்கு நீதி கேட்டு திருக்கடையூர் கடைவீதியில் DYFI சாலை மறியல் போராட்டம்",
+  "date": "30 ஜூன் 2026",
+  "iso": "2026-06-30",
+  "img": "assets/images/activities/protests/2026-06-30-mayiladuthurai-tharangambadi-honour-killing-road-blockade-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0kENuUJjqZYxigyLH1D5VcRk49J5AZm534rjZXATjKtxgW7jVnLbEidofkTmXwkb7l",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கைச் செய்தி — நீட் தேர்வு முறைகேடுகளைக் கண்டித்து – ஒன்றிய கல்வி அமைச்சர் பதவி விலகக் கோரி – தமிழகத்திற்கு நீட் விலக்கு வழங்க வலியுறுத்தி ஜூலை 1 அன்று மாவட்டத் தலைநகரங்களில் இடதுசாரி மாணவர், இளைஞர், மாதர் அமைப்புகள் சார்பில் மாபெரும் கண்டன ஆர்ப்பாட்டம்",
@@ -1120,6 +1132,18 @@ window.DYFI_FEED=[
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மீண்டும் மீண்டும் அரங்கேறும் சாதி ஆணவ படுகொலைகள்! தூத்துக்குடியில் இளைஞர் கவின் படுகொலையை கண்டித்தும், சாதி ஆணவப் படுகொலையை தடுத்திட தனிச்சட்டம் இயற்றக் கோரியும் ஆகஸ்ட் 2 தமிழ்நாடு முழுவதும் மாவட்ட தலைநகரங்களில் DYFI கண்டன ஆர்ப்பாட்டம் — அறிவிப்பு சுவரொட்டி",
+  "date": "31 ஜூலை 2025",
+  "iso": "2025-07-31",
+  "img": "assets/images/activities/protests/2025-07-31-kavin-honour-killing-special-law-protest-poster-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02k1bmecB9MDqRDftNX9UUQtBwQQtjmSxmgyQGGAvF4T1V3QDPuKS1RJMycdV9zrbwl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "திருப்பூர் மாவட்ட 20வது மாநாடு — புதிய நிர்வாகிகள்",
@@ -1302,6 +1326,18 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "cleaning",
   "subLabel": "தூய்மைப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அரக்கோணம் — Samsung நிறுவன தொழிலாளர்களின் போராட்டத்தை ஒடுக்காதே! தொழிற்சங்கம் அமைப்பது அரசியலமைப்பு சட்டம் வழங்கியுள்ள உரிமை! DYFI–AIDWA–SFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "10 அக்டோபர் 2024",
+  "iso": "2024-10-10",
+  "img": "assets/images/activities/protests/2024-10-10-arakkonam-samsung-workers-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0UeZCpGC8DNfAYb2yDRKkTRcRPVfUaysifA2psmJmAotfxcgLEYGDc28Xhzf8HM27l",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "protests",
@@ -2315,6 +2351,18 @@ window.DYFI_FEED=[
   "body": "வேங்கைவயல் தண்ணீர்தொட்டி இடிப்பு போராட்டம்\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சாதிய இழிவின் அடையாளமாக மாறியுள்ள வேங்கைவயல் — முதலமைச்சருக்கு DYFI கடிதம் (நகல்: புதுக்கோட்டை மாவட்ட ஆட்சியர்)",
+  "date": "19 ஜனவரி 2023",
+  "iso": "2023-01-19",
+  "img": "assets/images/activities/protests/2023-01-19-vengaivayal-letter-to-chief-minister-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031qcv4zqZPH1XEPCVF5r5CtS6JtQa8PK7xMMjgEHDdrcYdjAcLPe8zxgz4giSd1MRl",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "culture",
   "label": "கலாச்சாரம் / விளையாட்டு",
   "title": "சென்னை — புரட்சியாளர் சே குவேராவின் மகள் அலெய்டா குவேராவிற்கு உற்சாக வரவேற்பு",
@@ -3067,6 +3115,18 @@ window.DYFI_FEED=[
   "subLabel": "பத்திரிகை செய்திகள்"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கடலூர் மாவட்டம், சிதம்பரம் பேருந்து நிலையம் எதிரில் — நீட் தேர்வை ரத்து செய்ய வலியுறுத்தியும், டெல்லியில் கொலை செய்யப்பட்ட காவல் துறை பெண் அதிகாரி ஷபியாவிற்கு நீதி கேட்டும் SFI–DYFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "12 செப்டம்பர் 2021",
+  "iso": "2021-09-12",
+  "img": "assets/images/activities/protests/2021-09-12-cuddalore-neet-shafia-justice-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid035sDjtWDVAqH5bSM6xFXLgKbaVzLKCQCgGWPyqLmGgC5G91N7f4tEoR1fKfZsyFGZl",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "வடசென்னை மாவட்டம் — இரத்த தான முகாம் பாராட்டு",
@@ -3787,6 +3847,18 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/photo/?fbid=3463956347006710&set=a.356289193198822",
   "page": "press.html",
   "body": "நிவர் புயலில் இருந்து மக்களை பாதுகாத்திடுக\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருவண்ணாமலை DYFI மாவட்டக்குழு — மாநிலம் தழுவிய தமிழக மின்சார வாரியத்திற்கு எதிரான போராட்டம்: தேர்வு எழுதி தேர்ச்சிப் பெற்ற 10,000 கேங்மேன் பணியிடங்களை உடனே நிரப்பிடு!",
+  "date": "20 நவம்பர் 2020",
+  "iso": "2020-11-20",
+  "img": "assets/images/activities/protests/2020-11-20-tiruvannamalai-tneb-gangman-10000-vacancies-protest-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0JZ5dbm4ME5tZKcwzday87YUg7QuLfYw6XsLsPV51BG1gx2E7cyL2GHoj1gT8ZUFZl",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "culture",
