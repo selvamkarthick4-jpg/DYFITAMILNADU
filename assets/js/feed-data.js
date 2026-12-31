@@ -424,6 +424,18 @@ window.DYFI_FEED=[
   "body": "பத்திரிகை செய்தி — உதவிப் பேராசிரியர் தேர்வு என்ற பெயரில் கண்கட்டி வித்தை காட்டுகிறதா கல்வித்துறை? அநீதிகளை நிறுத்தி அனைத்து பணியிடங்களையும் நிரப்ப வேண்டும்!\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "திருநெல்வேலி பாளையங்கோட்டை மாநகரக்குழு — மேலப்பாட்டம் கிராமம் இரத்ததான முகாம் (பூலித்தேவன், சிங்காரவேலர் நினைவு தினம்; 33 பேர் இரத்தம் கொடுத்தனர்)",
+  "date": "22 பிப்ரவரி 2026",
+  "iso": "2026-02-22",
+  "img": "assets/images/activities/service/2026-02-22-tirunelveli-palayamkottai-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0rVHQXmivXtDHZCLJxCYhkVunsAowxNYzSUzLRvHyXchCcGafRB5VQhKLqUqx51Mwl",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "DYFI–AIDWA டாஸ்மாக் கடை எதிர்ப்பு போராட்டம் / மனு இயக்கம்",
@@ -1570,6 +1582,16 @@ window.DYFI_FEED=[
  {
   "cat": "movements",
   "label": "இயக்கங்கள்",
+  "title": "ஒரு கோடி கையெழுத்து இயக்கம் வெற்றி பெற வாழ்த்துக்கள் — செ.முத்துக்கண்ணன், DYFI முன்னாள் மாநில தலைவர் — 16 ஜூலை நிறைவு விழா அறிவிப்பு (20:02)",
+  "date": "3 ஜூலை 2023",
+  "iso": "2023-07-03",
+  "img": "assets/images/anti-drug/2023-07-03-muthukannan-finale-wishes-2002-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02W1BjXj4bNTQHkdSs47gUwNYY5kiEUkomimyUHYWDC5LyEABJGBSEBydxaDTyqfXHl",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
   "title": "நிறைவு விழா அறிவிப்பு — சிறப்பு விருந்தினர் தொல். திருமாவளவன் MP — லயோலா கல்லூரி, 16 ஜூலை (13:21)",
   "date": "30 ஜூன் 2023",
   "iso": "2023-06-30",
@@ -1680,6 +1702,16 @@ window.DYFI_FEED=[
   "page": "anti-drug-signature.html"
  },
  {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மெரினா கடற்கரை — போதையற்ற தமிழ்நாடு 1 கோடி கையெழுத்து இயக்கம் (5 ஏப்ரல் 2023 மாலை நடைபெற்றது) (09:00)",
+  "date": "6 ஏப்ரல் 2023",
+  "iso": "2023-04-06",
+  "img": "assets/images/anti-drug/2023-04-06-marina-signature-0900-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Ji2z7uffg7edho7oYzT2iLuzovCd8pwfvC5ueurL9RLAHU1zHYw8S6x84zpbGADsl",
+  "page": "anti-drug-signature.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "TNPSC குளறுபடிகளை களைய தமிழ்நாடு அரசு தலையிட வேண்டும் — DYFI வலியுறுத்தல் (பத்திரிகை செய்தி 20/03/2023)",
@@ -1751,6 +1783,16 @@ window.DYFI_FEED=[
   "iso": "2023-03-17",
   "img": "assets/images/anti-drug/2023-03-17-north-chennai-signature-1600-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid031yvHjAZL6qeVrqzorXw5roawrMWnaEwy84Yj2wfwSPU3mAyyo3VjRe6oi5RfbnD2l",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "போதையற்ற தமிழ்நாடு ஒரு கோடி கையெழுத்து இயக்கம் — 10 ஆயிரம் தனியார் பள்ளிகளில் 10 லட்சம் கையெழுத்துகள் — தனியார் பள்ளிகள் கூட்டமைப்பு அறிவிப்பு (13:00)",
+  "date": "17 மார்ச் 2023",
+  "iso": "2023-03-17",
+  "img": "assets/images/anti-drug/2023-03-17-private-schools-press-1300-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid07H2AYkK1PBB4uZ9A1cjKfJiFQsVmGW2KVv6h2r3BHDdijETKM73M5VrEgwtCehUSl",
   "page": "anti-drug-signature.html"
  },
  {
@@ -1973,6 +2015,16 @@ window.DYFI_FEED=[
   "iso": "2023-02-16",
   "img": "assets/images/anti-drug/2023-02-16-karthikeyan-signature-1421-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0hTjHvwtG6AC54HFUgzsMBZojpJaLKLJSXwZKThfgTfvsLGxshdxyjhcExmJbD38ml",
+  "page": "anti-drug-signature.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "கோடிக்கைகள் இணையட்டும்!! கோரிக்கைகள் வெல்லட்டும்!! போதைக்கு எதிராக இணைவோம்!! பிப்ரவரி-12 முதல் 1 கோடி கையெழுத்து இயக்கம் — அறிவிப்பு சுவரொட்டி (09:13)",
+  "date": "6 பிப்ரவரி 2023",
+  "iso": "2023-02-06",
+  "img": "assets/images/anti-drug/2023-02-06-campaign-launch-poster-0913-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0yDpTSWezPDZonJzd8CqiJi4MiqAWQaqq4JFY15cLP7RWPxEe9PLD4C547xLVUykhl",
   "page": "anti-drug-signature.html"
  },
  {
@@ -3082,6 +3134,18 @@ window.DYFI_FEED=[
   "page": "press.html",
   "sub": "press",
   "subLabel": "பத்திரிகை செய்திகள்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சேலம் வடக்கு மாநகர், சின்னேரிவயல்காடு — DYFI இரத்ததான கழகம் இரத்ததான முகாம் (லீ உடற்பயிற்சி மையம்)",
+  "date": "20 செப்டம்பர் 2020",
+  "iso": "2020-09-20",
+  "img": "assets/images/activities/service/2020-09-20-salem-north-blood-donation-camp-01.webp",
+  "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0vinf5NNHWZ3u5DPcNog84TjydE3SNv34cxmwHcGDsWtyGV6uUGUrwVhWL7KjAm4Ul",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
  },
  {
   "cat": "press",
