@@ -926,3 +926,31 @@ iframe{border:0}
 .feed-grid::-webkit-scrollbar-thumb,.slot-grid::-webkit-scrollbar-thumb,.press-grid::-webkit-scrollbar-thumb{background:#d90429;border-radius:3px}
 
 .see-all-card{display:flex;align-items:center;justify-content:center;min-height:180px;background:#d90429;color:#fff!important;font-weight:800;text-align:center;border-radius:16px;text-decoration:none;font-size:1.1rem}
+
+/* Objectives & Ideals (from DYFI Programme) — after hero */
+.objectives{background:linear-gradient(160deg,#fffaf7 0%,#f6ece7 55%,#fbe9ec 100%);padding:72px 0 64px}
+.objectives .sub{max-width:72ch;font-size:1.05rem}
+.obj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:18px;margin-top:34px}
+.obj-card{position:relative;background:rgba(255,255,255,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(245,179,1,.45);border-radius:20px;padding:24px 22px 20px;box-shadow:8px 8px 20px rgba(143,10,32,.10),-8px -8px 20px rgba(255,255,255,.85);overflow:hidden}
+.obj-card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,#d90429,#f5b301)}
+.obj-num{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#d90429,#8f0a20);color:#ffd166;font-weight:900;font-size:1.05rem;letter-spacing:.04em;box-shadow:inset 2px 2px 5px rgba(255,255,255,.35),inset -3px -3px 6px rgba(0,0,0,.28),4px 4px 10px rgba(143,10,32,.25);margin-bottom:14px}
+.obj-card h3{font-size:1.18rem;font-weight:900;color:#7f0418;margin:0 0 8px;line-height:1.35}
+.obj-card p{color:var(--muted);font-size:.98rem;line-height:1.7;margin:0}
+.obj-source{margin-top:26px;color:var(--muted);font-size:.9rem;font-weight:700;letter-spacing:.02em}
+@media(max-width:640px){.objectives{padding:48px 0 44px}.obj-grid{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:26px}.obj-card{padding:20px 18px 18px}}
+
+/* Mobile header tools fix: search + language on their own row, brand never overlapped */
+.header-tools .tool-btn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.header-tools .search-ico{flex:none}
+@media(max-width:1100px){.bar{flex-wrap:wrap}}
+@media(max-width:760px){
+  .bar{flex-wrap:wrap;column-gap:10px;row-gap:8px}
+  .brand{order:1;flex:1 1 auto;min-width:0;margin-right:0}
+  .brand b{white-space:nowrap;overflow:visible;text-overflow:clip}
+  .menu-btn{order:2;flex:none}
+  .header-tools{order:3;flex:1 1 100%;margin-left:0;justify-content:flex-end;gap:8px}
+  .header-tools .tool-btn{min-height:44px;padding:8px 16px;font-size:.92rem}
+  .header-tools .search-btn{min-width:44px;justify-content:center;padding:8px 12px}
+  .header-tools .search-btn span{display:none}
+  nav.main{order:4}
+}

@@ -46,7 +46,27 @@
     "அனைவருக்கும் கல்வி. அனைவருக்கும் வேலை.": "Education For All. Work For All.",
     "இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு": "Democratic Youth Federation of India - Tamil Nadu State Committee",
     "எல்லா நிகழ்வுகளும்": "All Events", "எல்லா செய்திகளும்": "All News",
-    "மேலும் பார்க்க": "See More", "படிக்க": "Read"
+    "மேலும் பார்க்க": "See More", "படிக்க": "Read",
+    "DYFI திட்டம் · நோக்கங்கள்": "DYFI Programme · Objectives",
+    "நோக்கங்களும் இலட்சியங்களும்": "Objectives and Ideals",
+    "இளைஞர்களின் மேம்பாட்டிற்காகவும் நல்வாழ்விற்காகவும் போராடும் பரந்த, ஒருங்கிணைந்த இளைஞர் இயக்கத்தை இந்தியாவில் கட்டியெழுப்புவதே DYFI-யின் நோக்கம்.": "DYFI aims to build a broad, united youth movement in India that fights for the advancement and well-being of young people.",
+    "DYFI திட்டம் மற்றும் அமைப்புச் சட்டத்திலிருந்து.": "From the DYFI Programme and Constitution.",
+    "எல்லோருக்கும் வேலை, எல்லோருக்கும் கல்வி": "Work for All, Education for All",
+    "வேலை உரிமையை அரசமைப்பில் அடிப்படை உரிமையாக்கப் போராடுவோம்; வேலை கிடைக்கும் வரை வேலையின்மை நிவாரணம் வழங்க வேண்டும்.": "We fight to make the right to work a fundamental right in the Constitution, with unemployment relief until work is provided.",
+    "இளைஞர்களின் ஜனநாயக உரிமைகள்": "Democratic Rights of Youth",
+    "கருத்து மற்றும் செயல் சுதந்திரம், அமைப்புகள் உருவாக்கும் உரிமை, பொது அமைப்புகளில் பங்கேற்கும் உரிமை என முழு ஜனநாயக உரிமைகளுக்காகப் போராடுவோம்.": "Full democratic rights for youth: freedom of thought and action, the right to form organisations, and to participate in public bodies.",
+    "இலவச, கட்டாயக் கல்வி": "Free, Compulsory Education",
+    "உயர்நிலை வரை அனைவருக்கும் இலவச, கட்டாயக் கல்வி; அறிவியல் பூர்வமான, ஜனநாயக, மதச்சார்பற்ற கல்வி முறை; எழுத்தறிவின்மைக்கு எதிராக இரவுப் பள்ளிகளும் முதியோர் கல்வியும்.": "Free and compulsory education for all up to the higher secondary level; a scientific, democratic and secular education system; night schools and adult education against illiteracy.",
+    "சமூக நீதியும் மனித மாண்பும்": "Social Justice and Human Dignity",
+    "இனம், பாலினம், சாதி, மதம், மொழி, பிரதேச அடிப்படையிலான பாகுபாட்டையும் ஒடுக்குமுறையையும் எதிர்ப்போம்; தலித், சிறுபான்மையினர், பழங்குடியினர் உரிமைகளைப் பாதுகாப்போம். தீண்டாமை, வரதட்சணை, குழந்தைத் திருமணம், ஊழல் போன்ற தீமைகளுக்கு எதிராகப் பிரச்சாரம் செய்வோம்.": "Against discrimination and oppression based on race, gender, caste, religion, language or region; protecting the rights of Dalits, minorities and tribal people, and campaigning against untouchability, dowry, child marriage and corruption.",
+    "பெண்கள் சமத்துவம்": "Equality for Women",
+    "பெண்களுக்கு எதிரான சமூக அசமத்துவத்தையும் பாகுபாட்டையும் அகற்றப் போராடுவோம்.": "We fight to remove social inequality and discrimination against women.",
+    "இறையாண்மையும் சோசலிசமும்": "Sovereignty and Socialism",
+    "ஏகாதிபத்திய உலகமயமாக்கலில் இருந்து இந்தியாவின் இறையாண்மையைப் பாதுகாப்போம்; காலனியாதிக்கத்தை ஒழித்து, ஜனநாயகமும் சோசலிச சமூக அமைப்பும் உருவாகப் பங்கேற்போம். சோசலிசமே எதிர்காலம்.": "Defending India's sovereignty from imperialist globalisation, ending colonialism, and taking part in building democracy and a socialist society. Socialism is the future.",
+    "கல்வி, கலாச்சாரம், விளையாட்டு": "Education, Culture and Sports",
+    "பிற்போக்கான கலாச்சாரத்திற்கு எதிராக முன்னேறிய, ஜனநாயக, முற்போக்கான விழுமியங்களை வளர்ப்போம்; கிளப்புகள், உடற்பயிற்சிக் கூடங்கள், நூலகங்கள், விவாதங்கள், கருத்தரங்குகள் மூலம் இளைஞர்களை ஒன்றிணைப்போம்.": "Promoting advanced, democratic and progressive values against reactionary culture, and uniting youth through clubs, gymnasiums, libraries, debates and seminars.",
+    "சமூக சேவையும் சுற்றுச்சூழலும்": "Social Service and Environment",
+    "இயற்கைப் பேரிடர், பெருவிபத்து, தொற்றுநோய் காலங்களில் நிவாரணம் மற்றும் மறுவாழ்வுப் பணிகளில் தலைமையேற்போம்; சுற்றுச்சூழலையும் சூழலியல் சமநிலையையும் பாதுகாப்போம்.": "Leading relief and rehabilitation work during natural disasters, major accidents and epidemics, and protecting the environment and ecological balance."
   };
   var lang = store.get("dyfi-lang") === "en" ? "en" : "ta";
   function applyLang(next) {
@@ -133,7 +153,7 @@
     if (!bar || document.getElementById("langToggle")) return;
     var tools = document.createElement("span");
     tools.className = "header-tools";
-    tools.innerHTML = '<a class="tool-btn" href="search.html" aria-label="தேடுக / Search">🔍 <span data-i18n>தேடுக</span></a>'
+    tools.innerHTML = '<a class="tool-btn search-btn" href="search.html" aria-label="தேடுக / Search"><svg class="search-ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg><span data-i18n>தேடுக</span></a>'
       + '<button type="button" class="tool-btn" id="langToggle" aria-pressed="false">English</button>';
     var menuBtn = document.getElementById("menuBtn");
     if (menuBtn) bar.insertBefore(tools, menuBtn); else bar.appendChild(tools);
