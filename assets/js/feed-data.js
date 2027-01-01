@@ -1649,6 +1649,136 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வருசநாடு மக்களை வெளியேற்ற ராணுவம் வருமெனில்! வருசநாடு மக்களைப் பாதுகாக்க வாலிபர் சங்கம் வரும்! — மாநிலச் செயலாளர் எஸ்.கார்த்திக் சிறப்புரை (காணொளி)",
+  "date": "31 ஆகஸ்ட் 2026",
+  "iso": "2026-08-31",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/1391152862408696/",
+  "page": "videos.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மண்ணை மீட்க..! மக்களை காக்க DYFI நடைபயணம் — வருசநாடு, மேகமலை பகுதியை உச்சநீதிமன்றம் நேரடி ஆய்வு செய்யவேண்டும்!",
+  "date": "31 ஆகஸ்ட் 2026",
+  "iso": "2026-08-31",
+  "img": "assets/images/activities/campaigns/2026-08-31-varusanadu-megamalai-supreme-court-inspection-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Vx29mYMVZFPdaLond2Gv92WM2sFyhzuJn9qYkVLAkLqdpcuLHWEEwVNN8RP344rwl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வருசநாடு–மேகமலை மக்களை பாதுகாக்க வாலிபர் சங்கம் நடத்திய இரண்டு நாள் நடைபயணத்தின் நிறைவு பொதுக்கூட்டம்",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/activities/campaigns/2026-08-30-varusanadu-megamalai-walkathon-concluding-meeting-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Mo93KXp6Sz74W2netNrNtzrYwrbC6mqJ4zwCdm9xoUhEibSX2HrqYuqpeTZ8uHsxl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "தேனி மாவட்டம் மேகமலை–வருசநாடு — DYFI மக்களை காக்க மண்ணை மீட்க நடைப்பயணம் (காணொளி)",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/2388487431679728/",
+  "page": "videos.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "“அரசு மக்கள் பக்கம் நிற்கும்” — இது வெறும் வசனம் மட்டும்தானா? வருசநாடும் மேகமலையும் எங்களுடையது!",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/activities/campaigns/2026-08-30-varusanadu-megamalai-ours-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0afhaCxSWNhKvm3u6BNa8yaAXEtQfMQXzAii4FNHsniEtUzGMS1zcaEfBwnnw15Jal/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வருசநாடு, மேகமலை மக்களின் வாழ்வுரிமையைப் பாதுகாக்க வாலிப்பாறை முதல் கடமலைக்குண்டு வரை DYFI 2-வது நடைபயணம்!",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/activities/campaigns/2026-08-30-valipparai-kadamalaikundu-second-walkathon-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid022pJSee5rUugAL6ZpVTXYG5E7xUKu9SgVnQSXi2qbWCL3dZivdr2H2EbDUXd2dc72l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "தேனி மாவட்டம் மேகமலை–வருசநாடு — DYFI மக்களை காக்க மண்ணை மீட்க இரண்டாம் நாள் நடைப்பயணம்",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/activities/campaigns/2026-08-30-megamalai-varusanadu-second-day-walkathon-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid026QtjojdPfgKw3FuWcfPrczt14So149vXyxEWv6cCaqHzFhumFoivp3F2ktzrWpvBl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "இரண்டாம் நாள் நடைபயணம் — மக்களின் குரல் (காணொளி)",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/1629417535281942/",
+  "page": "videos.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "98 மலை கிராம மக்களை வெளியேற்றுவதை கண்டித்து வாலிப்பாறை முதல் கடமலைக்குண்டு வரை DYFI நடைப்பயணம் (காணொளி)",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/2406137729911467/",
+  "page": "videos.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "தேனி மாவட்டம் மேகமலை–வருசநாடு — DYFI மக்களை காக்க மண்ணை மீட்க நடைப்பயணம்",
+  "date": "30 ஆகஸ்ட் 2026",
+  "iso": "2026-08-30",
+  "img": "assets/images/activities/campaigns/2026-08-30-megamalai-varusanadu-walkathon-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02yXHtex9sLDsq5hY9RDSAXS5TGVCXU8T2YZeRzL4aqqR2KRqnVvVQZUcPJFkV4cxql/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "வருசநாடு மேகமலை மக்களை காக்க மண்ணை மீட்க நடைபயணம் உற்சாகத்துடன் துவங்கி நடைபெறுகிறது",
+  "date": "29 ஆகஸ்ட் 2026",
+  "iso": "2026-08-29",
+  "img": "assets/images/activities/campaigns/2026-08-29-varusanadu-megamalai-walkathon-begins-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid026PFj4hJmk1dB1DbSJwkGhnXZXdsoELaeLfyhESCpaoE7faYwUHA3qSKRjUub4B1gl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மக்களைக் காக்க, மண்ணை மீட்டெடுக்க வருசநாடு மேகமலை மக்களின் வாழ்வுரிமைக்காக DYFI நடத்தும் நடைபயணத்தில் அனைவரும் பங்கேற்போம்! (காணொளி, 13:12)",
+  "date": "28 ஆகஸ்ட் 2026",
+  "iso": "2026-08-28",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/2177659769463034/",
+  "page": "videos.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மக்களைக் காக்க, மண்ணை மீட்டெடுக்க வருசநாடு மேகமலை மக்களின் வாழ்வுரிமைக்காக DYFI நடத்தும் நடைபயணத்தில் அனைவரும் பங்கேற்போம்! (காணொளி, 12:49)",
+  "date": "28 ஆகஸ்ட் 2026",
+  "iso": "2026-08-28",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/4616516495237617/",
+  "page": "videos.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிக்கைச் செய்தி — நாட்டின் 8.7 கோடி இளைஞர்கள் கல்வி, வேலை, தொழிற்பயிற்சியின்றி முடக்கம்",
