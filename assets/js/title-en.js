@@ -1,5 +1,17 @@
 /* English translations of DYFI_FEED post titles (manual translation). */
 window.DYFI_TITLE_EN = {
+ "எத்தனை தடைகள் வந்தாலும் சென்னையின் ஜந்தர் மந்தர் 2.0 நடந்தே தீரும்! போராட்டத்தில் சமரசம் கிடையாது! (காணொளி)": "However Many Obstacles Come, Chennai Jantar Mantar 2.0 Will Happen! No Compromise in Protest! (Video)",
+ "இன்றைய பத்திரிக்கையாளர் சந்திப்பு — சென்னை ஜந்தர் மந்தர் 2.0 (காணொளி)": "Today’s Press Meet — Chennai Jantar Mantar 2.0 (Video)",
+ "பாசிஸ்ட்களை விரட்டி! ஜனநாயகத்தை காக்க!! போராடுவோம் வீதிக்கு வா தோழா — சென்னை ஜந்தர்மந்தர் 2.0": "Drive Out the Fascists! Protect Democracy!! Let Us Protest, Come to the Street Comrade — Chennai Jantar Mantar 2.0",
+ "சென்னையின் ஜந்தர்மந்தர் 2.0 போராட்ட அப்டேட் — பத்திரிகையாளர் சந்திப்பு, சென்னை பத்திரிக்கையாளர் மன்றம், சேபாக்கம்": "Chennai Jantar Mantar 2.0 Protest Update — Press Meet at Chennai Press Club, Chepauk",
+ "சென்னையின் ஜந்தர் மந்தர் 2.0 — போராடலாம் வாங்க, ஞானேஷ் நீ காலி ப்ரோ": "Chennai Jantar Mantar 2.0 — Come, Let Us Protest; Gyanesh, You Are Done Bro",
+ "தலைமை தேர்தல் ஆணையர் ஞானேஷ்குமார் பதவி விலக வற்புறுத்தி தக்கலை வட்டாட்சியர் அலுவலகம் முன்பு DYFI–SFI ஆர்ப்பாட்டம்": "DYFI–SFI Demonstration Before Thuckalay Tahsildar Office Demanding Chief Election Commissioner Gyanesh Kumar’s Resignation",
+ "SIR ரத்து செய்ய வலியுறுத்தி, ஞானேஷ் குமார் பதவி விலக கோரி ராணிப்பேட்டை மாவட்டத்தில் போராட்டம்": "Protest in Ranipet District Demanding Revocation of SIR and Gyanesh Kumar’s Resignation",
+ "அக்டோபர் 11 தமிழ்நாட்டிற்கு வரும் மோடியை எதிர்த்து தமிழ்நாடு முழுவதும் கருப்பு கொடி போராட்டம் — DYFI–SFI": "Black Flag Protest Across Tamil Nadu Against Modi’s 11 October Visit — DYFI–SFI",
+ "டெல்லி போராட்டத்தில் நடத்தப்பட்ட ஒடுக்குமுறைகளைக் கண்டித்து இடதுசாரி கட்சிகள் நடத்தும் போராட்டத்தில் வாலிபர் சங்கத் தோழர்கள் பங்கேற்கவும்": "DYFI Comrades, Join the Left Parties’ Protest Condemning the Repression at the Delhi Protest",
+ "டெல்லி போராட்டத்தில் DYFI அகில இந்திய தலைவர் A.A.ரஹீம் எம்.பி, பொதுச் செயலாளர் ஹிமக்னராஜ் கைது — வன்மையாக கண்டிக்கிறோம்!": "DYFI All-India President A.A. Rahim MP and General Secretary Himagnaraj Arrested at Delhi Protest — We Strongly Condemn!",
+ "உலக புரட்சியாளர் தோழர் சே குவாரா நினைவு தினம் — மண்டியிட்டு வாழ்வதை விட நிமிர்ந்து நின்று சாவதே மேல்": "World Revolutionary Comrade Che Guevara Memorial Day — Better to Die Standing Than Live on Your Knees",
+ "செவிலியர்கள் கைது – தமிழக காவல்துறையின் நடவடிக்கைக்கு DYFI கண்டனம்!": "Nurses Arrested – DYFI Condemns Tamil Nadu Police Action!",
  "பத்திரிக்கைச் செய்தி — காவல்துறை முதல் மின்வாரியம் வரை… அனைத்து அரசுப் பணித் தேர்வுகளிலும் வயது உச்சவரம்பை உயர்த்திடுக!": "Press Release — From the Police Department to the Electricity Board: Raise the Age Limit in All Government Job Examinations!",
  "தென்னிந்தியத் தேர்வர்களுக்கு அநீதி? KVS / NVS தேர்வு மையங்களைச் சென்னையில் அமைக்கக் கோரி ஒன்றிய அமைச்சருக்கு சு.வெங்கடேசன் எம்பி கடிதம்!": "Injustice to South Indian Candidates? MP Su. Venkatesan Writes to the Union Minister Demanding KVS / NVS Exam Centres in Chennai!",
  "சென்னையின் ஜந்தர் மந்தர் 2.0 போராட்டக் களத்தில் (காணொளி)": "At the Chennai Jantar Mantar 2.0 Protest Ground (Video)",

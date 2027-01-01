@@ -1069,6 +1069,66 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "எத்தனை தடைகள் வந்தாலும் சென்னையின் ஜந்தர் மந்தர் 2.0 நடந்தே தீரும்! போராட்டத்தில் சமரசம் கிடையாது! (காணொளி)",
+  "date": "20 அக்டோபர் 2026",
+  "iso": "2026-10-20",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/1428074446122692/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "இன்றைய பத்திரிக்கையாளர் சந்திப்பு — சென்னை ஜந்தர் மந்தர் 2.0 (காணொளி)",
+  "date": "20 அக்டோபர் 2026",
+  "iso": "2026-10-20",
+  "img": "assets/images/emblem.png",
+  "fb": "https://facebook.com/reel/1455618309862799/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "பாசிஸ்ட்களை விரட்டி! ஜனநாயகத்தை காக்க!! போராடுவோம் வீதிக்கு வா தோழா — சென்னை ஜந்தர்மந்தர் 2.0",
+  "date": "20 அக்டோபர் 2026",
+  "iso": "2026-10-20",
+  "img": "assets/images/activities/protests/2026-10-20-drive-out-fascists-protect-democracy-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02zjx7L5U3z65sgDe6yr5QJs4ptvcP5YjvMuEJ3avPM2xYmob6whsbwwd1xkFbDQnBl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னையின் ஜந்தர்மந்தர் 2.0 போராட்ட அப்டேட் — பத்திரிகையாளர் சந்திப்பு, சென்னை பத்திரிக்கையாளர் மன்றம், சேபாக்கம்",
+  "date": "20 அக்டோபர் 2026",
+  "iso": "2026-10-20",
+  "img": "assets/images/activities/protests/2026-10-20-jantar-mantar-press-club-meet-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02K6K9cW1jJojvaRbRKbTJqvUagoipRaZqiuitmahSRyuBrMSdjjiP3HCBSE9J4Y6wl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னையின் ஜந்தர் மந்தர் 2.0 — போராடலாம் வாங்க, ஞானேஷ் நீ காலி ப்ரோ",
+  "date": "19 அக்டோபர் 2026",
+  "iso": "2026-10-19",
+  "img": "assets/images/activities/protests/2026-10-19-jantar-mantar-come-protest-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0vJyq4RUWxvZ7n2FoXPqkFV9mZqqUK8QSUi562NDbPRFNT6Af4hESAbHj1xVCKRRHl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகைச் செய்தி — சென்னையின் ஜந்தர் மந்தர் 2.0! ஜனநாயகம் காக்க 24 மணி நேரப் போராட்டம்!",
@@ -1092,6 +1152,18 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "தலைமை தேர்தல் ஆணையர் ஞானேஷ்குமார் பதவி விலக வற்புறுத்தி தக்கலை வட்டாட்சியர் அலுவலகம் முன்பு DYFI–SFI ஆர்ப்பாட்டம்",
+  "date": "17 அக்டோபர் 2026",
+  "iso": "2026-10-17",
+  "img": "assets/images/activities/protests/2026-10-17-thuckalay-gyanesh-kumar-resign-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0aYwci85yT2LQ9BGZwSwhyDXiypPCtTjTCm2JTuDzMxSr3AHMxuo2xSHGfTa9gD9l/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "சென்னை — SIR வாக்கு திருட்டு: தலைமை தேர்தல் ஆணையர் ஞானேஷ் குமார் பதவி விலகக் கோரி, டெல்லியில் போராடிய மாணவர்-இளைஞர்கள் கைது/தாக்குதலைக் கண்டித்து கண்டன ஆர்ப்பாட்டம் (மாநில நிர்வாகிகள் கைது)",
   "date": "16 அக்டோபர் 2026",
   "iso": "2026-10-16",
@@ -1100,6 +1172,64 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "national",
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "SIR ரத்து செய்ய வலியுறுத்தி, ஞானேஷ் குமார் பதவி விலக கோரி ராணிப்பேட்டை மாவட்டத்தில் போராட்டம்",
+  "date": "16 அக்டோபர் 2026",
+  "iso": "2026-10-16",
+  "img": "assets/images/activities/protests/2026-10-16-ranipet-sir-revoke-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02iM4MFSzNg2EthGe1Lg652rcqVMoPWMgnFEbZmQ3gbXYw9FB4itAZByXCb6gaCZYwl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அக்டோபர் 11 தமிழ்நாட்டிற்கு வரும் மோடியை எதிர்த்து தமிழ்நாடு முழுவதும் கருப்பு கொடி போராட்டம் — DYFI–SFI",
+  "date": "10 அக்டோபர் 2026",
+  "iso": "2026-10-10",
+  "img": "assets/images/activities/protests/2026-10-10-modi-visit-black-flag-protest-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02KLHvcSct94azDi6cVWnQkBEwyFGW4KzuDTmG7i3Y8G2cdKS3wmarTVVcXPXHfmkBl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "டெல்லி போராட்டத்தில் நடத்தப்பட்ட ஒடுக்குமுறைகளைக் கண்டித்து இடதுசாரி கட்சிகள் நடத்தும் போராட்டத்தில் வாலிபர் சங்கத் தோழர்கள் பங்கேற்கவும்",
+  "date": "10 அக்டோபர் 2026",
+  "iso": "2026-10-10",
+  "img": "assets/images/activities/protests/2026-10-10-delhi-repression-left-protest-call-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02KupX8fKh9hBxz7gX9doWpKpx8PAkjNTGzEb8Yg6nRdhJDq6A2WgFM7CXT8LXVAPdl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "டெல்லி போராட்டத்தில் DYFI அகில இந்திய தலைவர் A.A.ரஹீம் எம்.பி, பொதுச் செயலாளர் ஹிமக்னராஜ் கைது — வன்மையாக கண்டிக்கிறோம்!",
+  "date": "10 அக்டோபர் 2026",
+  "iso": "2026-10-10",
+  "img": "assets/images/activities/protests/2026-10-10-rahim-himagnaraj-arrest-condemnation-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0UdMXc2tc1BK6WY6weHDqMNyLCZAVfBzzaeSS7mdbdtRRPAQAFVc9zZAZssgKz4yJl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "உலக புரட்சியாளர் தோழர் சே குவாரா நினைவு தினம் — மண்டியிட்டு வாழ்வதை விட நிமிர்ந்து நின்று சாவதே மேல்",
+  "date": "9 அக்டோபர் 2026",
+  "iso": "2026-10-09",
+  "img": "assets/images/activities/memorial/2026-10-09-che-guevara-memorial-day-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid01SaXEgPSN286HRNVZ5NZzbfLSQekdqGjkmFJy1svnkNSeRTS3yjkz3wGiiMz1jmNl/",
+  "page": "activities.html"
  },
  {
   "cat": "press",
@@ -1123,6 +1253,17 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "national",
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிக்கை செய்தி",
+  "title": "செவிலியர்கள் கைது – தமிழக காவல்துறையின் நடவடிக்கைக்கு DYFI கண்டனம்!",
+  "date": "6 அக்டோபர் 2026",
+  "iso": "2026-10-06",
+  "img": "assets/images/press/2026-10-06-nurses-arrest-dyfi-condemnation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02fH3bqs8dbCDmzHXdPhnVooxtABGCeQQewEBd5qyT2QXZyxjD9gQCby2EkiPr14x2l/",
+  "page": "press.html",
+  "body": "செவிலியர்கள் கைது – தமிழக காவல்துறையின் நடவடிக்கைக்கு DYFI கண்டனம்!\nசெவிலியர்களின் நியாயமான கோரிக்கைகளை வலியுறுத்தி, காவல்துறையிடம் முறையான எழுத்துப்பூர்வமான அனுமதி பெற்று, சுமார் 4,000 செவிலியர்கள் சென்னை எழும்பூரில் அமைதியான முறையில் உண்ணாவிரதப் போராட்டத்தில் ஈடுபட்டனர்.\nபோராட்டத்தின்போது பல்வேறு செவிலியர்கள் மயக்கமடைந்த நிலையிலும், தங்களது நியாயமான கோரிக்கைகளை வலியுறுத்தி போராட்டத்தைத் தொடர்ந்து நடத்தினர்.\nஇந்நிலையில், மாலை 7 மணிக்கு பேச்சுவார்த்தைக்கு அழைக்கப்பட்டதன் பேரில், செவிலியர் பிரதிநிதிகள் பேச்சுவார்த்தைக்காக உள்ளே சென்றபோது, தமிழக காவல்துறை அவர்களை வலுக்கட்டாயமாக கைது செய்திருப்பது வன்மையாகக் கண்டிக்கத்தக்கது.\nஆட்சிக்கு வருவதற்கு முன்பு செவிலியர்களுக்கு அளித்த வாக்குறுதிகளை நிறைவேற்றக் கோரி, ஜனநாயக வழியில் அமைதியாகப் போராடிய செவிலியர்கள் மீது தமிழக காவல்துறை அடக்குமுறையை கையாள்வது எந்த வகையிலும் ஏற்றுக்கொள்ள முடியாது.\nசெவிலியர்களின் நியாயமான போராட்டத்திற்கு இந்திய ஜனநாயக வாலிபர் சங்கம் (DYFI) தமிழ்நாடு முழுவதும் தனது ஆதரவைத் தெரிவித்துக் கொள்கிறது. போராடிய செவிலியர்களை வலுக்கட்டாயமாக கைது செய்த தமிழக காவல்துறையின் நடவடிக்கையை வன்மையாகக் கண்டிக்கிறோம்.\nதமிழக அரசு உடனடியாக தலையிட்டு, செவிலியர்களின் நான்கு முக்கிய கோரிக்கைகளையும் நிறைவேற்ற வேண்டும். கைது செய்யப்பட்டுள்ள அனைத்து செவிலியர்களையும் உடனடியாக விடுதலை செய்ய வேண்டும்.\nசெவிலியர்களுக்கு அளித்த வாக்குறுதிகளை நிறைவேற்றுவதுடன், அவர்களின் நியாயமான கோரிக்கைகளுக்கு உடனடியாக தீர்வு காண வேண்டும்.\nகோரிக்கைகள் நிறைவேற்றப்படாவிட்டால், தமிழ்நாடு முழுவதும் DYFI சார்பில் செவிலியர்களின் போராட்டத்திற்கு ஆதரவாக போராட்டங்களை முன்னெடுப்போம்.\n#DYFITamilNadu #NursesProtest #NursesRights #ReleaseNurses #StandWithNurses"
  },
  {
   "cat": "press",
