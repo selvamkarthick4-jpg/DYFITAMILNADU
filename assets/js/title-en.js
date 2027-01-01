@@ -1,5 +1,17 @@
 /* English translations of DYFI_FEED post titles (manual translation). */
 window.DYFI_TITLE_EN = {
+ "தோழர் பகத் சிங் பிறந்த தினம் – செப்டம்பர் 28!": "Comrade Bhagat Singh’s Birthday – 28 September!",
+ "மயிலாடுதுறையில் புதிய எண்ணெய் கிணறுகளுக்கு அனுமதி கூடாது! தமிழக அரசு தனது அதிகாரத்தைப் பயன்படுத்தி திட்டத்தைத் தடுக்க வேண்டும் – DYFI": "No Permission for New Oil Wells in Mayiladuthurai! Tamil Nadu Government Must Use Its Powers to Stop the Project – DYFI",
+ "மலேசியாவில் ஆராய்ச்சி மேற்கொள்ளும் மாணவர் பாரதிதாசனின் கல்வி நிதி பிரச்சினைக்கு உடனடி தீர்வு காண வேண்டும்!": "Immediate Solution Needed for Student Bharathidasan’s Education Fund Problem in Malaysia!",
+ "₹2,000-க்கு மேற்பட்ட UPI பரிவர்த்தனைகளுக்கு MDR கட்டணம்: சிறு வணிகர்களையும் பொதுமக்களையும் பாதிக்கும் நடைமுறையை மறுபரிசீலனை செய்க! – DYFI": "MDR Charge on UPI Transactions Above ₹2,000: Reconsider the Practice Affecting Small Traders and the Public! – DYFI",
+ "சாதி ஆணவப் படுகொலை செய்யப்பட்ட மயிலாடுதுறை ஒன்றிய துணைத் தலைவர் தோழர் வைரமுத்து முதலாம் ஆண்டு நினைவு தின படத்திறப்பு நிகழ்ச்சி": "First-Year Memorial Photo Unveiling of Comrade Vairamuthu, Mayiladuthurai Union Vice-President Killed in Caste Honour Murder",
+ "தோழர் வைரமுத்து முதலாம் ஆண்டு நினைவு தினம் — உறுதிமொழி ஏற்பு, இரத்ததான முகாம்கள், படத்திறப்பு நிகழ்ச்சி": "Comrade Vairamuthu First-Year Memorial Day — Pledge, Blood Donation Camps, Photo Unveiling",
+ "ஆணவப் படுகொலை முயற்சியில் பாதிக்கப்பட்ட ஆகாஷ் குடும்பத்திற்கு உரிய பாதுகாப்பும் நிவாரணமும் வழங்க வேண்டும்! ஆணவப் படுகொலைகளைத் தடுக்க தனிச்சட்டம் அவசியம்!": "Proper Protection and Relief Must Be Given to Akash’s Family, Affected by Attempted Honour Murder! A Separate Law Is Essential to Prevent Honour Murders!",
+ "பண்டிகை காலத்தை பயன்படுத்தி தனியார் பேருந்துகளின் கட்டணக் கொள்ளை: தமிழக அரசு உடனடியாக தடுத்து நிறுத்த வேண்டும்!": "Private Bus Fare Loot Using the Festival Season: Tamil Nadu Government Must Stop It Immediately!",
+ "கள்ளக்குறிச்சி சங்கராபுரம் அரசம்பட்டு கிராம ஆதிதிராவிடர் மக்களின் அடிப்படை வசதிகளை நிறைவேற்றக் கோரி வட்டார வளர்ச்சி அலுவலகம் முற்றுகை போராட்டம்": "Siege Protest at Block Development Office Demanding Basic Facilities for Adi Dravidar People of Arasampattu Village, Sankarapuram, Kallakurichi",
+ "தமிழறிஞர் சாலமன் பாப்பையா மறைவு அஞ்சலி": "Tribute on the Death of Tamil Scholar Solomon Pappaiah",
+ "மகாகவி பாரதியின் நினைவு தினம்!": "Mahakavi Bharathi’s Memorial Day!",
+ "SFI மாநிலத் தலைவர் தோழர் மிருதுளாவை குறிவைத்து நடைபெறும் மிரட்டல் மற்றும் இழிவுபடுத்தும் சமூக வலைதளப் பிரச்சாரத்திற்கு DYFI கடும் கண்டனம்!": "DYFI Strongly Condemns the Threatening and Degrading Social Media Campaign Targeting SFI State President Comrade Mridhula!",
  "எத்தனை தடைகள் வந்தாலும் சென்னையின் ஜந்தர் மந்தர் 2.0 நடந்தே தீரும்! போராட்டத்தில் சமரசம் கிடையாது! (காணொளி)": "However Many Obstacles Come, Chennai Jantar Mantar 2.0 Will Happen! No Compromise in Protest! (Video)",
  "இன்றைய பத்திரிக்கையாளர் சந்திப்பு — சென்னை ஜந்தர் மந்தர் 2.0 (காணொளி)": "Today’s Press Meet — Chennai Jantar Mantar 2.0 (Video)",
  "பாசிஸ்ட்களை விரட்டி! ஜனநாயகத்தை காக்க!! போராடுவோம் வீதிக்கு வா தோழா — சென்னை ஜந்தர்மந்தர் 2.0": "Drive Out the Fascists! Protect Democracy!! Let Us Protest, Come to the Street Comrade — Chennai Jantar Mantar 2.0",
