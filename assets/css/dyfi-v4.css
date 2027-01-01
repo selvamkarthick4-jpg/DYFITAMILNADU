@@ -954,3 +954,37 @@ iframe{border:0}
   .header-tools .search-btn span{display:none}
   nav.main{order:4}
 }
+
+/* Hero icons-first (2027-01-01): Bhagat + Che portraits at top, slogan slides removed */
+.hero-icons-first{min-height:auto}
+.hero-icons-first .hero-inner{padding-top:40px;padding-bottom:44px}
+.hero-icons-first .hero-panel{max-width:760px;text-align:center}
+.hero-icons-first .kicker{margin-bottom:20px}
+.hero-icons-top{display:flex;justify-content:center;gap:22px;margin:0 auto}
+.hero-icons-top .hero-icon{flex:1 1 0;max-width:300px;width:auto;min-width:0;padding:14px 14px 6px;border-radius:26px}
+.hero-icons-top .hero-icon img{width:100%;height:min(320px,38vw);object-fit:contain}
+.hero-icons-top .hero-icon figcaption{font-size:1.15rem;padding:8px 4px 6px}
+.hero-icons-first .org{font-size:clamp(1.25rem,3.4vw,1.9rem);line-height:1.45;margin:26px auto 0;max-width:34ch}
+.hero-icons-first .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+@media(max-width:760px){
+  .hero-icons-first .hero-inner{padding-top:26px;padding-bottom:30px}
+  .hero-icons-first .hero-panel{padding:22px 16px}
+  .hero-icons-top{gap:12px}
+  .hero-icons-top .hero-icon{padding:10px 8px 4px;border-radius:20px}
+  .hero-icons-top .hero-icon img{height:min(210px,52vw)}
+  .hero-icons-top .hero-icon figcaption{font-size:1rem}
+  .hero-icons-first .org{margin-top:20px}
+  .hero-icons-first .btns{margin-top:18px}
+}
+@media(max-width:380px){
+  .hero-icons-first .hero-panel{padding:18px 12px}
+  .hero-icons-top{gap:10px}
+  .hero-icons-top .hero-icon img{height:min(180px,50vw)}
+}
+
+/* Join/Learn buttons below objectives */
+.obj-btns{justify-content:center;margin-top:28px}
+.obj-btns .btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center}
+.obj-btns .btn.white{background:linear-gradient(145deg,#e80a30,#a30320);color:#fff;border:1px solid rgba(255,209,102,.65)}
+.obj-btns .btn.ghost{background:rgba(255,255,255,.75);color:var(--red-dark);border:1.5px solid var(--red)}
+@media(max-width:640px){.obj-btns .btn{flex:1 1 140px}}

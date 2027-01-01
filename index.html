@@ -21,7 +21,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="DYFI TN">
-<link rel="stylesheet" href="assets/css/dyfi-v4.css?v=118">
+<link rel="stylesheet" href="assets/css/dyfi-v4.css?v=120">
 <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
@@ -52,41 +52,16 @@
 </header>
 
 <main id="main">
-<section class="hero" id="top" aria-roledescription="carousel" aria-label="எங்கள் முழக்கம்">
+<section class="hero hero-icons-first" id="top" aria-label="DYFI TAMILNADU">
     <div class="hero-bg" aria-hidden="true"><img src="assets/images/p3.webp" alt="" width="1400" height="1050" loading="eager" fetchpriority="high"></div>
     <div class="hero-shade" aria-hidden="true"></div>
     <div class="wrap hero-inner"><div class="hero-panel">
       <p class="kicker reveal">DYFI TAMILNADU</p>
-      <div class="slides" id="slides">
-        <article class="slide active" aria-label="01 / 03">
-          <h1>அனைவருக்கும்<br>கல்வி.</h1>
-          <p class="lead">இந்தியாவில் இருக்கும் ஒவ்வொரு மாணவனும் கல்வியை இலவசமாக கற்க வேண்டும்.</p>
-        </article>
-        <article class="slide" aria-label="02 / 03" hidden>
-          <h1>அனைவருக்கும்<br>வேலை.</h1>
-          <p class="lead">இந்தியாவில் இருக்கும் ஒவ்வொரு இளைஞனும் காண வேலையை தரும் என்கின்ற நம்பிக்கையோடு அரசாங்கம் ஆனது ஒவ்வொரு இளைஞருக்கும் வேலை வாய்ப்பினை அமைத்து தர வேண்டும்</p>
-        </article>
-        <article class="slide" aria-label="03 / 03" hidden>
-          <h1>அனைவருக்கும்<br>சுகாதாரம்.</h1>
-          <p class="lead">இந்திய குடிமகன் ஒவ்வொருவருக்கும் இலவசமாக மருத்துவம் என்பது கிடைக்க வேண்டும்.</p>
-        </article>
-      </div>
-      <p class="org">இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு.</p>
-      <p class="hero-lead">அனைவருக்கும் கல்வி, அனைவருக்கும் வேலை, - இளைஞர்களின் இந்த உரிமைகளுக்காகக் களத்தில் நிற்கிறோம்.</p>
-      <div class="btns">
-        <a class="btn white" href="#join">DYFI-யில் இணைய</a>
-        <a class="btn ghost" href="about.html">மேலும் அறிய</a>
-      </div>
-      <div class="hero-icons">
+      <div class="hero-icons hero-icons-top">
         <figure class="hero-icon"><img src="assets/images/bhagat.png?v=59" alt="பகத் சிங்" width="1122" height="1402" loading="eager"><figcaption>பகத் சிங்</figcaption></figure>
         <figure class="hero-icon"><img src="assets/images/che.png?v=59" alt="சே குவேரா" width="1122" height="1402" loading="eager"><figcaption>சே குவேரா</figcaption></figure>
       </div>
-      <div class="hero-controls">
-        <span class="slide-count"><b id="slideNow">01</b> / 03</span>
-        <div class="progress" aria-hidden="true"><span id="slideProgress"></span></div>
-        <button class="arrow" id="slidePrev" aria-label="முந்தைய முழக்கம்">←</button>
-        <button class="arrow" id="slideNext" aria-label="அடுத்த முழக்கம்">→</button>
-      </div>
+      <h1 class="org">இந்திய ஜனநாயக வாலிபர் சங்கம் - தமிழ் மாநிலக் குழு.</h1>
     </div></div>
     <img class="hero-emblem" src="assets/images/emblem.png" alt="DYFI சின்னம்" width="150" height="150" loading="eager">
   </section>
@@ -105,6 +80,10 @@
       <article class="obj-card reveal"><span class="obj-num" aria-hidden="true">08</span><h3>சமூக சேவையும் சுற்றுச்சூழலும்</h3><p>இயற்கைப் பேரிடர், பெருவிபத்து, தொற்றுநோய் காலங்களில் நிவாரணம் மற்றும் மறுவாழ்வுப் பணிகளில் தலைமையேற்போம்; சுற்றுச்சூழலையும் சூழலியல் சமநிலையையும் பாதுகாப்போம்.</p></article>
     </div>
     <p class="obj-source reveal">DYFI திட்டம் மற்றும் அமைப்புச் சட்டத்திலிருந்து.</p>
+    <div class="btns obj-btns reveal">
+      <a class="btn white" href="#join">DYFI-யில் இணைய</a>
+      <a class="btn ghost" href="about.html">மேலும் அறிய</a>
+    </div>
   </div></section>
   <section class="numbers" aria-label="அமைப்பு விபரம்"><div class="wrap">
     <div class="stats-grid" id="statsGrid">
@@ -330,12 +309,12 @@
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script src="assets/js/firebase-config.js?v=65"></script>
-<script src="assets/js/feed-data.js?v=75"></script>
+<script src="assets/js/feed-data.js?v=76"></script>
 <script src="assets/js/dyfi-feed.js?v=116"></script>
 <script src="assets/js/dyfi-posts.js?v=65"></script>
 <script src="assets/js/dyfi-v4.js?v=65"></script>
-<script src="assets/js/title-en.js?v=108"></script>
-<script src="assets/js/dyfi-enhance.js?v=107"></script>
+<script src="assets/js/title-en.js?v=109"></script>
+<script src="assets/js/dyfi-enhance.js?v=108"></script>
 <script src="assets/js/pwa-install.js?v=65" defer></script>
 </body>
 </html>
