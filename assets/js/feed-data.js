@@ -5125,6 +5125,69 @@ window.DYFI_FEED=[
   "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அமெரிக்க ஏகாதிபத்தியத்தின் போர்வெறி — இஸ்ரேலுடன் சேர்ந்து ஈரான் மீது தாக்குதல்",
+  "date": "28 பிப்ரவரி 2026",
+  "iso": "2026-02-28",
+  "img": "assets/images/activities/protests/2026-02-28-us-israel-iran-attack-condemnation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0pJvoVkmt6Aqp2KSWuLQvH5ChnncKJkQSCuujR3Fds7dnaJYcSzHWZCW983fDPCwXl/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தோழர் ஆர். நல்லகண்ணு அவர்களுக்கு DYFI மாநிலக் குழு சார்பில் அஞ்சலி",
+  "date": "26 பிப்ரவரி 2026",
+  "iso": "2026-02-26",
+  "img": "assets/images/activities/memorial/2026-02-26-nallakannu-tribute-state-committee-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02CLuRe93U2qf2WfuhXSHxPpjCxkWUig421XZAvqfm6dbZ31aivcyJ2FFGvLziwX4xl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "செவ்வணக்கம் தோழர் ஆர். நல்லக்கண்ணு",
+  "date": "25 பிப்ரவரி 2026",
+  "iso": "2026-02-25",
+  "img": "assets/images/activities/memorial/2026-02-25-nallakannu-red-salute-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02qvX96DgaGis9bRr2M31sUS96kV1QWka4Er88r6sDYibpKM9278Lk3Tv298hS6JEsl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "கும்மிடிப்பூண்டியில் சாதி, மதம் கடந்த காதலைப் போற்றும் DYFI சிறப்பு கருத்தரங்கம்",
+  "date": "23 பிப்ரவரி 2026",
+  "iso": "2026-02-23",
+  "img": "assets/images/activities/culture/2026-02-23-gummidipoondi-love-seminar-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02m7GdFzprRrahh6L1N7etUJLY4RUUGqC7VqdJrgF8fXRZqFhkcngoBSUCr9gcHznHl/",
+  "page": "activities.html",
+  "body": "மனித குலத்தின் மகத்துவமே காதலும் உழைப்பும் தான் சாதி, மத, இன, மொழி கடந்து\nகாதலை போற்றுவோம்\nDYFI சிறப்பு கருத்தரங்கம்\n22-02-2026 அன்று  கும்மிடிப்பூண்டி பஜாரில் மாவட்ட துணை தலைவர் தோழர் வசந்த் பௌத்த அவர்கள் தலைமையில் நடைபெற்றது. மாவட்ட துணை செயலாளர் தோழர் S.சிவனேசன் அவர்கள் வரவேற்புரை ஆற்றினார். சிறப்பு அழைப்பாளர்களாக எழுத்தாளரும் மொழிபெயர்ப்பாளருமான தோழர் J.தீபலட்சுமி, பத்திரிக்கையாளர் தோழர் சே குவேரா, DYFI மாநில செயற்குழு உறுப்பினர் தோழர் G.அரவிந்தசாமி, ஆகியோர் பங்கேற்றனர். மாவட்ட செயலாளர் தோழர் V.விநாயகமூர்த்தி, சிறப்புரையாற்றினார். நிகழ்ச்சியில் சாதி மறுப்பு திருமணம் செய்த இணையர்களுக்கு நினைவு பரிசு வழங்கப்பட்டது. மேலும் ஆதலால் காதல் செய்வீர் என்ற தலைப்பில் நடத்தப்பட்ட கவிதை போட்டியில் முதல் பரிசு மணலி T.மதன்குமார், இரண்டாம் பரிசு திருநின்றவூர் V.K.எப்சிபா, மூன்றாம் பரிசு வன்னிபாக்கம் K.சதீஷ்குமார் ஆகியோர் வெற்றி பெற்றனர். கவிஞர் ச.சுரேஷ் அவர்கள் கவிதை போட்டிக்கு நடுவராக செயல்பட்டு மேடையில்  கவிதை வாசித்து சிறப்பித்தார். நூற்றுக்கும் மேற்பட்டோர் நிகழ்வில் பங்கேற்றனர். \n#DYFI #திருவள்ளூர் #DYFITamilNadu #velantinesday #dyfitn #love #trading #Gummidipoondi #Thiruvallur"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "பரங்கிப்பேட்டையில் வாச்சாத்தி ஆவணப்படத் திரையிடல் மற்றும் கலந்துரையாடல்",
+  "date": "23 பிப்ரவரி 2026",
+  "iso": "2026-02-23",
+  "img": "assets/images/activities/culture/2026-02-23-parangipettai-vachathi-documentary-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xs4x7FdrEv2WHZZsuFXN911CERJJ15avmKmg31jyQ8o113VWNtXjWn3CmoocknZ3l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மதுரை நவஜவான் பாரத் சபா நூற்றாண்டு விழாவில் ஆர். சச்சிதானந்தம், ஏ.ஏ. ரஹீம் உரை",
+  "date": "23 பிப்ரவரி 2026",
+  "iso": "2026-02-23",
+  "img": "assets/images/activities/movements/2026-02-23-madurai-navajavan-centenary-speeches-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02YPfXoBM2Dpv7d6vJNabafynKoCatcuwU8pjhUSu7yJ7u5cixiuAqxhHD6Z8Zrspml/",
+  "page": "activities.html"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "திருநெல்வேலி பாளையங்கோட்டை மாநகரக்குழு — மேலப்பாட்டம் கிராமம் இரத்ததான முகாம் (பூலித்தேவன், சிங்காரவேலர் நினைவு தினம்; 33 பேர் இரத்தம் கொடுத்தனர்)",
@@ -5135,6 +5198,112 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "மதுரையில் சிலம்பாட்டத்துடன் தொடங்கிய நவஜவான் பாரத் சபா நூற்றாண்டு விழா (காணொளி)",
+  "date": "22 பிப்ரவரி 2026",
+  "iso": "2026-02-22",
+  "img": "assets/images/activities/movements/2026-02-22-madurai-navajavan-centenary-silambam-video-01.webp",
+  "fb": "https://facebook.com/reel/1435914427907144/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு விழா — சிறப்புரை ஆர். சச்சிதானந்தன் MP",
+  "date": "20 பிப்ரவரி 2026",
+  "iso": "2026-02-20",
+  "img": "assets/images/activities/movements/2026-02-20-navajavan-centenary-sachithanantham-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid026Ejge85TAr9pNKhSpXzhDRPisHEbye9wCtkAMff5DDJEEAxGpy1Xay4kjvQTUCrJl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு விழா — சிறப்புரை ஏ.ஏ. ரஹீம் MP",
+  "date": "20 பிப்ரவரி 2026",
+  "iso": "2026-02-20",
+  "img": "assets/images/activities/movements/2026-02-20-navajavan-centenary-rahim-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Em8XAN864R5cAf1jsFPvyh66qjNQUVo6vZ4VHSJwVoCPLYHPZbAW4MErkE8brqiol/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு விழா அழைப்பு — பிப்ரவரி 22, மதுரை (காணொளி)",
+  "date": "19 பிப்ரவரி 2026",
+  "iso": "2026-02-19",
+  "img": "assets/images/activities/movements/2026-02-19-navajavan-centenary-call-video-01.webp",
+  "fb": "https://facebook.com/reel/1614084620016184/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு விழா — சிறப்புரை சு. வெங்கடேசன் MP",
+  "date": "19 பிப்ரவரி 2026",
+  "iso": "2026-02-19",
+  "img": "assets/images/activities/movements/2026-02-19-navajavan-centenary-venkatesan-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid033pWXeg6fi9UXjK2ykpWkVKNtaKDhHydw3M1b5AuZaWsjpG8DvX2mUTCjuDszXLHXl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மாற்றுத்திறனாளிகள் போராட்டத்தில் சென்னை காவல்துறை வன்முறைத் தாக்குதல் — DYFI வலியுறுத்தல்",
+  "date": "18 பிப்ரவரி 2026",
+  "iso": "2026-02-18",
+  "img": "assets/images/activities/protests/2026-02-18-chennai-disabled-protest-police-attack-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02FciGPcQsNrVJbEGwwQtEvbznMZzGbNG2pP8qBYz774Pk6rAbYL1d3swPcvd4cRfal/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "மதுரை மாநகரில் காதலர் தினத்தை முன்னிட்டு சாதி மறுப்பு குருதி கொடை விழா",
+  "date": "15 பிப்ரவரி 2026",
+  "iso": "2026-02-15",
+  "img": "assets/images/activities/service/2026-02-15-madurai-valentines-blood-donation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02CRGpPUsZ1E551nCp8HJ4JQkJoa8TKQz7rZcZctgBtbRcmTNW7Vf1W12Ru2UtecoFl/",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சாதி, மதம், இனம் மறுத்து காதலைப் போற்றுவோம் — காதலர் தின வாழ்த்துகள்",
+  "date": "14 பிப்ரவரி 2026",
+  "iso": "2026-02-14",
+  "img": "assets/images/activities/culture/2026-02-14-valentines-day-greeting-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02p3RGEX4czR3sGKs8bUnzZr7N5nVpx1RymFx3GLGKpsEX6eG96y4gvkndmNpa2vxtl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "திருவாரூர் முன்னாள் மாவட்டத் தலைவர் தோழர் ஜெய்கிஷ் படத்திறப்பு விழா",
+  "date": "13 பிப்ரவரி 2026",
+  "iso": "2026-02-13",
+  "img": "assets/images/activities/memorial/2026-02-13-thiruvarur-jaikish-portrait-unveiling-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0rYfnqHm39tgw2mcdV9o39vKdszqGhNgr1ZQpX2CnM41aBPvoJAxS7ZsQmpFFjf2Cl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "பிப்ரவரி 12 அகில இந்திய பொது வேலைநிறுத்தம் — வேலையின்மைக்கு எதிராக அணிதிரள்வோம்",
+  "date": "11 பிப்ரவரி 2026",
+  "iso": "2026-02-11",
+  "img": "assets/images/activities/protests/2026-02-11-feb12-general-strike-unemployment-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid05fyVGYZE67mKBRZrNAgryUT1tJkSKYzbXBwi4FrkPQuonmWH27fUWUz22bfBw46Nl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
  },
  {
   "cat": "protests",
@@ -5149,6 +5318,158 @@ window.DYFI_FEED=[
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு விழா — பிப்ரவரி 22, மதுரை மாநகர்",
+  "date": "9 பிப்ரவரி 2026",
+  "iso": "2026-02-09",
+  "img": "assets/images/activities/movements/2026-02-09-navajavan-centenary-announcement-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031oscpE3NDGTMRTAQ625HT5ESbxfiGekozn5BREdQbh7SPDdCPmUTzwG6Bj4KvDZYl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "டிஎன்பிஎஸ்சி அலட்சியத்தால் குரூப் 2, 2A முதன்மைத் தேர்வு ஒத்திவைப்பு — DYFI கடும் கண்டனம்",
+  "date": "8 பிப்ரவரி 2026",
+  "iso": "2026-02-08",
+  "img": "assets/images/press/2026-02-08-tnpsc-group2-exam-postponement-condemnation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02k5kUCJradWoaWyWHvBGpR49w7vmDXANmP4yrdEHgYxThmeoLST4DpNC4n4rBi73Wl/",
+  "page": "press.html",
+  "body": "டிஎன்பிஎஸ்சி அலட்சியத்தால் இன்று நடைபெறவிருந்த தேர்வு ஒத்திவைப்பு -  இந்திய ஜனநாயக வாலிபர் சங்கம் கடும் கண்டனம்\n\nதமிழ்நாட்டில் இன்று (பிப்ரவரி 08) நடைபெற இருந்த குரூப் 2,2A முதன்மைத் தேர்வுகள் ஒத்துவைக்கப்பட்டுள்ளது. பல்வேறு குளறுபடிகளால் இந்த குரூப் 2 தேர்வுகள் தள்ளிவைக்கப்பட்டுள்ளன. அதிகாரிகளின் அலட்சியத்தால் நடைபெற்ற குளறுபடிகளை கலையை செய்து  மாற்று தேதியை உடனடியாக அறிவித்திட இந்திய ஜனநாயக வாலிபர் சங்கம் தமிழ்நாடு மாநில குழு அறிவுறுத்துகிறது.\n\nகுரூப் 2, 2ஏ வில் காலியாக உள்ள 828 காலிப்பணியிடங்களுக்கான முதல் நிலை தேர்வு 2025 செப்டம்பர் மாதம் 28 ஆம் தேதி நடைபெற்றது. முதல் நிலை தேர்வில் குரூப் 2 வில் 1126 பேரூம், குரூப் 2 ஏ வில் 9457 பேரூம் முதன்மை தேர்வு எழுத தேர்ச்சி பெற்றனர்.\n\nதமிழ்நாடு முழுவதும் காலையில் 9,223 தேர்வர்களும் மாலையில் 9244 தேர்வர்களும் எழுத இருந்த இந்தத் தேர்வுகளுக்காக சென்னையில் 7 தேர்வு மையங்கள் அமைக்கப்பட்டிருந்தன. அவற்றில் 3221 பேர் தேர்வுகளை எழுத இருந்தனர்.  சென்னையில்  நூற்றுக்கணக்கான தேர்வர்களுக்கு சென்னை நந்தனம் அரசு கல்லூரி உள்ளிட்ட தேர்வு மையம் அமைக்கப்பட்டிருந்த நிலையில், அந்த மாணவர்களுக்கான தேர்வுக்கூட  நுழைவுச் சீட்டில் சென்னை அரும்பாக்கம் டி ஜி வைஷ்ணவா கல்லூரி என்று குறிப்பிடப்பட்டிருந்தது. தேர்வு மையங்கள் திறக்கப்பட்டு, தேர்வு  தொடங்குவதற்கு சில நிமிடங்கள் முன்பாகத் தான் இந்தக் குளறுபடி தெரியவந்தது. இதைக் கண்டித்து தேர்வர்கள் சாலை மறியல் போராட்டம் நடத்திய நிலையில், காவல்துறை போராட்டத்தை கலைப்பதற்காக கைகளை உயர்த்தி அவுதூராகவும் பேசியிருப்பது கண்டனத்திற்குரியது, பிறகு அவர்களை  நந்தனம் கல்லூரிக்கு  அழைத்துச் செல்ல மேற்கொள்ளப்பட்ட முயற்சிகள் தோல்வியடைந்த நிலையில் தான்  தேர்வுகள் ரத்து செய்யப்பட்டன.  \n\nசென்னையில் நடக்கவிருந்த தேர்வு மட்டுமின்றி தமிழ்நாடு முழுவதும் ரத்து செய்யப்பட்டு தேர்வுக்கான மாற்று தேதி பின்னர் அறிவிக்கப்படும் என டிஎன்பிஎஸ்சி தேர்வாணையம் தெரிவித்துள்ளது.  இதனால் மாணவர்கள் கடும் மன உளைச்சலுக்கும், தேவையற்ற அலைச்சலுக்கும் ஆளானார்கள். ஒன்றிய அரசு சார்பில் நடைபெறும் தேசிய தேர்வு முகமை தேர்வுகளில் ஏற்படும் சிக்கலை போல தமிழ்நாட்டின் டிஎன்பிஎஸ்சி நிர்வாகம் மாறிவிடுமோ என அச்சம் எழுகிறது. மாணவர்கள் கடும் பணி சுமையில் தேர்வுக்கு நிலவும் கடும் போட்டிக்கு மத்தியில் பல ஆண்டுகள் படித்து தேர்வு எழுத வந்த நிலையில் தமிழ்நாடு அரசு  தேர்வு வாரியம் அலட்சியத்தால் இன்று தமிழ்நாடு முழுவதும் நடைபெற இருந்த தேர்வு ரத்து செய்யப்பட்டிருக்கிறது \n\nஏற்கனவே தமிழ்நாட்டில் அதிக காலி பணியிடங்கள் இருக்கும் நிலையில் சிறிய அளவிலான பணியிடங்களுக்காக தேர்வு நடத்தி பணியிடங்கள் நிரப்பும் நிலையில் தேர்வு வாரியம் தொழில்நுட்பக் கோளாறு என ஒரே வார்த்தையில் கூறி அலட்சிய போக்கில் நடப்பது ஏற்புடையது கிடையாது. குளறுபடிக்கு காரணமான அதிகாரிகள் மீது விசாரித்து துறை நீதியாக நடவடிக்கை எடுக்க வேண்டும், மாணவர்களுக்கு உரிய முறையில் வழிகாட்டுதலோடு முறையான கால அவகாசத்தோடும் மாற்றுத் தேதியை அறிவித்து தேர்வை நடத்த தமிழ்நாடு தேர்வு வாரியத்தையும். தமிழ்நாடு அரசையும் இந்திய ஜனநாயக வாலிபர் சங்கம் தமிழ்நாடு மாநில குழு கேட்டுக் கொள்கிறது.\n\nசெல்வராஜ் \nமாநிலத் தலைவர் \n\nஎஸ்.கார்த்திக் \nமாநிலச் செயலாளர்\n\n #DYFITamilNadu #DYFI #dyfitamilnadu #newsupdates #trendings #DyfiTamilnadu #newsupdate #tnpsc"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "CHAMPION — 19 வயதுக்குட்பட்டோர் கிரிக்கெட் உலகக் கோப்பை வென்ற இந்திய அணிக்கு வாழ்த்துகள்",
+  "date": "7 பிப்ரவரி 2026",
+  "iso": "2026-02-07",
+  "img": "assets/images/activities/culture/2026-02-07-india-u19-cricket-world-cup-champions-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02SLSmGAUikBKYebNYyoXoufZ7E7YoPCno83jZgUGF1CGikYAn3bTdL2jopwv45jVSl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சிவகங்கை மாவட்ட நிர்வாகிகள் அனைவருக்கும் புரட்சிகர வாழ்த்துகள்",
+  "date": "7 பிப்ரவரி 2026",
+  "iso": "2026-02-07",
+  "img": "assets/images/activities/conferences/2026-02-07-sivagangai-district-office-bearers-greeting-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0oat7gVZYq6Uj4bQ4abAMiPePFkUKJGW3YLNnv4EB3q3jaivF1hvxrRbRWJW3NPa8l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சென்னை கன்னிமாரா நூலகத்தில் காரல் மார்க்ஸ் சிலை திறப்பு விழா அறிவிப்பு",
+  "date": "5 பிப்ரவரி 2026",
+  "iso": "2026-02-05",
+  "img": "assets/images/activities/culture/2026-02-05-karl-marx-statue-chennai-announcement-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0dAzEosn6PT4jsF9vbYQBMuoLrv1LFeQha7ULWaAi8h8yQByHjEWQmW75NnYEBUxl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வரலாற்றில் இன்று — 1948 பிப்ரவரி 4, RSS தடைசெய்யப்பட்ட தினம்",
+  "date": "4 பிப்ரவரி 2026",
+  "iso": "2026-02-04",
+  "img": "assets/images/activities/protests/2026-02-04-rss-ban-day-history-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0296BybAW1edq5TRBiHWeju2UvZyb5wnbjs5FnF3Ckhck3q2qM2sx1ug8ELFoNEtmQl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "பிப்ரவரி 6 மாமேதை காரல் மார்க்ஸ் சிலை திறப்பு விழா காணொளி (பகிரப்பட்ட பதிவு)",
+  "date": "3 பிப்ரவரி 2026",
+  "iso": "2026-02-03",
+  "img": "assets/images/activities/culture/2026-02-03-karl-marx-statue-inauguration-shared-video-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Wv3b9WXsozq6SuLFkXXCVqwJ6v8xvSiR4zzo2h4Z8Ewp4c262JinhaqQ8pARhz1Ml/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "பிப்ரவரி 12 அகில இந்திய பொது வேலைநிறுத்தத்தை வெற்றி பெறச் செய்வோம்",
+  "date": "3 பிப்ரவரி 2026",
+  "iso": "2026-02-03",
+  "img": "assets/images/activities/protests/2026-02-03-feb12-general-strike-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Bkipphp1T9MsSq1xqTszADKBDxiwK1hLYzHfy6SMC3bwzwZ7Hm9FF9CQ3uvcQFxwl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "நன்னிலம் பேரளம் அரசு ஆரம்ப சுகாதார நிலையத்தில் DYFI தூய்மைப் பணி",
+  "date": "3 பிப்ரவரி 2026",
+  "iso": "2026-02-03",
+  "img": "assets/images/activities/service/2026-02-03-nannilam-peralam-hospital-cleaning-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xKQ36UmD1h375TmWPjngSHNptxSXQQb3qL9FTYbwc2VbtqUWrSdBZ1ZBeuhQdEX1l/",
+  "page": "activities.html",
+  "sub": "cleaning",
+  "subLabel": "தூய்மைப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மதுரையில் காந்தி நினைவு தினம் நடத்த அனுமதி கேட்ட தோழர்கள் கைது — காவல்துறை அராஜகம்",
+  "date": "2 பிப்ரவரி 2026",
+  "iso": "2026-02-02",
+  "img": "assets/images/activities/protests/2026-02-02-madurai-gandhi-memorial-arrests-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0rrMxHMfdPYLEBhD6dfMqrThfWdTmiNpyESsJxELRvREBohjed1tyVDhTRYh2Aitcl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மேல்மருவத்தூரில் நிதி ஒதுக்கியும் தொடங்கப்படாத ரயில்வே மேம்பாலப் பணி — செங்கலுடன் ஆர்ப்பாட்டம் (காணொளி)",
+  "date": "2 பிப்ரவரி 2026",
+  "iso": "2026-02-02",
+  "img": "assets/images/activities/protests/2026-02-02-melmaruvathur-railway-bridge-protest-video-01.webp",
+  "fb": "https://facebook.com/reel/878207055075422/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI",
+  "body": "நிதி ஒதுக்கியும் துவங்கப்படாத ரயில்வே மேம்பால பணி \n கையில் செங்கலுடன் வாலிபர், மாணவர், மாதர் சங்கத்தினர் ஆர்ப்பாட்டம் \n\n மேல்மருவத்தூர், ஜன. 31-\n\n சோத்துப்பாக்கம் வந்தவாசி சாலையில் ரயில்வே மேம்பாலத்திற்கு நிதி ஒதுக்கியும் இன்றுவரை பணிகளை துவக்காத அரசு நிர்வாகங்களை கண்டித்து வாலிபர் மாணவர் மாதர் சங்கம் சார்பில் கையில் செங்கலுடன் நூதன முறையில் ஆர்ப்பாட்டத்தில் ஈடுபட்டனர் \nசெங்கல்பட்டு மாவட்டம், செங்கல்பட்டு ரயில்வே சந்திப்பு-மேல்மருவத்தூர் இடையிலான ரயில் பாதையில், மேல்மருவத்தூர் அடுத்த சோத்துபாக்கம் பகுதியில் செய்யூர்-வந்தவாசி செல்லும் சாலையின் ரயில்வே கேட் (எல்சி- 74) அமைந்துள்ளது. இந்நிலையில், தென்மாவட்டங்களில் இருந்து பல்வேறு சரக்குகள் மற்றும் காய்கறிகள் உள்ளிட்டவைகளை ஏற்றி வரும் கனரக வாகனங்கள், மதுராந்தகம் நகரப்பகுதிக்குள் பகல் நேரங்களில் அனுமதிக்கப்படுவதில்லை. அதேபோல், அருகில் உள்ள அச்சிறுப்பாக்கம் பேரூராட்சி பகுதிகளிலும் உள்ள முக்கிய சாலைகளிலும் பகல் நேரங்களில் கனரக வாகனங்கள் அனுமதிக்கப்படுவதில்லை. இதனால், சரக்குகள், மணல் மற்றும் காய்கறி உள்ளிட்ட பல்வேறு பொருட்களை ஏற்றி வரும் லாரிகள், சோத்துப்பாக்கம் பகுதியில் உள்ள மேற்கண்ட சாலை வழியாக ரயில்வே கேட்டை கடந்து செய்யூர், சித்தாமூர் வழியாக ஈசிஆர் சாலையை அடைந்து சென்னை உள்ளிட்ட பல்வேறு பகுதிகளுக்கு சென்று வருகின்றன.\n\nஇதனால், நாள்தோறும் ஆயிரக்கணக்கான கனரக வாகனங்கள் ரயில்வே கேட்டை கடந்து செல்லும் நிலை உள்ளது. அதேபோல், பள்ளி,கல்லூரி மற்றும் வேலைக்கு செல்லும் சுற்றுப்புற கிராம மக்கள் மற்றும் மருத்துவமனை உள்ளிட்ட அவசர தேவைகளுக்காக செல்லும் பொதுமக்களும் இந்த ரயில்வே கேட்டை கடந்து செல்ல வேண்டிய கட்டாயம் உள்ளது. இந்நிலையில்,  இந்த இருவழி ரயில் பாதையில் ரயில்கள் வருவதையொட்டி அடிக்கடி ரயில்வே கேட் மூடப்படுகிறது. இதனால் வாகன ஓட்டிகளும் பொதுமக்களும் நீண்ட நேரம் காத்திருக்கும் நிலை உள்ளது. இதனால், பொதுமக்கள் மற்றும் வாகன ஓட்டிகள் பல்வேறு இன்னல்களுக்கு ஆளாகி வருகின்றனர். அதனால், மேற்கண்ட ரயில்கேட் பகுதியில் உயர்மட்ட மேம்பாலம் அமைக்க வேண்டும் என பொதுமக்கள் மற்றும் வாகன ஓட்டிகள் நீண்ட காலமாக கோரிக்கை விடுத்து வருகின்றனர்.\n\nஇதனிடையே, கடந்த 2024ம் ஆண்டு உயர்மட்ட மேம்பாலம் அமைப்பதற்காக மண் பரிசோதனை உள்ளிட்ட பணிகள் நடைபெற்றன. ஆனால், அடுத்தக்கட்ட பணிகள் தொடங்கப்படாததால் பொதுமக்கள் ஏமாற்றமடைந்தனர். இந்நிலையில், சோத்துப்பாக்கம் ரயில்வே கேட் பகுதியில் உயர்மட்ட மேம்பாலம் அமைப்பதற்காக ரயில்வேதுறை சார்பில் ரூ.31.87 கோடி நிதி ஒதுக்கீடு செய்யப்பட்டது. மேலும், மேம்பால பணிகளை காணொளி காட்சி மூலம் பிரதமர் நரேந்திர மோடி தொடங்கிவைத்தார். ஆனால், கடந்த இரண்டு ஆண்டுகளுக்கு முன்பு தொடக்கவிழா மட்டுமே நடைபெற்றதே தவிர கட்டுமான பணிகள் ஏதும் தொடங்குவதற்கான பூர்வாங்க பணிகள் கூட இதுவரை நடைபெறாத நிலை உள்ளது, உயர்மட்ட மேம்பால பணிகளை விரைவாக தொடங்க வேண்டும் என இந்திய மாணவர் சங்கம் இந்திய ஜனநாயக வாலிபர் சங்கம் அனைத்திந்திய ஜனநாயக மாதர் சங்கம் சார்பில்  கையில் செங்கலுடன் ரயில்வே கேட் அருகில் நூதன போராட்டத்தில் ஈடுபட்டனர் தகவல் அறிந்து வந்த மேல்மருவத்தூர் காவல் ஆய்வாளர் உள்ளிட்ட காவலர்கள்  போராட்டத்தில் ஈடுபட்ட சங்கத்தினருடன்  வாக்குவாதத்தில் ஈடுபட்டனர்  மேலும் ரயில்வே கேட்ட அருகில் போராட்டம் நடத்தக்கூடாது என  போராட்டத்தில் ஈடுபட  வைத்திருந்த பேனரை பிடித்து இழுத்து  கடுமையான வார்த்தைகளால் பேசினார்  இதனால் அப்பகுதியில் பரபரப்பு ஏற்பட்டது  இதனைத் தொடர்ந்து ரயில்வே கேட் பகுதியில் இருந்து ஊர்வலமாக சென்ற  போராட்டத்தில் ஈடுபட்ட வாலிபர்கள் மாணவர்கள் பெண்கள் சோத்துப்பாக்கம் மேம்பாலம் அருகில் கண்டன ஆர்ப்பாட்டத்தில் ஈடுபட்டனர்\n\nவாக்குறுதி அளிக்கப்பட்டபடி மேம்பாலக் கட்டுமானப் பணிகளை உடனடியாகத் தொடங்க வேண்டும்.\nதினமும் ரயில்வே கேட் மூடுவதால் ஏற்படும் கடும் போக்குவரத்து நெரிசலுக்கு முற்றுப்புள்ளி வைக்க வேண்டும். பொதுமக்களின் கால, நேர விரயத்தையும், அவசர கால மருத்துவச் சிக்கல்களையும் போக்க வேண்டும்,\n உள்ளிட்ட கோரிக்கைகளை வலியுறுத்தி வாலிபர் சங்கத்தின் சித்தாமூர் ஒன்றிய செயலாளர் மு.பிரதாப் தலைமையில் நடைபெற்ற ஆர்ப்பாட்டத்தில்   கோரிக்கைகளை விலக்கி  வாலிபர் சங்கத்தின் மாவட்ட செயலாளர் இரா.சதீஷ், மாவட்ட துணைத் தலைவர் மு.தமிழ் பாரதி, ஒன்றிய தலைவர் முகுந்தன், இந்திய மாணவர் சங்கத்தின் மாவட்ட செயலாளர் ஆர்.தயாநிதி, ஒன்றிய அமைப்பாளர் கிருஷ்ணகுமார், அனைத்து இந்திய ஜனநாயகம் மாதர் சங்கத்தின் மாவட்ட பொருளாளர் வி. நவரத்தினம் வாலிபர் சங்கத்தின் முன்னாள் மாவட்ட செயலாளர் க.புருஷோத்தமன், முன்னாள்  மாவட்ட குழு உறுப்பினர் ஐயப்பன், ஓய்வு பெற்ற அரசு ஊழியர் சங்கத்தின் சங்கத்தின் நிர்வாகி கஜேந்திரன் உள்ளிட்ட பலர் பேசினர்  ஆர்ப்பாட்டத்தை நிறைவு செய்து  வாலிபர் சங்கத்தின் மாநில பொருளாளர் டி. சந்துரு பேசினார்."
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சூலூரில் பழனி செல்லும் முருக பக்தர்களுக்கு சுக்குக் காபி, தண்ணீர், பாதுகாப்பு உபகரணங்கள் வழங்கல்",
+  "date": "30 ஜனவரி 2026",
+  "iso": "2026-01-30",
+  "img": "assets/images/activities/service/2026-01-30-sulur-murugan-devotees-refreshments-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0DDFa22WqHNuTm2R45mYTmYthYmf6StCNGe7iAvk4o1Xw1jdtV4W5P7rjj8Tjz4mhl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "கேரளாவில் அரசு கல்லூரிகளில் கட்டணமில்லா பட்டப்படிப்பு அறிவிப்பை DYFI வரவேற்கிறது",
+  "date": "30 ஜனவரி 2026",
+  "iso": "2026-01-30",
+  "img": "assets/images/activities/movements/2026-01-30-kerala-free-degree-education-welcome-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid035x8pz6TYdDmzjRF3yVheGJyXpafjNxAJmN7Q8AD9M8ZNJiidMSrwZMbnBkPQnZRWl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மதவெறிக்கு எதிராக ஒன்றிணைவோம் — மகாத்மா காந்தி நினைவு நாள்",
+  "date": "30 ஜனவரி 2026",
+  "iso": "2026-01-30",
+  "img": "assets/images/activities/memorial/2026-01-30-gandhi-memorial-anti-communal-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0of2pECEz72kMeYLqsdFCQfHHVVM2XViFAzm4PsB5VTp6L3rr1ewxWrMEXxPquzXJl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி — முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாக பணிநியமன ஆணைகளை வழங்கிடு, பணியிடங்களின் எண்ணிக்கையை உயர்த்திடு",
@@ -5158,6 +5479,127 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0Wkyn4yyHEkq9sf6eYRQ5FGcjEGZ4jDtZbafAzULqeJ1GZgp5cov5pQ8RQSiNmSEvl",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி — முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாக பணிநியமன ஆணைகளை வழங்கிடு, பணியிடங்களின் எண்ணிக்கையை உயர்த்திடு\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாகப் பணி நியமன ஆணை வழங்கிடு",
+  "date": "29 ஜனவரி 2026",
+  "iso": "2026-01-29",
+  "img": "assets/images/press/2026-01-29-pg-teachers-appointment-press-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0WapmmqhYRAm1517dRp1KEb4XKQf4km9Ms2ip6vc5ErVosdN9gpdBQsHuUpZTkpJpl/",
+  "page": "press.html",
+  "body": "முதுநிலை ஆசிரியர் தகுதித் தேர்வில் வெற்றி பெற்றவர்களுக்கு உடனடியாக பணநியமன ஆணைகளை வழங்கிடு மற்றும் பணியிடங்களின் எண்ணிக்கையை உயர்த்திடு.\n\nதேதி : 29-01-2026\n\nபத்திரிகை செய்தி \n\nதமிழ்நாடு ஆசிரியர் தேர்வு வாரியம் முதுகலை ஆசிரியர், உடற்கல்வி இயக்குநர் நிலை 1, கணினி பயிற்றுநர் நிலை 1 உள்ளிட்ட 1996 முதுநிலை ஆசிரியர் பணியிடங்களை நிரப்ப கடந்த ஆண்டு ஜூலை மாதம் அறிவிப்பு வெயிட்டு, அக்டோபர் மாதம் 12ஆம் தேதி தேர்வு நடத்தியது. ஏறக்குறைய 2.30 லட்சத்துக்கும் மேற்பட்ட தேர்வர்கள் தேர்வு எழுதினர். நவம்பர் மாதம் 27 ஆம் தேதி தேர்வு முடிவுகள் வெளியீடப்பட்டது. \nஆனால் தேர்ச்சி அடைந்தவர்களுக்கு இன்றுவரை நேர்காணல் நடத்தி பணி நியமன ஆணைகள் வழங்கப்படவில்லை. மேலும் 1996 பணியிடங்கள் மட்டும்தான் நிரப்பப்படும் என்பது அரசு பள்ளிகளில் காலியாக உள்ள ஆசிரியர் பணியிடங்களுக்கும் மிகவும் குறைவான எண்ணிக்கையாகும்.\nஅரசு பள்ளிகளில் ஆயிரக்கணக்கான முதுநிலை ஆசிரியர் பணியிடங்கள் காலியாக உள்ளது மற்றும் கடந்த ஆண்டு ஆகஸ்ட் மாதம் 20 அரசு பள்ளிகளில் மேல்நிலை பள்ளிகளாக தரம் உயர்த்தப்பட்டது. அதற்கு கூடுதலாக 200 ஆசிரியர்கள் தேவைப்படுவார்கள். ஆசிரியர்கள் காலி பணியிடங்களால் மாணவர்கள் கல்வி பயில்வது பாதிக்கப்படுகிறது. அதுமட்டுமல்லாமல் 2026 ஆம் ஆண்டு தேர்வு அட்டவணையை ஆசிரியர் தேர்வு வாரியம் வெயிட்டுள்ளது. அதில் எத்தனை காலி பணியிடங்களுக்கு தேர்வு நடைபெறும் என்ற விபரம் இல்லை. கடந்த காலங்களில் தேர்வு அட்டவணையில் காலி பணியிடங்கள் எண்ணிக்கை உத்தேசமாக குறிப்பிடப்படும். ஆனால் இந்த ஆண்டு வெளியிட்ட தேர்வு அட்டவணையில் காலி பணியிடங்கள் எண்ணிக்கை இல்லை. காலி பணியிடங்கள் எண்ணிக்கை இடம்பெறும் போது மாணவர்கள் அதற்கு ஏற்ற முறையில் தயாராவார்கள். \nஆகையால் ஆசிரியர் தேர்வு வாரியம் உடனடியாக முதுநிலை ஆசிரியர் பணியிடங்களை உயர்த்தி அறிவித்திட வேண்டும். தேர்ச்சி அடைந்தவர்களுக்கு உடனடியாக பணி ஆணைகளை வழங்கிட வேண்டும். 2026 ஆம் ஆண்டு தேர்வு அட்டவணையில் காலி பணியிடங்கள் எண்ணிக்கையை அறிவித்திட வேண்டும்\nஇன்னும் சில நாட்களில் பள்ளி கல்விக்கான பொதுத் தேர்வுகள் துவங்க உள்ளது. முதுநிலை ஆசிரியர் காலிப்பணியிடம் என்பது ஏதோ காலிப்பணியிடம் சார்ந்தது மட்டுமல்ல ஒவ்வொரு மாணவரின் எதிர்கால வாழ்க்கை சார்ந்தது. எனவே பள்ளிகளுக்கான முதுநிலை ஆசிரியர்கள் பணியிடங்கள் அனைத்தையும் முழுமையாக நிரப்பிட வேண்டும். \nதேர்வு முடிவுகள் வெளிவந்து இரண்டு மாதமாகியும் பணி நியமன ஆணை வழங்காதது தேர்வு ஆணையத்தின் வெளிப்படைத்தன்மையை உறுதி செய்யாது. பல நல்ல திட்டங்களை செயல்படுத்தி வரும் பள்ளிக் கல்வித் துறை இந்த விசயங்களை கவனத்தில் கொள்ள வேண்டுமென என இந்திய ஜனநாயக வாலிபர் சங்கத்தின் தமிழ்நாடு மாநில குழு சார்பாக கேட்டுக்கொள்கிறோம். \n\n தோழமையுடன்\n\nசெல்வராஜ் \nமாநில தலைவர் \n\nஎஸ்.கார்த்திக்\nமாநில செயலாளர்\n\n#DYFITamilNadu #dyfitamilnadu #DYFI #newsupdates #TNGovt #tngovtjobs #trendingpostchallenge"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "அரசியலமைப்புச் சட்டத்தைப் பாதுகாப்போம் — குடியரசு தின வாழ்த்துகள்",
+  "date": "26 ஜனவரி 2026",
+  "iso": "2026-01-26",
+  "img": "assets/images/activities/culture/2026-01-26-republic-day-constitution-greeting-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02b6bktQuAHmYinqXEfk8Vgv3hPVEwQTejWSiHZ13d31iZ3u4PA4v65Uf961BtBnb9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "போராட்டத்தின் வழியே இந்தியா எழும் — நேதாஜி 129வது பிறந்தநாள்",
+  "date": "23 ஜனவரி 2026",
+  "iso": "2026-01-23",
+  "img": "assets/images/activities/memorial/2026-01-23-netaji-129th-birthday-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02B6iZ3QoYDbXybgKHmS4XjuUPYhJgGG6qz9Mmt6eVURmaMqGAtUHmRcpvs5TcBjZJl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சோழம்பேட்டையில் 31ஆம் ஆண்டு மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா பரிசளிப்பு",
+  "date": "21 ஜனவரி 2026",
+  "iso": "2026-01-21",
+  "img": "assets/images/activities/culture/2026-01-21-cholampettai-pongal-sports-prizes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02sd8umED4b3W8Pfp8SW9wydWYUMcgfpQXuTvd8zXgQ9ihv8C7JKkPf6pgrjvnvdPsl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "திருவிளையாட்டத்தில் 30ஆம் ஆண்டு மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா பரிசளிப்பு",
+  "date": "20 ஜனவரி 2026",
+  "iso": "2026-01-20",
+  "img": "assets/images/activities/culture/2026-01-20-thiruvilayattam-pongal-sports-prizes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0c7Twgsbr7Xkx2qp62DBYMr3VN8sABw4MHLWbCUtd2LYnGaLeUCMtzBPbKMiPQYrCl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "கோ. போன்னேரியில் மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா பரிசளிப்பு",
+  "date": "20 ஜனவரி 2026",
+  "iso": "2026-01-20",
+  "img": "assets/images/activities/culture/2026-01-20-koponneri-pongal-sports-prizes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02gk1d6mxPhjBnE5dU96Xm9DhhVXyXXkC6fuX8f33qHo1DqPEi7e548Q1YdEzkrr8Pl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "அ. புத்தூரில் மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா கலைநிகழ்ச்சி",
+  "date": "19 ஜனவரி 2026",
+  "iso": "2026-01-19",
+  "img": "assets/images/activities/culture/2026-01-19-aputhur-pongal-cultural-programme-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02LRrSqdWpHpiuU3YYoZrYDNfKiDuTxLpCehKtvoS72pj5GWLF822dHqNwmo4zc3bNl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சேத்தூரில் 29ஆம் ஆண்டு மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா கலைநிகழ்ச்சி",
+  "date": "19 ஜனவரி 2026",
+  "iso": "2026-01-19",
+  "img": "assets/images/activities/culture/2026-01-19-sethur-pongal-cultural-programme-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0ki3enxE9rt4bpu9em6KxyFoJJ4LKAedWdTEjTdG9Xr3MzhsWQbBM2QUxuXothvWl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "பெரம்பூரில் மக்கள் ஒற்றுமை பொங்கல் விளையாட்டு விழா பரிசளிப்பு",
+  "date": "19 ஜனவரி 2026",
+  "iso": "2026-01-19",
+  "img": "assets/images/activities/culture/2026-01-19-perambur-mayiladuthurai-pongal-prizes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02561VkHw9w9tUqK11HL39hwue8Lb2Quvaxi6DQwoKkShdDxvheUSQ6HAAXLEZjy8Bl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "திருவள்ளுவர் நகர் கிளையில் சமத்துவ பொங்கல் விளையாட்டுப் போட்டிகள்",
+  "date": "18 ஜனவரி 2026",
+  "iso": "2026-01-18",
+  "img": "assets/images/activities/culture/2026-01-18-thiruvalluvar-nagar-samathuva-pongal-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02td22eeDcd6PNy2rcGEEjDYvXbckjuvhhEyaqaSXvBfhpsSSiu5y1hjbM13Ydt358l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சங்கமங்களத்தில் மக்கள் ஒற்றுமை பொங்கல் விளையாட்டுப் போட்டிகள்",
+  "date": "18 ஜனவரி 2026",
+  "iso": "2026-01-18",
+  "img": "assets/images/activities/culture/2026-01-18-sangamangalam-pongal-sports-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0241Kg1xiX3qmrJzgUummP3v4XnG2FRJonQsNH4RUQcknpHYozoVb5zJstrqFnrJXJl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "வடசென்னை பெரம்பூரில் சமத்துவ பொங்கல் மற்றும் விளையாட்டுப் போட்டி",
+  "date": "18 ஜனவரி 2026",
+  "iso": "2026-01-18",
+  "img": "assets/images/activities/culture/2026-01-18-perambur-chennai-samathuva-pongal-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid033DtbJRr7R4tfnD78CmmkcJonvzd9Rs7DynqcHwffb3zryHCdAbj6ZwU6a7ouqiPXl/",
+  "page": "activities.html"
  },
  {
   "cat": "culture",
