@@ -11639,6 +11639,28 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னை மாநகர போக்குவரத்துக் கழகமே, பொதுப் போக்குவரத்தைத் தனியாரிடம் விற்காதே — மின்சாரப் பேருந்து தனியார் டெண்டர், அவுட்சோர்சிங் பணியமர்த்தலுக்கு எதிராக DYFI கண்டனப் போராட்டம்",
+  "date": "26 பிப்ரவரி 2025",
+  "iso": "2025-02-26",
+  "img": "assets/images/activities/protests/2025-02-26-chennai-mtc-transport-privatisation-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0SSEZTN23DoueBsdeM9x1ea6eDmJi4nXutjLjbPomCGhsdpR4G6HCVnMrSGDepLCel/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "DYFI திருச்சி மாநகர் காதலர் தின நிகழ்ச்சி — காதல் தம்பதிகளுக்குப் பாராட்டு மற்றும் நினைவுப் பரிசு, அகில இந்தியத் தலைவர் ஏ.ஏ. ரஹீம் எம்.பி. உரை",
+  "date": "25 பிப்ரவரி 2025",
+  "iso": "2025-02-25",
+  "img": "assets/images/activities/culture/2025-02-25-trichy-valentines-day-lovers-felicitation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0LxYSK38kSAfaTzscvuhx5cAcCL9n4Y8oCs9pCJu6sxmK6zsmYSkwzdBS8UqdMbnNl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "தேனி மாவட்ட சிறப்பு பேரவை கூட்டம் — மாநில துணை தலைவர் கே.ஆர்.பாலாஜி சிறப்புரை",
@@ -11646,6 +11668,41 @@ window.DYFI_FEED=[
   "iso": "2025-02-23",
   "img": "assets/images/activities/conferences/2025-02-23-theni-district-special-council-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid06Z5p7grT3eWckhMxzTaMPs6aH5E3q3qMgNJALcP7i6tRRUH4fxbUw6HegAgNGMuol",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மயிலாடுதுறையில் கள்ளச்சாராயக் கும்பலால் வெட்டிப் படுகொலை செய்யப்பட்ட இளைஞர்களின் குடும்பங்களுக்குத் தலா 25 லட்சம் நிவாரணம், அரசு வேலை வலியுறுத்தி DYFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "22 பிப்ரவரி 2025",
+  "iso": "2025-02-22",
+  "img": "assets/images/activities/protests/2025-02-22-mayiladuthurai-illicit-liquor-murder-relief-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0npDUz59vojAxuURzJwyzMyQ576JTQjo5VFf5Xq5FrBqGSbkWJ88HNJ5d84cuwsdBl/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருப்பரங்குன்றத்தில் மக்கள் ஒற்றுமைப் பிரசுரம் கொடுக்கத் தடை — தமிழ்நாடு அரசு என்ன நினைக்கிறது என்பதைத் தெளிவுபடுத்தவும், காவல்துறை யாருடைய கட்டுப்பாட்டில் உள்ளது?",
+  "date": "18 பிப்ரவரி 2025",
+  "iso": "2025-02-18",
+  "img": "assets/images/activities/protests/2025-02-18-thiruparankundram-people-unity-police-video-01.webp",
+  "fb": "https://facebook.com/DyfiTamilNadu/videos/640494311703116/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI",
+  "body": "தமிழ்நாடு அரசு என்ன நினைக்கிறது என்பதை தெளிவு படுத்தவும்...\n\nதமிழ்நாடு காவல்துறை யாருடைய கட்டுபாட்டில் உள்ளது?\n\nதிருப்பரங்குன்றத்தில் 144 தடை உத்தரவை மீறி இந்து முன்னணி உள்ளீட்ட  சங்பரிவார் அமைப்புகள்  மக்களிடையே கலவரத்தை  தூண்டுவதற்காகவே இயக்கத்தை நடத்துகிறார்கள்  இதனை காவல்துறையால் தடுத்து நிறுத்த முடியவில்லை..\n\nமக்கள் ஒற்றுமையை வலியுறுத்தி DYFI, SFI‌, AIDWA, தமுஎகச  அமைப்புக்கள் இனணந்து மதுரை புறநகர், மாநகர் தோழர்கள் சிலர்மட்டும்,  பிரசுரம் கொடுப்பதை கூட கொடுக்க கூடாது என்று தடுத்து, கையில் உள்ள பிரசுரங்களை பிடுங்குவது நாகரீகமற்ற செயல். அனுமதி பெற்று  நோட்டிஸ் கொடுக்கப்படுகிறது அதையும் தடுக்கிறீர்கள் என்றால், காவல்துறையே  மக்கள் ஒற்றுமைக்கு எதிராக செயல்படுவதானே அர்த்தம். இதை ஏற்க முடியாது. காவல்துறையின் அணுகுமுறை கண்டிக்க தக்கது.\n\nதமிழ்நாடு காவல்துறை மற்றும் முதல்வர்  மு.க.ஸ்டாலின் அவர்களின் கவனத்திற்கு...\n\n \n1.டங்ஸ்டன் கனிம சுரங்கத்தை தடுத்து நிறுத்துவதற்கு  நடைபயணம் சென்றால் அனுமதி மறுப்பு.\n\nபொதுக்கூட்டம் நடத்துவதற்கு அனுமதி மறுப்பு \n\n2..தமிழ்நாட்டில் தொடந்து சாதியின் பெயரால் கொலைகளும் வன்மச்செயல்களும் நடைபெறுகிறது. அவற்றை தடுப்பதற்கு மக்களிடையே சமத்து உணர்வை ஏற்படுத்த \n\" ஒடுக்குமுறையற்ற ஊர்கள் சமத்துவமுள்ள மனங்கள்\"\n என்ற முழக்கத்தோடு இருசக்கர வாகன பிரச்சாரம் நடத்துவதற்கு அனுமதி மறுப்பு\n(Ex தர்மபுரி, கள்ளக்குறிச்சி)\n\n3. தமிழ்நாட்டில் சமூகநீதி ஆட்சியில், ஆணவக் கொலைகள் தொடர்கிறது. தடுப்பதற்கு தனி சட்டம் கொண்டுவருவதற்கு ஏற்பாடு இல்லை.\nஇதை தடுக்கக்கூடிய வகையில் உலக காதலர் தினத்தில்  நடக்கும் நிகழ்வுகளுக்கு அனுமதி மறுப்பதோடு , கைது நடவடிக்கையும் தொடர்கிறது.\n(ex கோவை உள்ளிட்ட பல்வேறு மாவட்டங்கள்)\n\n4. தமிழர் திருநாளாம் பொங்கல் திருநாளில்  விளையாட்டு விழாக்கள் மற்றும் பரிசளிப்பு நிழகழ்ச்சிகள் நடத்துவதற்கு கடும் நிபந்தனைகள் மற்றும் அனுமதி மறுப்பு\n(ex திருவாரூர் மாவட்டம் பேரளம் மற்றும் சில மாவட்டங்கள்)\n\n5. சாம்சங் போராட்டத்தின்போது காவல்துறையின் அணுகுமுறை நாடறிந்தது.\n\n தமிழ்நாடு காவல்துறை அமைச்சர் தமிழ்நாட்டின் முதல்வர் தான்.\n\nமுதல்வரின் கட்டுப்பாட்டில் உள்ள  காவல் துறையின் அணுகுமுறை இப்படியே தொடரும் என்றால்  இந்திய ஜனநாயக வாலிபர் சங்கம் (DYFI)  தமிழ்நாடு முழுவதும் காவல்துறைக்கு எதிராக கடுமையான போராட்டத்தை முன்னெடுப்போம் என்று எச்சரிக்கிறோம்.\n\nஏவி.சிங்காரவேலன் \nமாநில செயலாளர் \n#DYFITamilNadu \n#CMMKStalin \n#TamilNaduPolice"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "DYFI மத்திய சென்னை மாவட்டம் அண்ணாநகர் பகுதி MMDA கிளை சார்பில் குடியரசு தினத்தை முன்னிட்டுப் பகத்சிங் கோப்பை விளையாட்டுப் போட்டி — வெற்றி பெற்ற வீரர்களுக்குப் பரிசுகள்",
+  "date": "17 பிப்ரவரி 2025",
+  "iso": "2025-02-17",
+  "img": "assets/images/activities/culture/2025-02-17-central-chennai-bhagat-singh-cup-sports-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02VnX3RvS3CTtoMWjkU6BF4RhkkpxirpPr1rMBU8MEK4LutHG77N5oSqzyuo7wyfkjl/",
   "page": "activities.html"
  },
  {
@@ -11660,6 +11717,51 @@ window.DYFI_FEED=[
   "body": "பத்திரிகை செய்தி 16/02/2025 — மயிலாடுதுறை கள்ளச்சாராய இரட்டைப் படுகொலை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
  },
  {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "சாதி மறுப்புத் தம்பதிகளின் இரத்தக் கொடை நிகழ்ச்சி — DYFI மதுரை மாநகர் மாவட்டம் சார்பில் இரத்ததான முகாம்",
+  "date": "16 பிப்ரவரி 2025",
+  "iso": "2025-02-16",
+  "img": "assets/images/activities/service/2025-02-16-madurai-city-intercaste-couples-blood-donation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02WHnc2Ehe167HBo78aDXXLeeFBkybjB33jNYPSYa2HFHtFFJpa21nTMDSXsX6CEvyl/",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "பத்திரிகைச் செய்தி — சிவகங்கை மானாமதுரை மேலப்பிடவூர் கல்லூரி மாணவர் அய்யாசாமியைச் சாதி வெறியர்கள் கை வெட்டியதற்கு DYFI கடும் கண்டனம்",
+  "date": "16 பிப்ரவரி 2025",
+  "iso": "2025-02-16",
+  "img": "assets/images/press/2025-02-16-press-sivaganga-ayyasamy-caste-attack-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0kpftYR1GkVDsvUckTFiHSrWgpCZ7Ypqij2CQAyYUGEPUyu9hemsZxPX5vnpsXWVXl/",
+  "page": "press.html",
+  "body": "இந்திய ஜனநாயக வாலிபர் சங்கம் \n\nபத்திரிக்கைச் செய்தி \n\n16/02/2025\n\nசிவகங்கை மாவட்டம்,\nமானாமதுரை தாலுகா,\nமேலப்பிடவூர் கிராமம் பட்டியலின சமூகத்தைச் சார்ந்த கல்லூரி மாணவர் அய்யாசாமி என்கிற இளைஞனை சாதி வெறியர்கள் புல்லட் பைக் ஓட்டினார் என்பதற்காக கைகளை வெட்டியுள்ளனர். இதை இந்திய ஜனநாயக வாலிபர் சங்கத்தின் தமிழ்நாடு மாநிலகுழு வன்மையாக கண்டிக்கிறது. இதுகுறித்து வாலிபர் சங்கத்தின் மாநிலத் தலைவர் எஸ்.கார்த்திக் , மாநிலச் செயலாளர் ஏ.வி.சிங்காரவேலன் ஆகியோர் விடுத்துள்ள அறிக்கையில் கூறியுள்ளதாவது … \n\nசிவகங்கை மாவட்டத்தில் மேலப்பிடவூர் கிராமத்தில் ராமன்-செல்லம்மாள் தம்பதியின் மகன் அய்யாசாமி சிவகங்கை அரசு கலைக் கல்லூரியில் பி.எஸ்.சி 3ஆம் ஆண்டு படித்து வருகிறார். 12/02/2025 அன்று மாலை 6.30 மணிக்கு வினோத்குமார், ஆதிஸ்வரன், வல்லரசு ஆகியோர் புல்லட் பைக்கில் வந்த அய்யாசாமியை மறித்து எங்கள் முன்னாடி பைக் ஓட்டுவாயா என்று அரிவாளால் கையை வெட்டியுள்ளனர். \n\nஇடது கை நரம்பு துண்டிக்கப்பட்ட நிலையில் பல இடங்களில் வெட்டு காயங்களுடன் பாதிக்கப்பட்ட இளைஞர் மதுரை அரசு இராஜாஜி மருத்துவமனையில் சிகிச்சை பெற்று வருகிறார். காவல்துறை வழக்குபதிவு செய்து மூவரை கைது செய்துள்ளது. அதில் இரண்டு பேர் மீது ஏற்கனவே கொலை வழக்கு நிலுவையில் உள்ளது குறிப்பிடத்தக்கது. 2023ஆம் ஆண்டு நவம்பர் மாதம் இவரது வீட்டு ஜன்னல் கண்ணாடி அடித்து நொறுக்கப்பட்டது. அந்த சம்பவத்திலும் காவல்துறையிடம் புகார் கொடுத்தும் எந்த நடவடிக்கையும் எடுக்கவில்லை.\n\nதமிழ்நாட்டில் பட்டியலின மக்கள் மீது தொடர்ந்து தாக்குதல் நடந்து வருவதை இந்திய ஜனநாயக வாலிபர் சங்கம் வன்மையாக கண்டிக்கிறது. புதுக்கோட்டை மாவட்டம், வேங்கைவயல் கிராமத்தில் பட்டியலின மக்கள் பயன்படுத்தும் தண்ணீர் தொட்டியில் மனித மலம் கலப்பது, திருநெல்வேலி மாவட்டத்தில் பள்ளி மாணவனை சக மாணவனே சாதிய வெறியோடு தாக்குவது, காதல் திருமணம் செய்தவர்களை சாதிய வெறியோடு கொலை செய்வது என பட்டியலின மக்கள் மீதான தாக்குதலை தமிழ்நாடு அரசு உரிய முறையில் தலையிட்டு தடுத்து நிறுத்திட வேண்டும். இளைஞர்களை சாதிய வெறியோடு அணிதிரட்டும் இயக்கங்கள் மீது கடும் நடவடிக்கைகளை மேற்கொள்ள வேண்டும் . \n\nமேலும் பாதிக்கப்பட்ட இளைஞருக்கு இழப்பீடாக ரூபாய் 25 லட்சம் தர வேண்டும்.அவருக்கு அரசு வேலை தர வேண்டும். அவருக்கும் அவர் குடும்பத்திற்கும் உரிய பாதுகாப்பு வழங்க வேண்டும். அவருடைய சிகிச்சையை முழுமையாக அரசே ஏற்க வேண்டும். மேலும் குற்றவாளிகள் மீது எஸ்சி/ எஸ்டி வழக்கு பதிவு செய்து உரிய தண்டனை வழங்க வேண்டும் என்று இந்திய ஜனநாயக வாலிபர் சங்கம் தமிழ்நாடு மாநில குழு சார்பாக கேட்டுக் கொள்கிறோம்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழ்நாடு முழுவதும் பொதுவெளியில் காதலர் தின நிகழ்வுகளுக்கு அனுமதி மறுத்து DYFI தோழர்களைக் கைது செய்த தமிழகக் காவல்துறைக்குக் கடும் கண்டனம்",
+  "date": "14 பிப்ரவரி 2025",
+  "iso": "2025-02-14",
+  "img": "assets/images/activities/protests/2025-02-14-valentines-day-permission-denied-arrests-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0hi9UmQRp9sCDE7eWifXbQLstV81BvB8CiQxohazAMbHoiw1DP5uaZvwr13oMqjC6l/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "காதலர் தின வாழ்த்துகள்",
+  "date": "14 பிப்ரவரி 2025",
+  "iso": "2025-02-14",
+  "img": "assets/images/activities/culture/2025-02-14-valentines-day-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02J3A47Ue96ndV5GnVwtnBit3HGGtZKNeDaPgwqHqF3eXtnpWENBZGK7VppNck5PZgl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "தூத்துக்குடி காமராஜ் கல்லூரி — மாணவன் நேசமணி மீதான தாக்குதலை கண்டித்து ஆர்ப்பாட்டம்",
@@ -11670,6 +11772,256 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "local",
   "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "போதையிலிருந்து விடுதலைக்கு வழிகாட்டும் பாட்டல் ராதா படக்குழுவினருக்கு DYFI மத்திய சென்னை மாவட்டம் சார்பில் பாராட்டு நிகழ்ச்சி",
+  "date": "9 பிப்ரவரி 2025",
+  "iso": "2025-02-09",
+  "img": "assets/images/activities/movements/2025-02-09-bottle-radha-film-team-felicitation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02YnAQ6AThJhhrozAstU9UH6JhadZqcY7gejiBo9byRhLiA1juPNsDnC98cv6j1fxbl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "DYFI புதுக்கோட்டை மாவட்டம் பொன்னமராவதி ஒன்றியக்குழு சார்பாகப் பல்வேறு கோரிக்கைகளை வலியுறுத்திக் கண்டன ஆர்ப்பாட்டம்",
+  "date": "9 பிப்ரவரி 2025",
+  "iso": "2025-02-09",
+  "img": "assets/images/activities/protests/2025-02-09-pudukkottai-ponnamaravathi-demands-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid036FidciyG6Q7cCVBYk8v3z2ZvKPviDx1Tj5s1xq3rit3Mt61jLvGW3BygaZ6CwEYel/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "AIYF 18-வது மாநில மாநாட்டில் தேர்வு செய்யப்பட்ட நிர்வாகிகள் அனைவருக்கும் DYFI தமிழ்நாடு மாநிலக்குழு சார்பில் புரட்சிகரமான வாழ்த்துகள்",
+  "date": "30 ஜனவரி 2025",
+  "iso": "2025-01-30",
+  "img": "assets/images/activities/conferences/2025-01-30-aiyf-18th-state-conference-office-bearers-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02J6m4JvubtymynbApk9FVedZRpsFD1LYjKUApimrX3SwHp2V8Gwio5XX3to1hfjunl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தேசத்தந்தை மகாத்மா காந்தி RSS பயங்கரவாதி நாதுராம் விநாயக் கோட்சேவால் சுட்டுப் படுகொலை செய்யப்பட்ட நாள் — ஜனவரி 30, 1948",
+  "date": "30 ஜனவரி 2025",
+  "iso": "2025-01-30",
+  "img": "assets/images/activities/memorial/2025-01-30-mahatma-gandhi-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02bLgsGZG63maEvErMdAz43mAUHJ1TgbYASzUagEfHf8geyz6QJbmpszP7kuErXpmel/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சாம்சங் போராட்டம் மகத்தான வெற்றி — சாம்சங் இந்தியத் தொழிலாளர்கள் சங்கம் பதிவு செய்யப்பட்டது",
+  "date": "27 ஜனவரி 2025",
+  "iso": "2025-01-27",
+  "img": "assets/images/activities/protests/2025-01-27-samsung-workers-union-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02BpsYoe8YZxfp1grECLxX4jNWxaYKmX5pLVtx3WpR3Znn2SyCB1UaLGJ9bbiZM8Ndl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "AIYF அனைத்திந்திய இளைஞர் பெருமன்றத்தின் 18-வது தமிழ்நாடு மாநில மாநாடு தர்மபுரியில் — DYFI மாநிலச் செயலாளர் ஏ.வி. சிங்காரவேலன் வாழ்த்துரை",
+  "date": "27 ஜனவரி 2025",
+  "iso": "2025-01-27",
+  "img": "assets/images/activities/conferences/2025-01-27-aiyf-18th-state-conference-dharmapuri-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0fdoEMJMGvtK7WHEC93adukaebj5WeKeQ8H9WSur54cLjRq5EBXrNuAQpz5GFZPv9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "DYFI மதுரை புறநகர் கல்லுப்பட்டி ஒன்றியம் காடனேரி கிளையில் மாணவர்களுக்குக் கல்வி உதவித் தொகை வழங்கும் நிகழ்வு",
+  "date": "27 ஜனவரி 2025",
+  "iso": "2025-01-27",
+  "img": "assets/images/activities/service/2025-01-27-madurai-rural-kadaneri-education-assistance-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0f4AH1eFb9u2njQa569j1CAx2DoDHYJGFpLAwGrQLHkKdNaCFHY33fPZUkjZYY3R9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "75-ஆம் ஆண்டு குடியரசு தினத்தில் DYFI மதுரை மாநகர் மாவட்டம் சார்பில் விளையாட்டுப் போட்டிகள்",
+  "date": "26 ஜனவரி 2025",
+  "iso": "2025-01-26",
+  "img": "assets/images/activities/culture/2025-01-26-madurai-city-republic-day-sports-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02rnRs2qbaY8WwMvFocV8SHLkAsguFTq4pxeUc6hvaK88tHcAGbe4NZg6DtkErPmifl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "மதச்சார்பற்ற ஜனநாயக சோசலிசக் குடியரசு இந்தியாவைப் பேணிப் பாதுகாப்போம் — குடியரசு தின வாழ்த்துகள்",
+  "date": "26 ஜனவரி 2025",
+  "iso": "2025-01-26",
+  "img": "assets/images/activities/culture/2025-01-26-republic-day-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0QnMAnf11xAG3oRabHRBxw1WtTNRFhvfnA9V3Es62ddte5Ms4L17hGUmPgw9zTkYwl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "பஞ்சாபில் தமிழகக் கபடி வீராங்கனைகள் மீது தாக்குதல், பயிற்சியாளர் கைது — வாலிபர் சங்கம் கடும் கண்டனம்",
+  "date": "24 ஜனவரி 2025",
+  "iso": "2025-01-24",
+  "img": "assets/images/activities/protests/2025-01-24-punjab-tamil-kabaddi-players-attack-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Yh2kZrtT72pdtQ5mqhaAiug17wumoyP5Umv4fzC1h7nmAxXhkMeWpuLthDtdag7Vl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "DYFI 3 நாள் நடைபயணக் கோரிக்கை வெற்றி — டங்ஸ்டன் சுரங்கத் திட்டம் ரத்து, தொடர்ந்து போராடிய மக்களின் வெற்றி",
+  "date": "23 ஜனவரி 2025",
+  "iso": "2025-01-23",
+  "img": "assets/images/activities/protests/2025-01-23-tungsten-mining-project-cancelled-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0261XFKbkiqNb8jY1r7hwDRUrbdLWywsYywpm19j5jzTJYELnGpFFcZuFoX1Y9kMZ2l/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "DYFI போராட்டம் வெற்றி — அரிட்டாபட்டி டங்ஸ்டன் சுரங்க ஏல அறிவிப்பு ரத்து",
+  "date": "23 ஜனவரி 2025",
+  "iso": "2025-01-23",
+  "img": "assets/images/activities/protests/2025-01-23-arittapatti-tungsten-auction-cancelled-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0DJvwvZm7ZAND7x1RgztZ99NrnLrXQEjaN3dC7V8FkpReazBapUWP7Jh1bjGoRgyMl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "விவசாயிகள், தொழிலாளர்கள் ஒற்றுமை தினத்தில் திருமெய்ஞானம் தியாகிகள் அஞ்சான்–நாகூரான் ஸ்தூபியில் DYFI மலரஞ்சலி",
+  "date": "20 ஜனவரி 2025",
+  "iso": "2025-01-20",
+  "img": "assets/images/activities/memorial/2025-01-20-thirumeignanam-anjan-nagooran-martyrs-tribute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid035ERCBunjptyVH8AT1e2Q91NxiShy3bguZ3hekmjV2FTeNfW3zvBHwedQZwQUBeprl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "தியாகி தோழர் ஜே. நாவலன் 14-ஆம் ஆண்டு நினைவு தினத்தில் DYFI திருவாரூர் மாவட்டக்குழு சார்பில் நன்னிலம் ஒன்றியம் பேரளத்தில் இரத்ததான முகாம்",
+  "date": "20 ஜனவரி 2025",
+  "iso": "2025-01-20",
+  "img": "assets/images/activities/service/2025-01-20-peralam-navalan-memorial-blood-camp-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0TxUam7qwLxGQWWTDckDkhLBEVrv6Kgf6omBSGN4mVVSqghxdhmp1FQ1254M3TrNJl/",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "DYFI மயிலாடுதுறை மாவட்டம் தரங்கம்பாடி ஒன்றியம் டி. மணல்மேடு கிளை சார்பில் 27-ஆம் ஆண்டு மக்கள் ஒற்றுமைப் பொங்கல் விளையாட்டு விழா, பரிசளிப்பு நிகழ்ச்சி",
+  "date": "16 ஜனவரி 2025",
+  "iso": "2025-01-16",
+  "img": "assets/images/activities/culture/2025-01-16-t-manalmedu-pongal-sports-festival-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02s2qzzprvvG8acR1raSDJ97CrhTGcrZpix9RBauTtTZw6vcvp7fsDGmp9uPmVPx34l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "DYFI மயிலாடுதுறை மாவட்டம் செம்பனார்கோவில் ஒன்றியம் வடகரை கிளை சார்பில் மக்கள் ஒற்றுமைப் பொங்கல் விளையாட்டு விழா — போதை கலாச்சாரத்திற்கு எதிராகச் சுடர் ஓட்டம்",
+  "date": "14 ஜனவரி 2025",
+  "iso": "2025-01-14",
+  "img": "assets/images/activities/culture/2025-01-14-vadakarai-pongal-sports-anti-drug-flame-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0wFFyBcri3aNTEhpMNh3zxgrDFAWUyDjVaS4Czp37szpHaYPf9jF3nJKab7HV9Kxjl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "நாமக்கல் மாவட்டம் குமாரபாளையம் திருச்செங்கோடு ஒன்றியம் ஆனங்கூரில் 36-ஆம் ஆண்டு பொங்கல் விழாவையொட்டிப் போதை கலாச்சாரத்திற்கு எதிராக மினி மாரத்தான் மற்றும் மாணவர் விளையாட்டுப் போட்டிகள்",
+  "date": "14 ஜனவரி 2025",
+  "iso": "2025-01-14",
+  "img": "assets/images/activities/culture/2025-01-14-aanangur-pongal-mini-marathon-anti-drug-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02DAjrBNtxLRE6rd5SHdYtGTcDdXKjBqFJWXatqBV5wAvwPGDmqcSvsXCMpz2KnAysl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "DYFI வடசென்னை பெரம்பூர் பகுதி முத்தமிழ் நகர் கிளை சார்பாக ஜனவரி 11, 12 இரண்டு நாட்கள் மக்கள் ஒற்றுமைப் பொங்கல் திருவிழா",
+  "date": "14 ஜனவரி 2025",
+  "iso": "2025-01-14",
+  "img": "assets/images/activities/culture/2025-01-14-perambur-muthamizh-nagar-pongal-festival-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0227nWVvMfjXCmzcmGPQHj7fbZ4rhxw44zPJUYEieTCf3QpBpBRA3ERCx1NbwzU1Eil/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "டங்ஸ்டன் சுரங்கத் திட்டத்திற்கு எதிர்ப்புத் தெரிவித்து DYFI வடசென்னை மாவட்டக்குழு சார்பில் கண்டன ஆர்ப்பாட்டம்",
+  "date": "11 ஜனவரி 2025",
+  "iso": "2025-01-11",
+  "img": "assets/images/activities/protests/2025-01-11-north-chennai-tungsten-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0AXJNorPmQkcNdyh4cSJvSyVpJz1AJssNNdSQsrfnmyG8NkEoQDaBooKLZCXHZzaRl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "டங்ஸ்டன் திட்டத்தை எதிர்த்துப் போராடுபவர்கள் மீது வழக்குப் பதிவதைக் கண்டித்து வடசென்னை DYFI சார்பில் திருவொற்றியூர் டோல்கேட் பகுதியில் ஆர்ப்பாட்டம்",
+  "date": "11 ஜனவரி 2025",
+  "iso": "2025-01-11",
+  "img": "assets/images/activities/protests/2025-01-11-thiruvottiyur-tollgate-tungsten-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02DB4ptkXBHPmAEwAJEwouCL4XDGf8wfnLaVo6zxHTmgtU2TcMTFWmznaMt3s4AfWtl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மார்க்சிஸ்ட் கம்யூனிஸ்ட் கட்சியின் 24-வது மாநில மாநாட்டில் தேர்வு செய்யப்பட்ட மாநிலச் செயலாளர் பெ. சண்முகத்தை DYFI சார்பில் மாநிலச் செயலாளர் ஏ.வி. சிங்காரவேலன் நேரில் சந்தித்து வாழ்த்து",
+  "date": "10 ஜனவரி 2025",
+  "iso": "2025-01-10",
+  "img": "assets/images/activities/conferences/2025-01-10-cpim-state-secretary-shanmugam-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0JsyVhHuZWmWAgzup3WHm7VC69Zy9nrKzT3avtVwcjyfSMMtcDUZd2DJVXW7sRwmrl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "டங்ஸ்டன் சுரங்க எதிர்ப்பு — மக்கள் போராட்டத்தில் காவல்துறை அராஜகம், மதுரை புறநகர் மாவட்டச் செயலாளர் தமிழரசனை அராஜகமாகக் கைது செய்ய முயற்சி, வாலிபர் சங்கம் கடும் கண்டனம்",
+  "date": "9 ஜனவரி 2025",
+  "iso": "2025-01-09",
+  "img": "assets/images/activities/protests/2025-01-09-tungsten-police-atrocity-madurai-rural-secretary-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0AtbX28vibqVy3Ju4brAv6GaLVLsmRw5MKGcEgRtVAXMwWqcLmk3e5aAiHu99wdKhl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மக்கள் போராட்டத்திற்குக் காவல்துறை அடக்குமுறை ஏன்? — DYFI கண்டனம்",
+  "date": "9 ஜனவரி 2025",
+  "iso": "2025-01-09",
+  "img": "assets/images/activities/protests/2025-01-09-police-repression-people-protest-tungsten-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02rygJtwyTzmDVYg3HBkHAftmF4CzGedYwjiZD2jZHJM145pJyfJCAB3NeXYZyTt1zl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "service",
