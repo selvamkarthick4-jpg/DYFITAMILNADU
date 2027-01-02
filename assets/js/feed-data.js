@@ -7903,11 +7903,331 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் — ஊரக உள்ளாட்சி, நகர்ப்புற அமைப்புகளில் ஒப்பந்தப் பணியாளர்களுக்கு நிரந்தரப் பணி வழங்கிடுக",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-contract-workers-local-bodies-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0WwaHwajpehgf3thkNUFZdDP5JEahngJ3cFpgM7CC8DBzknGnCfULoEp3c7JkYd95l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "அநீதிக்கு எதிராக அணிதிரள்வோம் — DYFI 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-rally-against-injustice-conference-video-01.webp",
+  "fb": "https://facebook.com/reel/735661269563063/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சாதியத்திற்கு எதிராக, மதவெறிக்கு எதிராக தொடர்ந்து போராடும் DYFI-AIYF ஒற்றுமை ஓங்கட்டும் — 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-dyfi-aiyf-unity-against-caste-communalism-video-01.webp",
+  "fb": "https://facebook.com/reel/815673954160090/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "உலகம் முழுவதும் அமைதி ஓங்க உயரப் பறக்கட்டும் வெண்கொடி — DYFI 18-வது மாநில மாநாடு",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-white-flag-peace-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0JbNg5FYiZXMx7Gadhxs4GNxQKGSGxfNzdMbczXPL3cb4AQtKaXxcMjmVq6n5rWiAl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் நீலகிரி வனவிலங்குப் பிரச்சினை குறித்து அகில இந்தியத் தலைவர் ஏ.ஏ. ரஹீமிடம் கோரிக்கை மனு",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-nilgiris-wildlife-petition-aa-rahim-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Lpa1w1Q6pfGkvRCHxXYgfcDsyB4umFhYEMbeaeczSafFEs78eczz9FHb5Lq4zFoHl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "நாம் ஏன் கியூபாவின் பக்கம் நிற்க வேண்டும், இந்தியப் பாசிசம் சில புரிதல்கள் — இரு புத்தகங்கள் மாநில மாநாட்டில் வெளியீடு",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-two-books-released-state-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031bkXKjGPAJpG7KTTVXMKFLiLc9LgNP2dDk6c9kBCrejKoCJmWKTjG1F7Yco9YJprl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "புத்தக வெளியீடு — அகில இந்தியத் தலைவர் ஏ.ஏ. ரஹீம் வெளியிட மாநில செயற்குழு உறுப்பினர் ஆனந்தி பெற்றுக்கொண்டார்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-book-release-aa-rahim-anandhi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02kyquEDWBJUZQA2KCsk9ZnUmzi6DSNqDi3hz7HuQqEa6RCvoGusraaGmjUJEignFml/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 6 — ஆன்லைன் சூதாட்டத் தடைச் சட்டத்தை அமலாக்கிடுக",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-6-online-gambling-ban-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02bkH3xLHQaPeJm6nhSLaS27qDiMWxWzQAwQr3uGDXeY5YBsxDJzuY4zMN7fzAE8YDl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் அனைத்திந்திய இளைஞர் பெருமன்ற மாநிலச் செயலாளர் பாரதி வாழ்த்துரை (11:41)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-aiyf-bharathi-greetings-1141-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02tvvrs7dkieycr1w5f2zKaDnViivKxeN3XrizdQbU76P4avCeRsuTs2UyCoP6H2p3l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் அனைத்திந்திய இளைஞர் பெருமன்ற மாநிலச் செயலாளர் பாரதி வாழ்த்துரை (11:35)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-aiyf-bharathi-greetings-1135-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid032fthaHMFF4SDS2cyXgbDkREUs164tsxLr9je1C7FboLNXbxCbrmtQbC2xmYpJMWWl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 5 — தமிழ்நாட்டின் அனைத்து சட்டமன்றத் தொகுதிகளிலும் விளையாட்டு மைதானங்கள் அமைத்திடுக",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-5-sports-grounds-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid035yzWVYHiQZ2hFPToLKJoid7wUPGsP5k4jQzKqgb85X79CwJtAf2EcFjU5pxKVRrHl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 4 — மனிதர்கள் மீதான வனவிலங்குகளின் தாக்குதலுக்குத் தீர்வு காண்க",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-4-wildlife-attacks-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02nCq83x5gjrHypooAoNGqKGydR1XmdxtCJPqkHFF6hryzBEsxZw6agBJhVQ6cvxd6l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 14 அக்டோபர் 2025, 10:59)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-hosur-video-1059-01.webp",
+  "fb": "https://facebook.com/reel/1371794364343482/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 3 — சாதி வன்முறைகளையும் சாதி ஆணவப் படுகொலைகளையும் தடுக்க தனிச் சட்டம் இயற்றுக",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-3-honour-killing-law-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02WZjNUbFdhoj3xd2rwFnBid6C39e2fTbWUJVLZVNFNL7XBZYs8J4YDgW4NwpJQ4NDl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 2 — கிக் தொழிலாளர்களின் வேலைப் பாதுகாப்பையும் சமூகப் பாதுகாப்பையும் உறுதி செய்ய சட்டப் பாதுகாப்பு வழங்குக",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-resolution-2-gig-workers-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031irFCuKjWSjWTjmBHrXVJL3z42HPprKMrvLYBQm3yj4uSGZA3ivDSHWuTZQ51sRql/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 14 அக்டோபர் 2025, 00:22)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-hosur-video-0022-01.webp",
+  "fb": "https://facebook.com/reel/1018768233666349/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 14 அக்டோபர் 2025, 00:06)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-state-conference-hosur-video-0006-01.webp",
+  "fb": "https://facebook.com/reel/790209393800385/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "18வது மாநில மாநாடு — தியாகிகள் நினைவு ஸ்தூபிக்கு ஜெய்க் சி தாமஸ் அஞ்சலி",
   "date": "13 அக்டோபர் 2025",
   "iso": "2025-10-13",
   "img": "assets/images/activities/conferences/2025-10-13-18th-state-conference-jaik-c-thomas-tribute-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02iVFLewgAnJNQT5wCsVL2xDgM7QnBZ2mh2GjDQ75tyKssGZoLEUM9jHBMntYVoa4Wl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 23:53)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2353-01.webp",
+  "fb": "https://facebook.com/reel/815496434567865/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 23:51)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2351-01.webp",
+  "fb": "https://facebook.com/reel/748220941594798/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 23:43)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2343-01.webp",
+  "fb": "https://facebook.com/reel/816736624426678/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 23:42)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2342-01.webp",
+  "fb": "https://facebook.com/reel/1170546708301416/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 23:27)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2327-01.webp",
+  "fb": "https://facebook.com/reel/1281436507070234/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு, சமர் புரியும் வரலாறு — DYFI 18-வது மாநில மாநாடு (காணொளி, 22:59)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-samathuva-tamilnadu-history-video-2259-01.webp",
+  "fb": "https://facebook.com/reel/1205872498036979/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு, சமர் புரியும் வரலாறு — DYFI 18-வது மாநில மாநாடு (காணொளி, 22:58)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-samathuva-tamilnadu-history-video-2258-01.webp",
+  "fb": "https://facebook.com/reel/1336417361371016/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 22:24)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-2224-01.webp",
+  "fb": "https://facebook.com/reel/1442206570361787/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "அரசியலமைப்புச் சட்டத்தைப் பாதுகாப்போம் கருத்தரங்கில் முன்னாள் நீதிபதி சந்துரு — 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-justice-chandru-constitution-seminar-video-01.webp",
+  "fb": "https://facebook.com/reel/1593226495384006/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "விதையாய் வீழ்ந்தவர்கள், DYFI தியாகிகள் — 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-dyfi-martyrs-video-01.webp",
+  "fb": "https://facebook.com/reel/4241829216101397/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மனிதனை மனிதன் சுரண்டும் அமைப்பு முறை மாறும் வரை எங்கள் போராட்டம் தொடரும் — 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-struggle-until-exploitation-ends-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid027GN9enAQ4LxgL6rWh5fQVvHh84cVKRoQp9TWUa4W4MRSPvvHgBShxK1CepdPFheNl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மோடி சொன்னார் ஆப்கிபார், சார்சோ பார்; தமிழக மக்கள் கொடுத்தது சாக்கோ பார் — முன்னாள் நீதிபதி சந்துரு, 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-justice-chandru-modi-quote-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02WGUbRoeLrtCPeyXg7PsLhyVeWuEQU5WwLs34aH1wHghLUw8N6LbzZuLcmQK4wqKEl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (13 அக்டோபர் 2025, 19:48)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-1948-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0NdjqaBD4qwWNbEyyV7Jiqju1KVXzrRkDT5PujXoEcxpMCGLQhKPAZVF8ZyDwN8KAl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "பாஜக கட்சி அலுவலகம் என்று மட்டும் பெயர் வைக்கவில்லை, மற்றதெல்லாம் ராஜ்பவனில் நடைபெறுகிறது — முன்னாள் நீதிபதி சந்துரு, 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-justice-chandru-raj-bhavan-quote-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02qeMhsTd2iFHj7fccPryksYLYeJrktfpCsETbrZGrS32CqFyskp5NZKAyKyfcm6wol/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் (காணொளி, 13 அக்டோபர் 2025, 19:34)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-hosur-video-1934-01.webp",
+  "fb": "https://facebook.com/reel/1151807560429941/",
   "page": "activities.html"
  },
  {
