@@ -7615,6 +7615,16 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 21 — செங்கல்பட்டில் உள்ள பொதுத்துறை நிறுவனமான HBL-ஐ செயல்படுத்திடுக",
+  "date": "19 அக்டோபர் 2025",
+  "iso": "2025-10-19",
+  "img": "assets/images/activities/conferences/2025-10-19-state-conference-resolution-21-hbl-chengalpattu-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0CACm2jcpKf4PMR2pk8zJJcP9eqzUFMZ2rMEa16Pst7AwZcgbixyGUZe7cSRVnysPl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "press",
   "label": "பத்திரிக்கை செய்தி",
   "title": "பத்திரிகை செய்தி — பண்டிகை கால தனியார் பேருந்து அதிக கட்டணம் — ஒருங்கிணைந்த பயண முன்பதிவு செயலி கோரிக்கை",
@@ -7624,6 +7634,36 @@ window.DYFI_FEED=[
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0U7eacSKhorgBib8Er2R6B6xE6g5fPvSvbNRJisPoXG6ETN1U57ZYmWybMEfiLbP3l",
   "page": "press.html",
   "body": "பத்திரிகை செய்தி — பண்டிகை கால தனியார் பேருந்து அதிக கட்டணம் — ஒருங்கிணைந்த பயண முன்பதிவு செயலி கோரிக்கை\n\nமுழு அறிக்கை உரை தொகுப்பில் இன்னும் சேர்க்கப்படவில்லை — மேலே உள்ள புகைப்படத்தில் அறிக்கையைப் படிக்கலாம். முழு உரை விரைவில் இங்கேயே சேர்க்கப்படும்."
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "செங்கல்பட்டில் உள்ள பொதுத்துறை நிறுவனமான HBL-ஐ செயல்படுத்திட கோரி தீர்மானம்",
+  "date": "18 அக்டோபர் 2025",
+  "iso": "2025-10-18",
+  "img": "assets/images/activities/conferences/2025-10-18-hbl-chengalpattu-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0QZniL7ZqMKuZHWVxHvU4vsUzrf2RFAL1pmvyrGHB683wVFT5EorXHxGhfTt1L15Ql/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தேர்வு செய்யப்பட்ட மாநில செயற்குழு உறுப்பினர்களுக்கு புரட்சிகர வாழ்த்துக்கள்",
+  "date": "18 அக்டோபர் 2025",
+  "iso": "2025-10-18",
+  "img": "assets/images/activities/conferences/2025-10-18-state-executive-committee-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0VHuXAox9ZDCArNgFYG19ySSsAreFN77LtCGCL8vfA8u54P2gSeyJvwjkXRy7U9o8l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 20 — பணி நிரந்தரம், பணிப் பாதுகாப்பு கேட்டுப் போராடும் மின்வாரிய பணியாளர்களின் வாழ்வாதார கோரிக்கைகளை தமிழக அரசு நிறைவேற்றிடுக",
+  "date": "18 அக்டோபர் 2025",
+  "iso": "2025-10-18",
+  "img": "assets/images/activities/conferences/2025-10-18-state-conference-resolution-20-electricity-workers-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02rqhtWvEpPSDTpbPELvAcwkxXTLNKCPifZpZ7SA2UX7njZ6rDHcWE3VgsDCXGcoi5l/",
+  "page": "activities.html"
  },
  {
   "cat": "conferences",
@@ -7649,11 +7689,215 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 19 — காவல் நிலைய சித்திரவதை கொலைகளைத் தடுக்க காவல் அமைப்பில் மாற்றம் ஏற்படுத்திடுக",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-19-police-custodial-deaths-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Jgj3qBXg3zA1KcMV2TUSGfc7acygcjY5Q9EyAgtiAk8DoT4WtME1VLE6bHTH8Y7gl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தொடர் போராட்டத்திற்கு வெற்றி — சாதி ஆணவப் படுகொலைகளைத் தடுக்க தனி சட்டம் இயற்ற ஆணையம் அமைக்கும் தமிழக அரசின் அறிவிப்பை DYFI வரவேற்கிறது",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/protests/2025-10-17-honour-killing-law-commission-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02775k7Z1Z9ZiwoTpJCJKqHNrFLHzi6iCR7NuyBU8jPkcpy7s7MsCqcLJteUBeUg2Zl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 18 — பாலஸ்தீன மக்களுக்கு ஒருமைப்பாடு, இஸ்ரேலின் இனவெறி அக்கிரமிப்புப் போருக்குக் கண்டனம்",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-18-palestine-solidarity-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid035YYeJKSE6ebeBt6itbyLAKaC29uwPX3eNE9HEuaPAxTk9Cd9T9cQ7sWx7N1zr5Yrl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 16 — போராடி வரும் போக்குவரத்து தொழிலாளர்களின் கோரிக்கைகளை தமிழக அரசு நிறைவேற்றிடுக",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-16-transport-workers-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02fBawaCg6rKzZ3nButYrjM18rSNWZMX9mDwJqiChZiBhLycPcd79gkvd1ievh8oH2l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 17 — வேலைவாய்ப்பற்றோர் உதவித் தொகை திட்டத்தின் உதவித்தொகையை உயர்த்தி வழங்கிடுக",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-17-unemployment-assistance-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0UVvq1VD2iNEYvS3LJzjJ9DgDytXtHqgBCegdsKgCDhAYykUB3uS8euUqvanzrxJxl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கள்ளக்குறிச்சி உ.செல்லூர் — சேறும் சகதியுமாக உள்ள சுடுகாட்டுப் பாதையைக் கண்டித்து DYFI, ஊர் பொதுமக்கள் இணைந்து நாற்று நடும் போராட்டம்",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/protests/2025-10-17-kallakurichi-usellur-cremation-path-seedling-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Me5MRBT152pnSrR7sGDqhPD4EbVk2q3PKg9VgbAv84nmBjFmhGa64EfxnRazwPR7l/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 15 — ஊரக உள்ளாட்சி அமைப்புகளில் ஒப்பந்த பணியாளர் முறையை ஒழித்து நிரந்தர பணி வழங்கிடுக",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-15-contract-workers-permanent-jobs-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0CNmC43Qu5zVFwCGqhX1SCd1pjn62ZBe3dT2r774Ugd2t9nNdYeY3T4zipVs8K7pul/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 14 — தொலைக்காட்சி, சமூக ஊடகங்களில் சாதிப் பெயருடன் வெளியிடப்படும் மேட்ரிமோனி விளம்பரங்களைத் தடை செய்திடுக",
+  "date": "17 அக்டோபர் 2025",
+  "iso": "2025-10-17",
+  "img": "assets/images/activities/conferences/2025-10-17-state-conference-resolution-14-caste-matrimony-ads-ban-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid07wuBhNGyZSzyfkcmd7e3tGaeAe7LJbdWpDz3YJxPynCJZm9AJTNHMVp5SugYJDHfl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தேர்வு செய்யப்பட்ட புதிய மாநில நிர்வாகிகள், மாநில செயற்குழு உறுப்பினர்களுக்கு புரட்சிகர வாழ்த்துக்கள்",
+  "date": "16 அக்டோபர் 2025",
+  "iso": "2025-10-16",
+  "img": "assets/images/activities/conferences/2025-10-16-new-state-office-bearers-executive-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid028oNWdxGigUY3BCXpYZv6Y2SBzoxeyngY5K7VBdtVN2LgpVPvTmcPEpvoAGuA6ntgl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "18வது மாநில மாநாடு — ஓசூர்",
   "date": "14 அக்டோபர் 2025",
   "iso": "2025-10-14",
   "img": "assets/images/activities/conferences/2025-10-14-18th-state-conference-hosur-01.webp",
   "fb": "https://www.facebook.com/photo/?fbid=1232661905561542",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "களம் பல கண்ட போராளிகளுக்கு வாழ்த்துக்கள்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-fighters-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02mPKkXnmiuAcdoXZqovky1boLqiP6ewTz9EVztVgLQKFdk28Myib8UaMQPZawortsl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "களம் பல கண்ட போராளிகளுக்கு வாழ்த்துக்கள் (காணொளி)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-fighters-greetings-video-01.webp",
+  "fb": "https://facebook.com/reel/813420634431853/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, ஓசூர் — மத்திய செயற்குழு உறுப்பினர் தோழர் ஜெய்க் சி தாமஸ் நிறைவுரை",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-jaick-c-thomas-concluding-speech-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ikktkfQZy2XMhtURuUX5APQoWApcLGPYzQKsXBHZyNv72vZWgPMdhTzKPGQLEdD8l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தேர்வு செய்யப்பட்ட புதிய மாநில நிர்வாகிகள்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-new-state-office-bearers-elected-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02LHmiWdfVbGeMXiBFUWGJXHdifDfhUzBXw9xAn8X6ioBnFmz9uwZTZfQkSrEquaWel/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சாதிய ஆணவப் படுகொலை செய்யப்பட்ட தோழர் வைரமுத்து குடும்பத்திற்கு DYFI தமிழ்நாடு மாநிலக்குழு துணை நிற்கும் (காணொளி)",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-vairamuthu-family-support-video-01.webp",
+  "fb": "https://facebook.com/reel/4247465032203712/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "ஓசூரில் மொழிச் சிறுபான்மையினருக்கான பள்ளிக்கூடங்களைத் திறந்திட வலியுறுத்தி தீர்மானம்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-hosur-linguistic-minority-schools-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02bYNdEF1yPJAsEM18BRUnoxUtjgicEfxNQvBFLnWsc65ZbkEpfpjc6b3H1BJdsHgnl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "ஓசூரில் நிலத்தடி நீரை மாசுப்படுத்தும் நிறுவனங்களின் மீது நடவடிக்கை எடுத்திட வலியுறுத்தி தீர்மானம்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-hosur-groundwater-pollution-companies-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02dYaDy7hH1S73s8vaufPyJcdKMHxb3WS8EH9NfjXPrHC28cqyw6hb26zM6hGkKkQYl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI மாநில மாநாடு தீர்மானம் வெற்றி — அனைத்து சட்டமன்ற தொகுதிகளிலும் மினி ஸ்டேடியம் அமைக்க முதல்வர் அறிவிப்பு",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-sports-ground-every-assembly-constituency-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0FicNXn4rwWPKXm9oy595KDfTLcc6kpRykR4yGxb6PPTnm5STpbFx9ibhLdZxdb61l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சாதிய ஆணவப் படுகொலை செய்யப்பட்ட தோழர் வைரமுத்து குடும்பத்திற்கு DYFI தமிழ்நாடு மாநிலக்குழு துணை நிற்கும்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-vairamuthu-family-support-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02tDeWjGhqxCXVReTaqWJFcANKQzA3XRxse7RdXJiFUCLcBGaNV9RhjqX849ZxnbcCl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "ஓசூரில் உள்ளூர் இளைஞர்களுக்கு வேலைவாய்ப்பு வழங்கிட வலியுறுத்தி தீர்மானம்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-hosur-local-youth-employment-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0xzPQE46usisT5Zci6kSixasHtb7bFrQ3UKXMTmKJK3DZr5itGUoun8XYMsQvgyQAl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சட்ட விரோத போதைப்பொருள் விற்பனையைத் தடுத்திடவும் போதை மறுவாழ்வு மையங்களைச் செயல்படுத்திடவும் கோரி தீர்மானம்",
+  "date": "14 அக்டோபர் 2025",
+  "iso": "2025-10-14",
+  "img": "assets/images/activities/conferences/2025-10-14-anti-drug-sale-rehabilitation-centres-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid021QqBwvLBbbVG49cxjw7inx41Mqi2YAGVVDqXQM9exHcBt9rfbdBHrd8nmAC1q7Zpl/",
   "page": "activities.html"
  },
  {
