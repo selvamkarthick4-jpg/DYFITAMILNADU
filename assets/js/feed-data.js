@@ -9773,6 +9773,77 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தோழர் வைரமுத்து ஆணவப் படுகொலையைக் கண்டித்துக் கண்டன ஆர்ப்பாட்டம் — மதுரை மாநகர்",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/protests/2025-09-16-vairamuthu-protest-madurai-city-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02bgM2B37XA5Dryc3Qb7kc3pD4Anqn8XT6TGzTqe7f7zZx7ELoPkskcMLtz8Ld5d4fl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தோழர் வைரமுத்து ஆணவப் படுகொலையைக் கண்டித்துக் கண்டன ஆர்ப்பாட்டம் — திருச்சி புறநகர்",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/protests/2025-09-16-vairamuthu-protest-trichy-rural-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0gz6pPNrajSMQVmNeMYaEDBitvbnYkg6FBVQv46gyuDAxZ7jnoDYZQbSDBih1rognl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தோழர் வைரமுத்து ஆணவப் படுகொலையைக் கண்டித்துக் கண்டன ஆர்ப்பாட்டம் — கள்ளக்குறிச்சி",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/protests/2025-09-16-vairamuthu-protest-kallakurichi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0MjD7svpa8oc3cVaH6npnzJ6sWRa3VnNgJesx57dLuntBSqMuqnx6VRSjRLp1twuul/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தோழர் வைரமுத்து சாதி ஆணவப் படுகொலையைக் கண்டித்து DYFI சாலை மறியல் போராட்டம் — திருப்பூர்",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/protests/2025-09-16-vairamuthu-road-blockade-tiruppur-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0kMUgDx5Past5qwdyaGWgWSMwgzk9n1yFxNpQyCb1cZwMBnUpepK5Ery7KYTZ12GVl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தோழர் வைரமுத்து ஆணவப் படுகொலைப் போராட்டக் களத்தில் SC/ST வழக்கு பதிய வலியுறுத்தி மாநிலத் தலைவர் S.கார்த்திக் காவல் கண்காணிப்பாளரிடம் பேச்சுவார்த்தை",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/activities/protests/2025-09-16-vairamuthu-scst-talks-sp-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid08N33JA5AjFoTGV75X1cERScfU3c9miUYTFDdxrNqVQj8p6fTxR3kGWNAxgaYvpTMl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "மயிலாடுதுறையில் காதல் திருமணம் செய்த DYFI வட்டத் துணைத் தலைவர் வைரமுத்து சாதி ஆணவப் படுகொலை — தினம் தினம் அரங்கேறும் ஆணவக் கொலைகள் (பத்திரிகைச் செய்தி)",
+  "date": "16 செப்டம்பர் 2025",
+  "iso": "2025-09-16",
+  "img": "assets/images/press/2025-09-16-press-vairamuthu-honour-killing-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0jv9ArAcn3YDFuY4Vexx2VJHJ8CMXSu685XKJspxBcbdXAZvZTNhJ3titX1vSRtLul/",
+  "page": "press.html",
+  "body": "*இந்திய ஜனநாயக வாலிபர் சங்கம்*\n*தமிழ்நாடு மாநிலக்குழு*\n\n*பத்திரிக்கை செய்தி*\n\n மயிலாடுதுறையில் காதல் திருமணம் செய்த  DYFI  வட்ட துணைத் தலைவர் வைரமுத்து  சாதி ஆணவப்படுகொடுலை . \n\nதினம் தினம் அரங்கேறும் ஆணவக் கொலைகள் ! \n\nஇது குறித்து மாநிலத் தலைவர் S.கார்த்திக்  மாநிலச் செயலாளர் AV. சிங்காரவேலன் ஆகியோர்  விடுத்துள்ள பத்திரிக்கை செய்தி :  \n\nமயிலாடுதுறை மாவட்டம் மயிலாடுதுறை ரூரல் ஊராட்சி அடியாமங்கலம் பெரிய தெருவைச் சேர்ந்த குமார், ராஜலட்சுமி மகன் வைரமுத்து டிப்ளமோ பட்டத்தாரி(DME)  அதே பகுதியில் வசித்து வரும் குமார், விஜயா இவர்களின் மகள் மாலினி MBA பட்டத்தாரி இருவரும் கடந்த 10 ஆண்டுகளாக காதலித்து வந்துள்ளனர்.\n\nவைரமுத்து மயிலாடுதுறை பெரிய கோயில் கீழ வீதியில் உள்ள இருசக்கர வாகன மெக்கானிக் ஷாப்பில் வேலை பார்த்து வருகிறார். மாலினி சென்னை தனியார் கம்பெனியில் பணியாற்றி வந்த நிலையில் கடந்த 5 ஆம் தேதி மாலினியின் உறவினர் இல்ல விழாவிற்கு வந்துள்ளார் . மாலினியின்  பெற்றோர்கள் உடனடியாக திருமண ஏற்பாடு செய்துள்ளனர் . அதற்கு மறுப்பு தெரிவித்து நான் வைரமுத்துவை தான் காதலிக்கிறேன் நான் அவரைத்தான் திருமணம் செய்துகொள்வேன் உறுதியாக  தெரிவித்திருக்கிறார். இதனால் மாலினியின் அம்மா மற்றும் அவரது சகோதரர்கள் குகன், குணால் அகியோருக்கும் இடையே வாக்குவாதம் ஏற்பட்டுள்ளது.\n\nஇனிமேல் இங்கு இருந்தால் வேறு யாரையாவது அவசர திருமணம் செய்து வைத்துவிடுவார்கள் என பயந்து தான் பணியாற்றுகிற சென்னைக்கு புறப்படுவதற்கு ரயில் நிலையம் சென்றுள்ளார். அங்கே தனது காதலன் வைரமுத்துவை  வரச்சொல்லி  பார்த்து விட்டு, நடந்த நிகழ்வை அவரிடம் தெரிவித்து விட்டு  செல்லலாம்  என்று  வைரமுத்துவிற்கு போன் செய்து ரயில் நிலையம் வரவழைத்துள்ளார்.\nஇதனால் ஆத்திரமடைந்த மாலியின் சகோதரர் குணால் மாலினியை    கடுமையாக தாக்கியுள்ளார்.  தாக்குவதை கண்டு வைரமுத்து மாலினிக்கு போன் செய்துள்ளார்.  போனை எடுத்த குணால் வைரமுத்துவையும் மிகக் கடுமையான வார்த்தைகளால் திட்டியதோடு எனது அக்காவோடு நீ பேசினால் உன்னை கொலை செய்து விடுவேன் என்று மிரட்டியுள்ளார். மேலும் இதை தனது தாயாரிடம் தெரிவித்துள்ளார்.  இதை கேட்ட  மாலினியின் தாய் விஜயா வைரமுத்து வேலை பார்க்கும் இடத்திற்கு சென்று கடுமையாக திட்டியதோடு வைரமுத்துவை தாக்கியுள்ளார் . \n\nஇது காவல் நிலையத்தில் புகார் கொடுக்கப்பட்டு காவல்துறை விசாரணையில் மாலினியை அழைத்து விசாரித்த போது நான் கடந்த 10 ஆண்டுகளாக வைரமுத்துவை காதலித்து வருகிறேன் அவரும் என்னை காதலிக்கிறார், நான் அவரை தான் திருமணம் செய்து கொள்வேன் என்னை அவருடன் திருமணம் செய்து வையுங்கள் என்று தெரிவித்துள்ளார் . மேலும் என் தாய் தந்தை மற்றும் சகோதரர்கள் குணால் குகன் இவர்களுடன் அனுப்பி வைத்தால் என்னை கொன்று விடுவார்கள் என்று காவல்துறையினரிடம் தெரிவித்துள்ளார்.\n\nபின்னர் கடந்த 12/09/2025 அன்று காவல்துறை விசாரணைக்கு பிறகு வைரமுத்து மற்றும் அவரது பெற்றோருடன் மாலினியை அனுப்பி வைத்துள்ளனர். அப்போது மாலினியின் தாய் மற்றும் அவரது சகோதர்கள்  இனி எங்களுக்கும் பெண்ணுக்கும் எந்த உறவும் இல்லை . எங்கள் வீட்டில் எந்த நிகழ்வுகளுக்கும் அவர் வரக்கூடாது என்று தெரிவித்து எழுதிக் கொடுக்கும்படி கேட்டதோடு மட்டும் இல்லாமல் நீங்கள் எப்படி உயிரோடு வாழ்கிறீர்கள் என்று பார்க்கிறோம் என்று மிரட்டி விட்டு சென்றுள்ளார்கள்.\n\nநேற்றைய தினம் 15/9/2025 அன்று இரவு சுமார் 10:30 மணி அளவில் வைரமுத்து பணிகளை முடித்துவிட்டு வீடு திரும்பிய போது வழிமறித்த மாலினியின் சகோதரர்கள் குகன் , குணால் அரிவாள் உள்ளிட்ட ஆயுதங்களால் வெட்டி கொடூரமாக படுகொலை செய்துள்ளார்கள். இருவரும் ஒரே சமூகத்தை சார்ந்தவர்களாக இருந்த போதும் மாலினியின் தாயார் மாற்று சமூகமான செட்டியார்  சமூகத்தை சார்ந்தவராக இருப்பதால் தனது மகளை தனது சொந்த சாதியில் திருமணம் செய்து வைப்பதற்கு இடையூறாக வைரமுத்துவை கருதி அவரை தனது மகன்கள் மூலம் கொலை செய்ய தூண்டியுள்ளார் . \n\nதினம் தினம் காதலுக்கு எதிரான சாதி ஆணவப் படுகொலைகள் நடந்தேறுகிற நிலை உருவாகி இருக்கிறது. காதல் திருமணங்கள் நடைபெறுகிற போது அதை பெற்றோர்கள் ஏற்றுக் கொள்ளாத நிலையில் காவல்துறை அவர்களுக்கான பாதுகாப்பை உறுதிபடுத்துவதில் தொடர்ந்து தவறு வருகிறது. \n\nஇதை இந்திய ஜனநாயக வாலிபர் சங்கம் வண்மையாக கண்டிக்கிறோம். இந்த சாதி ஆணவப் படுகொலையைக் கண்டித்து நாளை 17/09/2025 ‌தமிழ்நாடு முழுவதும்  கண்டன போராட்டங்களை நடத்த அறைகூவல் விடுக்கிறோம். \n\nசாதி ஆணவ படுகொலையை தடுக்க தனி சட்டம் ஏற்ற வேண்டும் என்று தமிழ்நாடு அரசை வற்புறுத்தி கேட்டுக் கொள்வதோடு பாதிக்கப்பட்ட தனது ஒரே மகனான வைரமுத்துவை இழந்த குடும்பத்திற்கு உரிய இழப்பீடும் குடும்பத்தில் ஒருவருக்கு அரசு வேலையும் வழங்க வேண்டும் என்று கேட்டுக்கொள்கிறோம். குற்றவாளிகள் அனைவரையும் உடனடியாக கைது செய்ய வேண்டுமெனவும் தமிழ்நாடு அரசை வலியுறுத்துகிறோம்."
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "கடலூர் மாவட்ட 18வது மாவட்ட மாநாடு — மாவட்ட தலைவர் S.வினோத்குமார்",
@@ -9803,6 +9874,36 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தியாகி விழுப்புரம் சேட்டு தாயார் சி.கேங்கம்மா மறைவிற்குக் கள்ளக்குறிச்சி மாவட்டக்குழு நேரில் அஞ்சலி",
+  "date": "15 செப்டம்பர் 2025",
+  "iso": "2025-09-15",
+  "img": "assets/images/activities/memorial/2025-09-15-gangamma-tribute-kallakurichi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Dp6B8gGwRyKdZbDq4kssjjZa8J5nLeJM3jmm7NX55WGnVXDwXQYCGPUU9f5booQYl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தோழர் சீத்தாராம் யெச்சூரி முதலாம் ஆண்டு நினைவு தினம் — SFI–DYFI மரக்கன்று நடும் விழா, மேல்பாக்கம், திண்டிவனம்",
+  "date": "15 செப்டம்பர் 2025",
+  "iso": "2025-09-15",
+  "img": "assets/images/activities/memorial/2025-09-15-yechury-memorial-sapling-tindivanam-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0uphJMAdzMZzRmFhu1JrSRgsCEtDUw3uiNZYTUL49AaYjdy4PRrr4nScZJu8GUx2fl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "நவஜவான் பாரத் சபா நூற்றாண்டு — 3 நவம்பர் 2025, சராபா கிராமம், லூதியானா, பஞ்சாப்",
+  "date": "12 செப்டம்பர் 2025",
+  "iso": "2025-09-12",
+  "img": "assets/images/activities/movements/2025-09-12-naujawan-bharat-sabha-centenary-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02e7Z9aKdDNuPxVLwj56KSLE4UVsub5iFKL8P79wacbUfv9JTtHmNgoCCJF6Q8K6CMl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "திருவண்ணாமலை மாவட்ட 12வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
@@ -9811,6 +9912,38 @@ window.DYFI_FEED=[
   "img": "assets/images/activities/conferences/2025-09-11-tiruvannamalai-district-12th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02Ds368TUVPJurr3yJpmabSQySRW1B1ukRZY8nfKwuaH8esjPvjrqEUcMG6uYC2aS6l",
   "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சாதி பெருமையில்லை பாப்பா — மகாகவி பாரதியார்",
+  "date": "11 செப்டம்பர் 2025",
+  "iso": "2025-09-11",
+  "img": "assets/images/activities/culture/2025-09-11-bharathiyar-caste-pride-quote-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid06TxCs6wSmrx8jwFrCVkBHWNGpz1u8BR1kvVotK5QhcdW9mYeLc8uPKdrSbR8uR61l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சேலம் மாவட்ட மாநாட்டில் ஒருங்கிணைப்புக் குழு தேர்வு — ஒருங்கிணைப்பாளர் பெரியசாமி",
+  "date": "10 செப்டம்பர் 2025",
+  "iso": "2025-09-10",
+  "img": "assets/images/activities/conferences/2025-09-10-salem-district-coordination-committee-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xqydiTjCoFCwQ8VAkFo26hpGNHHh3tFwKnMA5zQutNudUf42SsAsGHisXTY9pqXRl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அமெரிக்க வரிவிதிப்பைக் கண்டித்து அமெரிக்கப் பொருட்கள் புறக்கணிப்பு, அமெரிக்கப் பானத்தைக் கீழே ஊற்றி எதிர்ப்பு — திருப்பூர்",
+  "date": "9 செப்டம்பர் 2025",
+  "iso": "2025-09-09",
+  "img": "assets/images/activities/protests/2025-09-09-us-tariff-boycott-tiruppur-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ey2Xz8X7vjNdUsEWPc25iDWiG8bJ21Y9J168GJCsCRTbNPcE5AdBPrnf6FvSG1e1l/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
  },
  {
   "cat": "conferences",
@@ -9865,6 +9998,16 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "தமிழ்நாடு தீண்டாமை ஒழிப்பு முன்னணி 5-வது மாநில மாநாடு — ஆகஸ்ட் 31, செப்டம்பர் 1, மயிலாடுதுறை",
+  "date": "30 ஆகஸ்ட் 2025",
+  "iso": "2025-08-30",
+  "img": "assets/images/activities/conferences/2025-08-30-tnuef-5th-state-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Fk93tcdhwULBzVT1xx9MxBAtTFs4cYKieTaMvGUgkbWUTcvqhsqnXxt6wopP3i2pl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "தூத்துக்குடி மாவட்ட 11வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
   "date": "25 ஆகஸ்ட் 2025",
   "iso": "2025-08-25",
@@ -9895,12 +10038,171 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "DYFI தமிழ்நாடு பக்கச் சுயவிவரப் படம்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-page-profile-photo-01.webp",
+  "fb": "https://facebook.com/photo.php?fbid=1188900963270970&set=a.356289199865488&type=3",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவ தமிழ்நாடு! சமர் புரியும் வரலாறு! — DYFI 18-வது மாநில மாநாடு மைய முழக்கம், அக்டோபர் 12, 13, 14, ஓசூர்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-samathuva-tamil-nadu-slogan-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid04YzfwC8RYpXtnTLKGFkxrQqPdBHF8Uqxn4PHJ7zEsbmigjR5R2YJxxy7RsJhKxzKl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டு இலட்சினை கோவையில் வெளியீடு — மாநிலச் செயலாளர் A.V.சிங்காரவேலன்",
+  "date": "25 ஆகஸ்ட் 2025",
+  "iso": "2025-08-25",
+  "img": "assets/images/activities/conferences/2025-08-25-state-conference-logo-release-coimbatore-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0EnzHaGVX7X5fKenTkuPkw7ZXAbm8A1Fbtco4RVGFUKYT4i5uRf4tgSffBFfQ8FDil/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "SFI மாநில மாநாட்டிற்கு வாழ்த்துகள் தோழர்களே",
+  "date": "24 ஆகஸ்ட் 2025",
+  "iso": "2025-08-24",
+  "img": "assets/images/activities/conferences/2025-08-24-sfi-state-conference-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Zb88jJFr6ayedHx6XfVZKerqWr8REkuLi3hN53VDfJVoQmQKUWFG15VW3ZL8GCtPl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "SFI மாநில மாநாட்டில் DYFI மாநிலச் செயலாளர் A.V.சிங்காரவேலன் வாழ்த்துரை — நவ தாராளமய, இந்துத்துவக் கொள்கைகளுக்கு எதிராகப் போராடி முன்னேறுவோம்",
+  "date": "23 ஆகஸ்ட் 2025",
+  "iso": "2025-08-23",
+  "img": "assets/images/activities/conferences/2025-08-23-sfi-conference-av-singaravelan-address-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0gGvq4yKYjmte5r9u54cSurJW2z7JGpkjpb4f4qgXe1erK7W9HsAYo6saKtPaj385l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "SFI 27-வது மாநில மாநாட்டை வாழ்த்திப் பேசினார் DYFI மாநிலச் செயலாளர் A.V.சிங்காரவேலன்",
+  "date": "23 ஆகஸ்ட் 2025",
+  "iso": "2025-08-23",
+  "img": "assets/images/activities/conferences/2025-08-23-sfi-27th-state-conference-greeting-speech-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid09AtQX6rUzzP2fecY8xkTTzik7brrwTpLBULEdoFa21PT8EcHXg7eccbkTwUVDzLtl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "SFI 27-வது மாநில மாநாடு வெற்றி பெற வாழ்த்துகிறோம்",
+  "date": "23 ஆகஸ்ட் 2025",
+  "iso": "2025-08-23",
+  "img": "assets/images/activities/conferences/2025-08-23-sfi-27th-state-conference-wishes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02va3urQNMVKCNXJjRw6BpxdhWxv3nWKBATxvVLXsKrgNavE9zErPuiawXo8BiMeZvl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "விஜய் அழகாய்ப் பேசினார்; சாதி ஆணவத்தால் படுகொலை செய்யப்பட்ட கவின் பற்றி மட்டும் பேசாமல் தாண்டிச் சென்றார்",
+  "date": "21 ஆகஸ்ட் 2025",
+  "iso": "2025-08-21",
+  "img": "assets/images/activities/protests/2025-08-21-vijay-tvk-conference-kavin-silence-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02NQk1YqViw8wWpPffE19uEvxcDDw5MGkTV35bcYYR65L5XcPNBrTwhjN3KK3StN5nl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "தேனி மாவட்ட 9வது மாநாடு — புதிய நிர்வாகிகள்",
   "date": "17 ஆகஸ்ட் 2025",
   "iso": "2025-08-17",
   "img": "assets/images/activities/conferences/2025-08-17-theni-district-9th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid05qFpW4nmUqRrqv7Jwda4RTUWmEbHQ4kd1YWocipKSr64WAhTcXhkUAFxrSyTCGKjl",
   "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "ஆகஸ்ட் 15 சுதந்திர தின வாழ்த்துக்கள்",
+  "date": "15 ஆகஸ்ட் 2025",
+  "iso": "2025-08-15",
+  "img": "assets/images/activities/culture/2025-08-15-independence-day-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02NnUWjAgsgPUmWKZBSwPGCEfXXtse4VYRJhcNZNUYrCdgKWoFFJT6j8ZuC71q3Z4tl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "சென்னை மாநகராட்சித் தூய்மைப் பணியாளர்கள் கைதைக் கண்டித்துப் பத்திரிகைச் செய்தி",
+  "date": "14 ஆகஸ்ட் 2025",
+  "iso": "2025-08-14",
+  "img": "assets/images/press/2025-08-14-press-chennai-sanitation-workers-arrest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02CmuyjnWxTzwJidpWt4oPfUGXDy1jpLuB84WJVgoKWFPPa75WJSrZ7caP82KdjMt5l/",
+  "page": "press.html",
+  "body": "பத்திரிக்கை செய்தி...\nதுப்புரவு பணிகளை தனியார்மயப்படுத்தும் சென்னை மாநகராட்சியின் நடவடிக்கைகளை கண்டித்தும், பணி நிரந்தரம் உள்ளிட்ட கோரிக்கைகளை வலியுறுத்தியும் சென்னை ரிப்பன் மாளிகையின் முன்பு 13 நாட்களாக அமைதியான முறையில் போராடிய துப்புரவு பணியாளர்களையும் போராட்டத்திற்கு ஆதரவாக களத்தில் இருந்த வழக்கறிஞர்கள், சட்டக் கல்லூரி மாணவர்கள், இளைஞர்கள் உள்ளிட்டோரையும் அடாவடித்தனமாக காவல்  துறையின் மூலமாக கைது செய்துள்ள தமிழக அரசின் நடவடிக்கையை DYFI தமிழ்நாடு மாநிலக்குழு வன்மையாக கண்டிக்கிறது.\n\nசமூக நீதியை பேசிக்கொண்டு ஆட்சியை நடத்துகின்ற திமுக அரசாங்கம் இத்தகைய தனியார்மய நடவடிக்கைகளை மேற்கொள்வது கண்டனத்திற்குரியது. 2021ஆம் ஆண்டு சட்டமன்ற தேர்தல் காலத்தில் திமுக அளித்த பணி நிரந்தரம் என்கின்ற வாக்குறுதியை நிறைவேற்ற வலியுறுத்தி தான் தூய்மை பணியாளர்கள் போராடுகின்றனர். இந்தப் போராட்டத்தின் போதே கழிவறை வசதிகளை கூட ஏற்படுத்தி தராமலும், பொய்யான செய்திகளை பரப்புவதன் மூலமும் போராட்டத்தை ஒடுக்க சென்னை மாநகராட்சி முயற்சித்தது. ஆளும் வர்க்கத்தின் இந்த அனைத்து முயற்சிகளையும் எதிர்த்து தான் 13 நாட்களாக தொழிலாளர்கள் போராடினார்கள். போராடுகின்ற தூய்மை பணியாளர்களுக்கு ஆதரவளித்து DYFI - யும் போராட்ட களத்தில் பங்கேற்றது.\n\nநீதிமன்ற உத்தரவு என்கின்ற பெயரில் அமைதியான முறையில் நடைபெற்று வந்த நியாயமான கோரிக்கைகளுக்கான இந்த போராட்டத்தை  13/08/25 நள்ளிரவில் ரவுடிகளை கைது செய்வதைப்போல அடித்து, உதைத்து, படுகாயங்களை ஏற்படுத்தி போராடும் தூய்மை பணியாளர்களையும், ஆதரவாக நின்றவர்களையும் காவல்துறையினர் கைது செய்துள்ளனர். எதிர்த்து கேள்வி கேட்பவர்களை கடுமையாக தாக்கியுள்ளனர். நள்ளிரவில் கைது செய்து நேரடியாக மண்டபத்திற்கு அழைத்துச் செல்லாமல் வாகனத்திலேயே சுற்ற வைத்துள்ளனர். பின்னர் வெவ்வேறு மண்டபத்தில் அடைக்கப்பட்டுள்ளனர். கைது செய்யப்பட்டுள்ள அனைவரையும் இதுவரை விடுதலை செய்யாமல் இருக்கிறது தமிழக காவல்துறை. காவல்துறையின் இந்த ஜனநாயக விரோதப் போக்கு கடுமையான கண்டனத்திற்குரியது. இத்தகைய இழிவான நடவடிக்கையில் ஈடுபட்ட காவல்துறையினர் மீதும் உத்தரவிட்ட காவல் அதிகாரிகள் மீது கடுமையான நடவடிக்கையை தமிழக அரசு முன்னெடுக்க வேண்டும்.\n\n நகரத்தின் வீதிகளை சுத்தம் செய்யும் தூய்மை பணியாளர்களை குப்பைகளைப் போல தூக்கி வீசாமல், போராடுகின்ற தொழிலாளர்களின் நியாயமான கோரிக்கைகளை சென்னை மாநகராட்சி நிறைவேற்ற வேண்டும் என #DYFI வலியுறுத்துகிறது. அரசும், நீதிமன்றமும், நிர்வாகமும் மக்களுக்கானது தானே தவிர கார்ப்பரேட்களுக்கானது அல்ல."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "அமெரிக்காவின் ஏகாதிபத்தியத் தாக்குதல் — டிரம்ப் 50% வரி உயர்வைக் கண்டித்து ஆகஸ்ட் 16 மாநிலம் முழுவதும் DYFI–SFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "13 ஆகஸ்ட் 2025",
+  "iso": "2025-08-13",
+  "img": "assets/images/activities/protests/2025-08-13-us-tariff-protest-call-aug16-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02mNZSHc8QEyTJaPj9qzzTureq1JitDEzghNkkfVMBwDDuuShuosT9qZUan648REVjl/",
+  "page": "activities.html",
+  "sub": "anti-imperialist",
+  "subLabel": "ஏகாதிபத்திய எதிர்ப்பு போரில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கியூபப் புரட்சியின் நாயகன் தோழர் ஃபிடல் காஸ்ட்ரோ நூற்றாண்டுக் கொண்டாட்டம் துவக்கம் — 13 ஆகஸ்ட் 2025",
+  "date": "13 ஆகஸ்ட் 2025",
+  "iso": "2025-08-13",
+  "img": "assets/images/activities/memorial/2025-08-13-fidel-castro-centenary-begins-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02mWK92m5JKGtqPUNBCS536iK5pibVTtDF83JfyTBJJe4ZmTFdvzEt9d75dTBwdFFMl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சென்னை மாநகராட்சித் தூய்மைப் பணியாளர்கள் போராட்டத்திற்கு DYFI முழு ஆதரவு, பங்கேற்பு",
+  "date": "12 ஆகஸ்ட் 2025",
+  "iso": "2025-08-12",
+  "img": "assets/images/activities/protests/2025-08-12-chennai-sanitation-workers-support-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0LexcFAyw8EXdJDctBCW9htC14GCdJ8GWv72xVHyjXY2vdKjCGk2HqU1TGvFAqzr3l/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "ஆகஸ்ட் 12 சர்வதேச இளைஞர் தினம்",
+  "date": "12 ஆகஸ்ட் 2025",
+  "iso": "2025-08-12",
+  "img": "assets/images/activities/movements/2025-08-12-international-youth-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0dv66R2dwVJyj7z6GHDBDN3bvrfPQs68PMwYcmUUvnThKaJfLJj7HtUa9qAgmWDoEl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வாக்குத் திருட்டுக்கு எதிராகப் பேரணி சென்ற A.A.ரஹீம் MP உள்ளிட்ட எதிர்க்கட்சி MPக்கள் கைது — ஒன்றிய அரசுக்குக் கடும் கண்டனம்",
+  "date": "11 ஆகஸ்ட் 2025",
+  "iso": "2025-08-11",
+  "img": "assets/images/activities/protests/2025-08-11-vote-theft-rally-mps-arrested-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02L4LcRhqDQDpkC24RVj6nCG6z2EBEXQDZafrU9ar4fisgVBYkSXEXr9ZAGyXaiKbPl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
   "cat": "conferences",
