@@ -939,20 +939,69 @@ iframe{border:0}
 .obj-source{margin-top:26px;color:var(--muted);font-size:.9rem;font-weight:700;letter-spacing:.02em}
 @media(max-width:640px){.objectives{padding:48px 0 44px}.obj-grid{grid-template-columns:minmax(0,1fr);gap:14px;margin-top:26px}.obj-card{padding:20px 18px 18px}}
 
-/* Mobile header tools fix: search + language on their own row, brand never overlapped */
-.header-tools .tool-btn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+/* Header tools: search + language, theme colours (no default blue) */
+.header-tools .tool-btn{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
+  color:var(--red-dark);border-color:rgba(217,4,41,.28)}
 .header-tools .search-ico{flex:none}
+.menu-btn{-webkit-appearance:none;appearance:none;color:var(--red-dark)}
 @media(max-width:1100px){.bar{flex-wrap:wrap}}
+/* Compact one-row mobile header (2027-01-02): brand left,
+   search + language + menu right, single row at 360-430px */
 @media(max-width:760px){
-  .bar{flex-wrap:wrap;column-gap:10px;row-gap:8px}
-  .brand{order:1;flex:1 1 auto;min-width:0;margin-right:0}
-  .brand b{white-space:nowrap;overflow:visible;text-overflow:clip}
-  .menu-btn{order:2;flex:none}
-  .header-tools{order:3;flex:1 1 100%;margin-left:0;justify-content:flex-end;gap:8px}
-  .header-tools .tool-btn{min-height:44px;padding:8px 16px;font-size:.92rem}
-  .header-tools .search-btn{min-width:44px;justify-content:center;padding:8px 12px}
+  header.site{background:rgba(255,250,245,.94);
+    box-shadow:0 6px 20px rgba(74,2,16,.12)}
+  .bar{flex-wrap:nowrap;column-gap:6px;row-gap:0;
+    padding:8px 12px;min-height:60px}
+  .brand{order:1;flex:0 1 auto;min-width:0;margin-right:0;gap:7px}
+  .brand>span{min-width:0}
+  .brand img{width:38px;height:38px;flex:none;padding:2px}
+  .brand b{font-size:.92rem;letter-spacing:.01em;line-height:1.15;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand small{display:none}
+  .header-tools{order:2;flex:none;margin-left:auto;gap:5px}
+  .header-tools .tool-btn{height:44px;min-height:44px;padding:0 11px;
+    font-size:.82rem;font-weight:800;line-height:1;
+    background:rgba(255,255,255,.82);
+    border:1px solid rgba(217,4,41,.30);
+    box-shadow:0 3px 10px rgba(122,74,62,.14)}
+  .header-tools .search-btn{width:44px;min-width:44px;padding:0;
+    justify-content:center;border-radius:50%}
   .header-tools .search-btn span{display:none}
+  .menu-btn{order:3;flex:none;display:inline-flex;align-items:center;
+    justify-content:center;height:44px;min-height:44px;min-width:0;
+    padding:0 12px;border-radius:999px;white-space:nowrap;
+    font-size:.85rem;font-weight:800;line-height:1;color:#fff;
+    background:linear-gradient(145deg,#e80a30,#a30320);
+    border:1px solid rgba(245,179,1,.65);
+    box-shadow:0 6px 16px rgba(217,4,41,.32)}
+  .menu-btn:active{box-shadow:inset 0 2px 8px rgba(74,2,16,.45)}
   nav.main{order:4}
+}
+@media(max-width:430px){
+  .brand{gap:6px}
+  .brand img{width:34px;height:34px}
+  .brand b{font-size:.78rem;letter-spacing:0}
+  .header-tools .tool-btn{padding:0 9px;font-size:.78rem}
+  .header-tools .search-btn{padding:0}
+  .menu-btn{padding:0 10px;font-size:.8rem}
+}
+@media(min-width:391px) and (max-width:430px){
+  .brand{gap:7px}
+  .brand img{width:36px;height:36px}
+  .brand b{font-size:.84rem}
+  .header-tools .tool-btn{padding:0 11px;font-size:.82rem}
+  .header-tools .search-btn{padding:0}
+  .menu-btn{padding:0 12px;font-size:.85rem}
+}
+@media(max-width:380px){
+  .bar{padding-inline:10px;column-gap:5px}
+  .brand{gap:5px}
+  .brand img{width:33px;height:33px}
+  .brand b{font-size:.7rem;letter-spacing:0}
+  .header-tools{gap:4px}
+  .header-tools .tool-btn{padding:0 8px;font-size:.76rem}
+  .header-tools .search-btn{width:44px;min-width:44px;padding:0}
+  .menu-btn{padding:0 9px;font-size:.78rem}
 }
 
 /* Hero icons-first (2027-01-01): Bhagat + Che portraits at top, slogan slides removed */
