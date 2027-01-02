@@ -12891,6 +12891,94 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "விளையாட்டு வீரர்களின் கனவை விற்றுக் காசாக்க நினைக்காதீர் — சென்னை மாநகராட்சியின் 9 கால்பந்து செயற்கைப் புல் திடல்களைத் தனியாருக்கு வழங்கும் முடிவுக்கு DYFI கண்டனம்",
+  "date": "29 அக்டோபர் 2024",
+  "iso": "2024-10-29",
+  "img": "assets/images/press/2024-10-29-chennai-corporation-football-courts-privatisation-condemnation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid029Tp9PHwPU2dP4fmWtVKd2AYnBDNtJhEmr8GufqzeqE4iB2z6eJKQUvucGaF97Jihl/",
+  "page": "press.html",
+  "body": "விளையாட்டு வீரர்களின் கனைவை விற்று காசாக்க நினைக்காதீர் : சென்னை மாநகராட்சிக்கு இந்திய ஜனநாயக வாலிபர் சங்கம் கண்டனம் \n\nபெருநகர சென்னை மாநகராட்சிக்கு சொந்தமான 9 கால்பந்து செயற்கை புல் விளையாட்டு திடல்களை (Artificial football court) தனியாருக்கு ஒப்பந்த முறையில் வழங்கும், பயணர்களிடம் கட்டணம் (user charge) வசூலிக்கும் மாநகராட்சியின் முடிவினை இந்திய ஜனநாயக வாலிபர் சங்கத்தின் தமிழ்நாடு மாநிலக்குழு கண்டிக்கிறது. \n\nபெருநகர சென்னை மாநகராட்சி அரங்கதுறை, பெருநகர சென்னை மாநகராட்சிக்கு சொந்தமான கால்பந்து செயற்கை புல் விளையாட்டு திடல்களை பராமரித்து வருகிறது. இப்பராமரிப்புப் பணிகளால் மாநகராட்சிக்கு நிதி சுமை ஏற்பட்டுள்ளதாகவும், எனவே நிதி சுமையை குறைக்க நிலையான வருவாய் பகிர்வு (Fixed revenue sharing) அடிப்படையில் தனியாருக்கு online E-Tender முறையில் வழங்கவும், சந்தை விலை விவரத்தின் அடிப்படையில் பயணர் கட்டணம் (user charge) விலை நிர்ணயம் செய்வது என்கிற தீர்மானத்தை மாநகர் மன்றத்தில் இன்று வைக்கிறது. \n\nஏற்கனவே கடந்த ஆண்டு 28/07/2023 அன்று நிறைவேற்றப்பட்ட தீர்மானம் எண். 407/2023 இன்படி பெருநகர சென்னை மாநகராட்சியின் அரங்கத்துறை கட்டுப்பாட்டில் உள்ள விளையாட்டு திடல்களில், மாநகராட்சிக்கு செந்தமான பல இடங்களில் உள்ள டென்னிஸ், டேபிள் டென்னிஸ், ஷெட்டில், பேட்மிட்டன், ஸ்கேட்டிங் போன்றவற்றை தனியாரிடம் ஒப்பந்த முறையில் பராமரிக்கும் மற்றும் பயணர் கட்டணம் பெறவும் தீர்மானம் நிறைவேற்றப்பட்டது. அதன் அடிப்படையில் இப்போதும் நிதி சுமையை காரணம் காட்டி 9 காலபந்து செயற்கை புல் விளையாட்டு திடல்களை (Artificial football court) தனியாருக்கு ஒப்பந்த முறையில் வழங்கவும், பயணர்களிடம் கட்டணம் (user charge) வசூலிக்கவும் முடிவு செய்துள்ளது. \n\nஒருவர் ஒரு மணி நேரத்திற்கு 120 ரூபாய் செலுத்தினால் தான் விளையாட அனுமதி வழங்கப்படும். ஒரு அணியில் அதிகபட்சம் 5 நபர் விதம் ஒரு போட்டியில் 10 நபர்கள் வரை பங்கேற்க ஒரு மணி நேரத்திற்கு 1200 ரூபாய் வசூலிக்கப்படும் எனவும் ஒரு நாளைக்கு 6 மணி நேரம் விளையாட்டு திடலில் விளையாட பணம் கட்டினால் அனுமதி வழங்கப்படும் எனவும் அறிவிப்பு வெளியாகி உள்ளது. இந்த முடிவு சென்னை நகரின் ஏழை, எளிய மாணவர்கள் மற்றும் இளைஞர்களின் விளையாட்டு கனவை சிதைக்கும் நடவடிக்கையாக உள்ளது. ஆண்டுக்கு இதன் மூலம் 93,31,200₹ வருமானம் வர வாயப்பு உள்ளது என முன்வைத்துள்ளது. \n\nவிளையாட்டு வீரர்களின் கனைவை விற்று காசாக்க நினைக்கும் மாநகராட்சியின் இந்த முடிவு மிகவும் கண்டிக்கத்தக்கது. ஏற்கனவே சென்னை மாநகராட்சி பகுதிகளில் உள்ள மக்கள் தொகைக்கு ஏற்ப போதுமான விளையாட்டு திடல்கள், மைதானங்கள் இல்லாத நிலையிலும், பெரும்பாலும் இளைஞர்கள் தங்கள் செல்போன்களில்  ஆன்லைன் விளையாட்டுகளில் மூழ்கி உள்ள சூழலில் மேலும் குறைந்த எண்ணிக்கையில் உள்ள விளையாட்டு திடல்களை  இதுபோன்று தனியாரிடம் ஒப்பந்தம் வழங்குவது என்பது பணம் மற்றும் வசதி படைத்தவர்கள் தான் விளையாட முடியும் என்கிற ஏழை எளிய இளைஞர்களின் விளையாட்டு உரிமையை பறிப்பதாகும்.\n\nஇந்தியா ஒலிம்பிக்கில் தங்கம் பெற முட்டி மோதும் நிலையில் இதுபோன்று முடிவுகள் மேலும் விளையாட்டு வீரர்களை, உண்மையான திறமைகளை புறம்தள்ளுவதாக அமைந்துவிடும்.\nபோதைக்கு எதிராக இளைஞர்களின் மனநிலையை மாற்றுவதற்கு மிகச் சிறந்த ஆயுதமாக விளையாட்டு இருக்கும் நிலையில் இது போன்ற நடவடிக்கைகள் போதையை ஊக்குவிப்பதாக அமையும். \n\nஎனவே, தமிழ்நாடு அரசும், இளைஞர் நலன் மேம்பாட்டு மற்றும் விளையாட்டு துறையும் இந்த விசயத்தில் உடனடியாக தலையிட வேண்டுமென்றும், சென்னை மாநகராட்சியின் விளையாட்டு திடல்களை தனியார் வசம் ஒப்படைக்கும் முடிவினை உடனடியாக திரும்பபெற வேண்டும் என்று இந்திய ஜனநாயக வாலிபர் சங்கத்தின் தமிழ்நாடு மாநிலக்குழு சார்பில் வலியுறுத்துகிறோம். இல்லையெனில் அதை தடுத்து நிறுத்தும் போராட்டத்தினை சென்னை மாநகரம் முழுவதும் வாலிபர் சங்கம் நடத்தும் என்பதையும் தெரிவித்துக் கொள்கிறோம். \n\nஎஸ். கார்த்திக் \nமாநிலத் தலைவர் \nஏ. வி. சிங்காரவேலன்\nமாநிலச் செயலாளர்"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "மதுரை செல்லூரில் மழை வெள்ளத்தால் பாதிக்கப்பட்ட குடும்பங்களுக்கு வீடுகளுக்கே சென்று DYFI தோழர்கள் காலை உணவு வழங்கினர்",
+  "date": "26 அக்டோபர் 2024",
+  "iso": "2024-10-26",
+  "img": "assets/images/activities/service/2024-10-26-madurai-sellur-flood-affected-families-breakfast-relief-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02pUKWPCRSLcMkMe8PiRqWkqeZSGXXTeZLZrAoy5y8ivvZGpGz3PcFB7opTaFvq2iol/",
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "இந்திய அளவில் முதல் முயற்சி — 37 படைப்புகள், 120 பக்கங்கள்: சீத்தாராம் யெச்சூரி நினைவுகள் அடங்கிய இளைஞர் முழக்கம் சிறப்பு நினைவிதழ்",
+  "date": "25 அக்டோபர் 2024",
+  "iso": "2024-10-25",
+  "img": "assets/images/activities/memorial/2024-10-25-sitaram-yechury-memorial-magazine-37-works-120-pages-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02aEUPcd7i1UVrTmgoAcMwF7dXVcRvp5thnoQ6RzuMuSyGn5aJf9Ya6NrRw6e8Wh8cl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "சீத்தாராம் யெச்சூரி வரலாற்றுத் தொகுப்பு இளைஞர் முழக்கம் நினைவிதழைப் பிரகாஷ் காரத்திடம் மாநிலச் செயலாளர் ஏ.வி. சிங்காரவேலன் வழங்கினார்",
+  "date": "22 அக்டோபர் 2024",
+  "iso": "2024-10-22",
+  "img": "assets/images/activities/memorial/2024-10-22-yechury-memorial-magazine-presented-to-prakash-karat-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Xq1dmpKWUr9HQqudBBwdKD86iePyf1kNLg9LqLrfRE44YtGXNttZjCwUTC59SL1Dl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருப்பூர் கந்தசாமி மகப்பேறு மருத்துவமனையில் ஸ்கேன், ஆய்வகம், மருந்து, பயிற்சி பெற்ற ஊழியர்கள் கோரி DYFI திருப்பூர் வடக்கு மாநகரக் குழு கையெழுத்து இயக்கம்",
+  "date": "22 அக்டோபர் 2024",
+  "iso": "2024-10-22",
+  "img": "assets/images/activities/protests/2024-10-22-tiruppur-kandasamy-maternity-hospital-demands-signature-campaign-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02qxvWwuviXw77wvYhGDegKgsLRKvi6inY9K2gVvZqANdQF5EQbRe3cRau8WwjmCcPl/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "சீத்தாராம் யெச்சூரி வரலாற்றை உள்ளடக்கிய இளைஞர் முழக்கம் சிறப்பிதழை ஆர். சச்சிதானந்தம் வெளியிட ஏ.ஏ. ரஹீம் பெற்றுக் கொண்டார்",
+  "date": "19 அக்டோபர் 2024",
+  "iso": "2024-10-19",
+  "img": "assets/images/activities/memorial/2024-10-19-yechury-memorial-magazine-release-sachithanantham-rahim-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02khu7LdK5ktzD2veRKtQF6HtiGfKXnVMBgaiZSVHSUP6uYCcpjh2Ni2BxJFTyjhBql/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ரயில்வே காலிப் பணியிடங்களை ஓய்வு பெற்றவர்களைக் கொண்டு நிரப்பும் ஒன்றிய அரசு ஆணையை எரிக்கும் போராட்டம் பழநி ரயில் நிலையத்தில் ஏ.ஏ. ரஹீம் தலைமையில்",
+  "date": "18 அக்டோபர் 2024",
+  "iso": "2024-10-18",
+  "img": "assets/images/activities/protests/2024-10-18-palani-railway-retired-staff-reengagement-order-burning-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0xQeANfXer6wMo2Dcz1WVQhoCCTaU3rF4nh1M7oNtmu1WyJZShuKLHGH8fLA5S4ZBl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "ரயில்வே காலிப் பணியிடங்களில் ஓய்வு பெற்றவர்களை ஒப்பந்த அடிப்படையில் மீண்டும் பணியமர்த்தும் முடிவுக்கு DYFI கடும் எதிர்ப்பு — அறிக்கை",
+  "date": "18 அக்டோபர் 2024",
+  "iso": "2024-10-18",
+  "img": "assets/images/press/2024-10-18-railway-retired-staff-reengagement-opposition-statement-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0L2A1g7Gz76oZYopadHJ4igQgJP5pK1sZLkfMbrLLfCz3RnNFoTpWW7BuAtU21Edal/",
+  "page": "press.html",
+  "body": "We, the Democratic Youth Federation of India, vehemently oppose the recent decision by the Indian Railways to implement the re-engagement of retired staff against vacant posts on a contractual basis. This policy undermines the potential of our youth and exacerbates the already dire situation of unemployment in the country.\n\nAt a time when the youth unemployment rate is at an alarming high, the government's actions demonstrate a stark disregard for the future of our younger generations. Instead of prioritizing the recruitment of fresh talent to fill existing vacancies, this move favors temporary contracts for retired personnel, effectively sidelining qualified young professionals who are eager to contribute to the nation's progress.\n\nMoreover, this decision represents a dangerous step towards the further formalization of job contractualization, which erodes job security and undermines the rights of workers. By relying on temporary contracts rather than permanent positions, the government is perpetuating a cycle of instability and uncertainty for the workforce, particularly for our youth.\n\nThis policy not only restricts job opportunities but also stagnates innovation and the infusion of new ideas that younger employees bring to the table. The Indian Railways is neglecting its responsibility to empower the next generation and to address the pressing issue of youth unemployment.\n\nThe government must recognize that these actions are not a solution to the crisis at hand. We call for a comprehensive approach to tackle unemployment by actively filling existing vacancies across all departments, including the railways. It is imperative that the government invests in the future of our youth by providing them with meaningful employment opportunities, rather than opting for temporary measures that fail to address the root causes of unemployment.\n\nWe urge all stakeholders to reject this decision and demand a transparent recruitment process that prioritizes the employment of our youth. The future of our country rests on the shoulders of its young people; we must not let outdated policies jeopardize their potential."
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "தமிழகம் முழுவதும் — சாம்சங் தொழிலாளர்களுக்கு ஆதரவாக DYFI–SFI–AIDWA போராட்டம் (18 புகைப்படங்களில் 6)",
@@ -12901,6 +12989,16 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மறைந்த தலைவர் சீத்தாராம் யெச்சூரி நினைவாக இளைஞர் முழக்கம் நினைவிதழ் — 35 படைப்புகள், 100 பக்கங்கள்",
+  "date": "12 அக்டோபர் 2024",
+  "iso": "2024-10-12",
+  "img": "assets/images/activities/memorial/2024-10-12-sitaram-yechury-memorial-magazine-announcement-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02CS9WtLYrGn7yfrzXd6iFwSsgH8EVQhCb9FfZjrMcyHdss7Z8Fk2Ck1URdzoYcTGgl/",
+  "page": "activities.html"
  },
  {
   "cat": "protests",
@@ -12925,6 +13023,324 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "employment",
   "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சாம்சங் தொழிலாளர்களுக்கு ஆதரவாகத் திண்டிவனம் நகரத்தில் ஜனநாயக இயக்கங்கள் சார்பில் கண்டன ஆர்ப்பாட்டத்தில் DYFI தோழர்கள்",
+  "date": "10 அக்டோபர் 2024",
+  "iso": "2024-10-10",
+  "img": "assets/images/activities/protests/2024-10-10-tindivanam-samsung-workers-solidarity-condemnation-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0STmEpCatDimxr5tHQBWkv4A5ztFGUEz1X9hoKdzgC8DWd4wdTPH6U2ShsjAFPB9ml/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "உடுமலையில் கொட்டும் மழையிலும் சாம்சங் நிறுவனத்தையும் துணை போகும் தமிழக அரசையும் கண்டித்து DYFI ஆர்ப்பாட்டம் — காணொளி",
+  "date": "10 அக்டோபர் 2024",
+  "iso": "2024-10-10",
+  "img": "assets/images/activities/protests/2024-10-10-udumalai-samsung-workers-protest-in-pouring-rain-video-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02qxhrBWRAgLhZkJn7qeXqV3ViauqMnyj5K6Uf5TMHt2Ee4gxzq47cjnP9FdEw5QiRl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சங்கம் அமைக்கும் உரிமையைப் பறிக்கும் சாம்சங் நிர்வாகத்தைக் கண்டித்து மதுரை மாநகர் DYFI சார்பாகச் சாம்சங் நிறுவனம் முன்பு முற்றுகைப் போராட்டம்",
+  "date": "10 அக்டோபர் 2024",
+  "iso": "2024-10-10",
+  "img": "assets/images/activities/protests/2024-10-10-madurai-city-samsung-office-siege-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid021xPmaVT3u2MdwWtRaiKvKTsZeDD2RZvAzvyWAp97SAXDzGjTJnMzU66969BC4Keal/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "சே குவேரா — தோழர், புரட்சி",
+  "date": "9 அக்டோபர் 2024",
+  "iso": "2024-10-09",
+  "img": "assets/images/activities/memorial/2024-10-09-che-guevara-comrade-revolution-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02UGiMeydEnfbL2tpaBSBkxN7GAqxDk6AE3km6FiEsQPduvVGedYWRBrnQiXWhPD8Cl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "உலகப் புரட்சியாளர் தோழர் சே குவேரா நினைவு தினம் — அக்டோபர் 9, 1967",
+  "date": "9 அக்டோபர் 2024",
+  "iso": "2024-10-09",
+  "img": "assets/images/activities/memorial/2024-10-09-che-guevara-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Znov8DeqGfz1ZwUmWFUA7tRW6bWYNYNk2dfz2549Xw3t6wzEmWecT4VDeQhFfbWzl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "வீரவணக்கம் தோழர் — DYFI முன்னாள் மாநிலப் பொருளாளர், மத்திய குழு உறுப்பினர் யு.கே. சிவஞானம் மறைவு",
+  "date": "6 அக்டோபர் 2024",
+  "iso": "2024-10-06",
+  "img": "assets/images/activities/memorial/2024-10-06-uk-sivagnanam-former-state-treasurer-death-tribute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0346TLyVvs6BdZuU4PbP69NfmsGALd7BAPDorDdTXeQZdUK7jBE4rwCmFPLThwKLsgl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மகாத்மா காந்தி பிறந்த தினம் — அக்டோபர் 2, 1869",
+  "date": "2 அக்டோபர் 2024",
+  "iso": "2024-10-02",
+  "img": "assets/images/activities/memorial/2024-10-02-mahatma-gandhi-birthday-secularism-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid028dKnrYUZ7KNBEsubC7g9AAyJgLrwkwkGzMcawWCkgtBWXgd5j3aCZ9Qz1S2uKpEpl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "மாநிலம் முழுவதும் 4000 இடங்களில் உள்ளூர் கோரிக்கைகளை முன்வைத்து அக்டோபர் 4, 5, 6 நூதன வடிவங்களில் DYFI போராட்டம் — அழைப்பு",
+  "date": "2 அக்டோபர் 2024",
+  "iso": "2024-10-02",
+  "img": "assets/images/activities/protests/2024-10-02-statewide-4000-places-local-demands-protest-call-oct-4-6-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02mxXNLdrJxuPZ9MweoAieBFkxDB3Vri9BeSwG6KgFZqbztRsiDQubWiTiXv6dLCoal/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "கிராம சபையில் கலந்து கொண்டு உள்ளூர் கோரிக்கைகளை முன்வைத்துத் தீர்மானம் நிறைவேற்றுவோம் — DYFI தமிழ்நாடு மாநிலக்குழு அழைப்பு",
+  "date": "1 அக்டோபர் 2024",
+  "iso": "2024-10-01",
+  "img": "assets/images/activities/movements/2024-10-01-gram-sabha-local-demands-resolution-call-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0xmVy493WKxdc4RvJmLwTy9XunJNM1pJADccQ8yzcP1bJ68wRtcWMxcq5PxkUgHaXl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "செவ்வணக்கம் தோழர் புஷ்பன்",
+  "date": "29 செப்டம்பர் 2024",
+  "iso": "2024-09-29",
+  "img": "assets/images/activities/memorial/2024-09-29-red-salute-comrade-pushpan-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid028z5G9pEdf9PtkcRtkftnVP4iLu6QShqXnPxZ2MqEdfxN9DyY5ULFaxWGWVgP12XBl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தியாகத்தின் அடையாளமாக வாழ்ந்து மறைந்த தோழர் புஷ்பனுக்கு மாநிலத் தலைவர் எஸ். கார்த்திக், மாநிலச் செயலாளர் ஏ.வி. சிங்காரவேலன் அஞ்சலி",
+  "date": "29 செப்டம்பர் 2024",
+  "iso": "2024-09-29",
+  "img": "assets/images/activities/memorial/2024-09-29-pushpan-tribute-state-president-secretary-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Ckby9MTfKvhLZzFPpDTbaP3J4QqMfyPk1rPegHMMPkWg2y3tUEYMYRsNw96gmjPTl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கூத்துப்பரம்பு மண்ணின் போராளி தியாகி புஷ்பனுக்கு DYFI தமிழ்நாடு மாநிலக்குழு சார்பில் வீரவணக்கம்",
+  "date": "29 செப்டம்பர் 2024",
+  "iso": "2024-09-29",
+  "img": "assets/images/activities/memorial/2024-09-29-koothuparamba-fighter-martyr-pushpan-heroic-salute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0r86eaADwwz19qprJnHsdKNv6XQzWi9or9rDqijSpvBgVFN3AuFe212ErY1aJNAmzl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "வீரவணக்கம் தோழர் புஷ்பன் — 1994 நவம்பர் 25 கூத்துப்பரம்பு துப்பாக்கிச் சூட்டில் பாதிக்கப்பட்டு இரத்த சாட்சியாக வாழ்ந்தவர்",
+  "date": "28 செப்டம்பர் 2024",
+  "iso": "2024-09-28",
+  "img": "assets/images/activities/memorial/2024-09-28-pushpan-koothuparamba-1994-firing-blood-witness-tribute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0346nM87CBstVKk7Z7KcdHiN1wzTgRnSzS5e9yHMQMK1PqADTgUANz4HGsXBDvD7RBl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "இந்திய விடுதலைப் போரின் விடிவெள்ளி புரட்சியாளர் பகத்சிங் 117-வது பிறந்த தினம் — அவரின் தியாகத்தை நினைவு கூர்வோம்",
+  "date": "28 செப்டம்பர் 2024",
+  "iso": "2024-09-28",
+  "img": "assets/images/activities/memorial/2024-09-28-bhagat-singh-117th-birthday-remember-sacrifice-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid021faJdHDkvgdgwpeFVzpmcN1633YDozy2FwBRaVrcoVZVGKKscR3amK3H5pKdzkGjl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தோழர் பகத்சிங்கைப் பிறந்த தினத்தில் நினைவு கூர்கிறோம் (பதிவு 2)",
+  "date": "28 செப்டம்பர் 2024",
+  "iso": "2024-09-28",
+  "img": "assets/images/activities/memorial/2024-09-28-remembering-comrade-bhagat-singh-birthday-2-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0RuL1ZF4vLAxDWPUpRnXqaDcfEpfVSZoNCbt3UF2NUojCaLWVdfUHgBZGwUdkknN5l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தோழர் பகத்சிங்கின் 117-வது பிறந்த தினத்தில் நினைவு கூர்கிறோம் (பதிவு 1)",
+  "date": "28 செப்டம்பர் 2024",
+  "iso": "2024-09-28",
+  "img": "assets/images/activities/memorial/2024-09-28-remembering-comrade-bhagat-singh-117th-birthday-1-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0VuQA1ut17gRDpMSNjNf2J9p6RQQAjLEGHHBox5zR4DfHekyEhKzRMgJTVQTEngaQl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மாவீரன் பகத்சிங் 117-வது பிறந்த தினம் — DYFI தமிழ்நாடு மாநிலக்குழு",
+  "date": "28 செப்டம்பர் 2024",
+  "iso": "2024-09-28",
+  "img": "assets/images/activities/memorial/2024-09-28-bhagat-singh-117th-birthday-state-committee-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0UUWWU634V83XoD2zDnd7kYvWVwoY9xcSDPVJ5KwkfPXvnhsjCBmdkj3aYrGFNEPal/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "இலங்கையின் முதல் இடதுசாரி அதிபர் — மார்க்சிய வேட்பாளர் தோழர் அநுரா குமார திசநாயக்கே வெற்றி, புரட்சிகரமான வாழ்த்துகள்",
+  "date": "22 செப்டம்பர் 2024",
+  "iso": "2024-09-22",
+  "img": "assets/images/activities/movements/2024-09-22-sri-lanka-first-leftist-president-anura-kumara-dissanayake-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Kbh9viDU9dcxBsmsARb8SPGsgnprE1BmBPk9DnPYTDjFAbEC3kUUCa7mufyWjH5fl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "பகுத்தறிவுப் பகலவன் தந்தை பெரியாரின் 146-வது பிறந்த தினத்தில் வடசென்னை மாவட்டக்குழு சார்பில் திருவுருவச் சிலைக்கு மாலை அணிவித்து மரியாதை",
+  "date": "17 செப்டம்பர் 2024",
+  "iso": "2024-09-17",
+  "img": "assets/images/activities/memorial/2024-09-17-periyar-146th-birthday-north-chennai-statue-garland-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02dGxSE8mWFVYywWuNTNWHyo9WLasDNXcf5EQYWj4gfW5K8gkYDo6kwzZTidxW4LMWl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "பகுத்தறிவுப் பகலவன் தந்தை பெரியாரின் 146-வது பிறந்த தினத்தில் மயிலாடுதுறையில் திருவுருவச் சிலைக்கு DYFI மாவட்டக்குழு மாலை அணிவித்து மரியாதை",
+  "date": "17 செப்டம்பர் 2024",
+  "iso": "2024-09-17",
+  "img": "assets/images/activities/memorial/2024-09-17-periyar-146th-birthday-mayiladuthurai-statue-garland-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02tVbL46Y3LMZfWeDkCKio7NjPPZATvdm7GRgSeT8TSVkkbnWhv8pbTwytEvQviAePl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கல்வி அறிவும், சுயமரியாதை எண்ணமும், பகுத்தறிவுத் தன்மையுமே தாழ்ந்து கிடக்கும் மக்களை உயர்த்தும் — தந்தை பெரியார் பிறந்த தினம்",
+  "date": "17 செப்டம்பர் 2024",
+  "iso": "2024-09-17",
+  "img": "assets/images/activities/memorial/2024-09-17-periyar-birthday-education-self-respect-rationalism-quote-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02LqLKaSRTjD5dAazPfjW9gAeCdFwzTcZsWKfpcGteTuiNn7uo3q5Zbb2KfkYZUtLRl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மதம் மனிதனை மிருகமாக்கும், சாதி மனிதனைச் சாக்கடையாக்கும் — பகுத்தறிவுப் பகலவன் தந்தை பெரியார் பிறந்த தினம் செப்டம்பர் 17 (பதிவு 2)",
+  "date": "17 செப்டம்பர் 2024",
+  "iso": "2024-09-17",
+  "img": "assets/images/activities/memorial/2024-09-17-periyar-birthday-religion-caste-quote-2-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02FD1mksGsm9TocB2KPv4msnnPsEyApUh5zvjThoxnMwQ3JUjrs5B6CMJLAgxVhXuel/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "மதம் மனிதனை மிருகமாக்கும், சாதி மனிதனைச் சாக்கடையாக்கும் — பகுத்தறிவுப் பகலவன் தந்தை பெரியார் பிறந்த தினம் செப்டம்பர் 17 (பதிவு 1)",
+  "date": "17 செப்டம்பர் 2024",
+  "iso": "2024-09-17",
+  "img": "assets/images/activities/memorial/2024-09-17-periyar-birthday-religion-caste-quote-1-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02EuKdk31PN2tzwkjPm3ySShYr4bv79wyCGSwXDFswoWQ3opcXWAwPmRn5vAQqukHVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "CPIM அகில இந்தியப் பொதுச் செயலாளர் தோழர் சீத்தாராம் யெச்சூரி மறைவு இடதுசாரி, ஜனநாயக இயக்கங்களுக்குப் பேரிழப்பு",
+  "date": "12 செப்டம்பர் 2024",
+  "iso": "2024-09-12",
+  "img": "assets/images/activities/memorial/2024-09-12-sitaram-yechury-death-great-loss-condolence-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ozoHv8EEPZP3DEqvzckDrqkBfxxXnq3N23qPd1ebhtwShDGMB3qvh3F9HKySS71Vl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "செப்டம்பர் 11 மகாகவி பாரதியார் நினைவு தினம் (1882–1921) — காக்கை, குருவி எங்கள் ஜாதி",
+  "date": "11 செப்டம்பர் 2024",
+  "iso": "2024-09-11",
+  "img": "assets/images/activities/memorial/2024-09-11-mahakavi-bharathiyar-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02EJGLRk6dX9asBGhZSpzZd6w34zehPhpUH34fvXaEzuSKgRAEsanRwS7d71CPwfKsl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஒன்றிய அரசே, ஆண்டுக்கு 2 கோடி இளைஞர்கள் வேலைவாய்ப்பு என்னாச்சு — செப்டம்பர் 14 வேலையின்மைக்கு எதிராக நாடு தழுவிய தர்ணாப் போராட்டம்",
+  "date": "8 செப்டம்பர் 2024",
+  "iso": "2024-09-08",
+  "img": "assets/images/activities/protests/2024-09-08-two-crore-jobs-promise-sep-14-unemployment-dharna-call-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0rcVWfcpFVAp3Qo7aMmDP4PcvHnuZVJV8kWb1TfpVne1kqTCknZnvMA4Q11u6hAGxl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "செப்டம்பர் 14 தமிழ்நாடு முழுவதும் வேலையின்மைக்கு எதிராக அகில இந்தியத் தர்ணாப் போராட்டம் — வேலையின்மைக்கு எதிராக அணி திரள்வோம் (பதிவு 3)",
+  "date": "7 செப்டம்பர் 2024",
+  "iso": "2024-09-07",
+  "img": "assets/images/activities/protests/2024-09-07-sep-14-statewide-unemployment-dharna-call-3-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02d3jzucSmvByoRdD7FBSCzbniaYGKhjHpLT3K5Yo1X8T3nZFbJtmFg2mTSUQ8buizl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "செப்டம்பர் 14 தமிழ்நாடு முழுவதும் வேலையின்மைக்கு எதிராக அகில இந்தியத் தர்ணாப் போராட்டம் — வேலையின்மைக்கு எதிராக அணி திரள்வோம் (பதிவு 2)",
+  "date": "7 செப்டம்பர் 2024",
+  "iso": "2024-09-07",
+  "img": "assets/images/activities/protests/2024-09-07-sep-14-statewide-unemployment-dharna-call-2-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xMh5ZyFaMA3d89hvyaExaRYS5QuwuNFZBuFppNYUuuL2Jx6PMLMT54Kc6DfpLRrjl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "செப்டம்பர் 14 தமிழ்நாடு முழுவதும் வேலையின்மைக்கு எதிராக அகில இந்தியத் தர்ணாப் போராட்டம் — வேலையின்மைக்கு எதிராக அணி திரள்வோம் (பதிவு 1)",
+  "date": "6 செப்டம்பர் 2024",
+  "iso": "2024-09-06",
+  "img": "assets/images/activities/protests/2024-09-06-sep-14-statewide-unemployment-dharna-call-1-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Qv6p4b3kbSTbjuLLSJVGojYvhwMS59qigsXtPBsQFprmVmgvEMK1TUHZJvvkZGSxl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வயநாடு இயற்கைப் பேரிடரால் பாதிக்கப்பட்ட மக்களுக்கு DYFI கன்னியாகுமரி மாவட்டம் சார்பில் நிவாரண நிதி ரூபாய் 4 லட்சம் கேரள முதலமைச்சர் பினராயி விஜயனிடம் ஒப்படைப்பு",
+  "date": "6 செப்டம்பர் 2024",
+  "iso": "2024-09-06",
+  "img": "assets/images/activities/service/2024-09-06-wayanad-disaster-relief-fund-4-lakh-kanniyakumari-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0wv2aeL9bmy8uu1uxwswoW8krN65CbbkEUYgNMpcMi4RyeN5dCyFLdZ9CxHre5pt9l/",
+  "page": "activities.html",
+  "sub": "flood-relief",
+  "subLabel": "வெள்ள நிவாரணப் பணிகளில் DYFI"
  },
  {
   "cat": "protests",
