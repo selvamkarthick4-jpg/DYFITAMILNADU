@@ -11312,6 +11312,104 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "நாகப்பட்டினத்தில் இருந்து தாம்பரம் வரை செல்லும் கம்பன் விரைவு இரயிலை எக்மோர் வரை இயக்க வலியுறுத்தி நாகை இரயில் நிலையத்தில் DYFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "30 ஏப்ரல் 2025",
+  "iso": "2025-04-30",
+  "img": "assets/images/activities/protests/2025-04-30-nagapattinam-kamban-express-egmore-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02JV9bDiGW3uptqWwQsAHtKVsD4LfvzLXQnY6mtzLpbnfc9QU7AZRYnjmL3kuki4xol/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருச்சி முக்கொம்பு பூங்காவைத் தனியாரிடம் ஒப்படைக்கும் அறிவிப்பைத் திரும்பப் பெற வலியுறுத்தி DYFI திருச்சி மாநகர் மாவட்டம் அந்தநல்லூர் ஒன்றியக்குழு கண்டன ஆர்ப்பாட்டம்",
+  "date": "27 ஏப்ரல் 2025",
+  "iso": "2025-04-27",
+  "img": "assets/images/activities/protests/2025-04-27-trichy-mukkombu-park-privatisation-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0351kQMAbnJFgRN3qRqThzB3pBKmSnFmNcmMH8mx5c8TCb5H8vjfBMXhDS1c9qnAvUl/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI கள்ளக்குறிச்சி மாவட்டம் சங்கராபுரம் இடைக்கமிட்டி கொசப்பாடி கிளை மாநாடு — கிளைத் தலைவராகப் பகத்சிங், கிளைச் செயலாளராக வெற்றி தேர்வு",
+  "date": "27 ஏப்ரல் 2025",
+  "iso": "2025-04-27",
+  "img": "assets/images/activities/conferences/2025-04-27-kallakurichi-kosapadi-branch-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid028tcZ1gVuEz3XnzdU5BEQyWxMCAUgCni2Pnat51ZtwcvvtcJYmUMkRsS6cgD5cfh9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "ஜம்மு காஷ்மீரில் தீவிரவாதிகள் துப்பாக்கிச் சூட்டில் உயிரிழந்தவர்களுக்குத் தமிழ்நாட்டின் பல மாவட்டங்களில் DYFI மெழுகுவர்த்தி ஏந்தி அஞ்சலி கூட்டம்",
+  "date": "25 ஏப்ரல் 2025",
+  "iso": "2025-04-25",
+  "img": "assets/images/activities/memorial/2025-04-25-pahalgam-candlelight-tribute-districts-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02KtWZQhYbgrWPCfci2k31gzvLm5dQk678SWaFZZsJw3Mr27Z5Pmhr7y8sqQK11aytl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "உதகையில் சட்டவிரோதமாகத் துணைவேந்தர்கள் மாநாடு நடத்துவதைக் கண்டித்து ஆளுநர் ஆர்.என். ரவியை முற்றுகையிட்ட DYFI தோழர்கள் கைது",
+  "date": "25 ஏப்ரல் 2025",
+  "iso": "2025-04-25",
+  "img": "assets/images/activities/protests/2025-04-25-ooty-governor-rn-ravi-siege-vc-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02KfBnhyU6Rm18TZEzW2GJJ5UDNWWGePtCdPeB8Sjak3GRkC5HU2v6AfMRgjSBEuDnl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "ஜம்மு காஷ்மீர் பஹல்காமில் பயங்கரவாதிகளால் சுட்டுக் கொல்லப்பட்ட அப்பாவிப் பொதுமக்களுக்குத் தமிழ்நாடு முழுவதும் DYFI மெழுகுவர்த்தி ஏந்தி அஞ்சலி",
+  "date": "24 ஏப்ரல் 2025",
+  "iso": "2025-04-24",
+  "img": "assets/images/activities/memorial/2025-04-24-pahalgam-candlelight-tribute-statewide-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0WuVwfjQ71bTGjPXHhYotBirC9f3VykZYsn6rJWcf1Z1e7P9ARpgKu8waaSmCukDkl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "ஜம்மு காஷ்மீர் பஹல்காம் பகுதியில் பயங்கரவாதத் தாக்குதல் — DYFI கடும் கண்டனம்",
+  "date": "23 ஏப்ரல் 2025",
+  "iso": "2025-04-23",
+  "img": "assets/images/activities/protests/2025-04-23-pahalgam-terror-attack-condemnation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ZtACyh6XVWph74n4mvmKHpvAFxPVMytGDy7fycPBSqwJSJQLJMkEgtBbUCbLPxhql/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "வீரத் தியாகி தோழர் லீலாவதி நினைவுதினம் — ஏப்ரல் 23, 1997",
+  "date": "23 ஏப்ரல் 2025",
+  "iso": "2025-04-23",
+  "img": "assets/images/activities/memorial/2025-04-23-leelavathi-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid032jVjCyFoszsu744Y6r8wNXoY3pPtn5wrPBeyasW4US8JrptYsvkZmeZGYtmM794tl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "புரட்சிப்பாதையில் கைத்துப்பாக்கிகளை விடப் பெரிய ஆயுதங்கள் புத்தகங்களே — ஏப்ரல் 23 உலகப் புத்தக தினம்",
+  "date": "23 ஏப்ரல் 2025",
+  "iso": "2025-04-23",
+  "img": "assets/images/activities/culture/2025-04-23-world-book-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ppQyPFesKQkR6m528jGi6exdCKNZv3PDdRJwKzm773QsdUwUdvxZeT56gKwJBCVbl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "தருமபுரி மாவட்டம், பாலக்கோடு–காரிமங்கலம் வட்டக்குழு — அண்ணல் அம்பேத்கர் பிறந்த நாள் இரத்ததான முகாம் (பாலக்கோடு)",
@@ -11322,6 +11420,70 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "DYFI தருமபுரி மாவட்டம் பாலக்கோடு-காரிமங்கலம் வட்டக்குழு சார்பில் அம்பேத்கர் பிறந்த நாளை முன்னிட்டுப் பாலக்கோட்டில் இரத்ததான முகாம்",
+  "date": "14 ஏப்ரல் 2025",
+  "iso": "2025-04-14",
+  "img": "assets/images/activities/service/2025-04-14-dharmapuri-palacode-ambedkar-blood-camp-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02vAa5z4jujEzZiyCzvET7j4MzTv3mVYEyfWQFAJY49V5dy3YJCrU2h2M6DmbLHw8dl/",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "2025 ஏப்ரல் 14 — டாக்டர் அம்பேத்கர் பிறந்த தினம் (1)",
+  "date": "14 ஏப்ரல் 2025",
+  "iso": "2025-04-14",
+  "img": "assets/images/activities/memorial/2025-04-14-ambedkar-birthday-1-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02cmuYQE1TJfU67XRAcGBJrRqoBZJNn3XeHxQ4txF9FWevyMmXbG8ZpSeoGTmYm1X7l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "2025 ஏப்ரல் 14 — டாக்டர் அம்பேத்கர் பிறந்த தினம் (2)",
+  "date": "14 ஏப்ரல் 2025",
+  "iso": "2025-04-14",
+  "img": "assets/images/activities/memorial/2025-04-14-ambedkar-birthday-2-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0cU773BFFaE3YKxdTxc5vDAepUfb6HeAYdPDyUFkrCXEEKGawq6szwoVrwFZBeSdtl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தோழர் கரிசல் குயில் கிருஷ்ணசாமி மறைவு — DYFI ஆழ்ந்த இரங்கல்",
+  "date": "11 ஏப்ரல் 2025",
+  "iso": "2025-04-11",
+  "img": "assets/images/activities/memorial/2025-04-11-karisal-kuyil-krishnasamy-death-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Eegq1eEV87b65enbRidZReQdh9fuxSo9shAW8LigdYosfpxVdnGhHrxnkicy9U3Tl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கேரளம் பாலக்காடு மாற்றுத்திறனாளிகள் திறன் மையத்திற்கு ஹெட்கேவர் பெயர் வைப்பதற்கு எதிர்ப்புத் தெரிவித்து DYFI போராட்டம்",
+  "date": "11 ஏப்ரல் 2025",
+  "iso": "2025-04-11",
+  "img": "assets/images/activities/protests/2025-04-11-palakkad-hedgewar-name-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0ZcsUrYLExCB84xzKDds9rJdHrkMzoF8W6dP7L7EhLzZUYNNn5y4zGYaZZWpXDpXhl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "ஒரு பெண்ணுக்குக் கல்வி கற்பித்தால் ஒரு முழுக் குடும்பத்திற்கும் கல்வி கற்பிப்பீர்கள் — மகாத்மா ஜோதிபா பூலே பிறந்ததினம் ஏப்ரல் 11",
+  "date": "11 ஏப்ரல் 2025",
+  "iso": "2025-04-11",
+  "img": "assets/images/activities/memorial/2025-04-11-jyotiba-phule-birthday-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid066f3DamPjuFg1PoBdEeijhSNtqdvMxj4c19S6pUqVk1Zijy4NwXCpfJTP8YWx4Vvl/",
+  "page": "activities.html"
  },
  {
   "cat": "protests",
@@ -11336,6 +11498,73 @@ window.DYFI_FEED=[
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "movements",
+  "label": "இயக்கங்கள்",
+  "title": "பகத்சிங், ராஜகுரு, சுகதேவ் நினைவு தினத்தையொட்டித் திண்டிவனம் பகுதியில் சுமார் 10 கிராமங்களில் DYFI புதிய கிளைகள் துவக்கம் — கீழ்சேவூரில் மாபெரும் பொதுக்கூட்டம்",
+  "date": "24 மார்ச் 2025",
+  "iso": "2025-03-24",
+  "img": "assets/images/activities/movements/2025-03-24-tindivanam-new-branches-bhagat-singh-memorial-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02KJexjsaTtntxJQvYTQcqfsmfwuzNxdkNFgYFdUumExfhP6YVqmGRjNkDoc7b8AZkl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "RRB CBT 2 தேர்வைத் தமிழக மாணவர்களுக்குத் தமிழ்நாட்டிலேயே தேர்வு மையம் அமைத்துத் தர வலியுறுத்தி மாநிலம் முழுவதும் ஒன்றிய ரயில்வே அமைச்சருக்குத் தபால் மற்றும் மெயில் அனுப்பும் போராட்டம்",
+  "date": "17 மார்ச் 2025",
+  "iso": "2025-03-17",
+  "img": "assets/images/activities/protests/2025-03-17-rrb-cbt2-exam-centre-post-mail-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0EGX5CxZVwFgnXvohJy8VGkysDEYuG9Ux3pv6Ew4V1wMC6QcaaVWNXXxZRRrR5esRl/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தமிழக மாணவர்களுக்குத் தமிழ்நாட்டிலேயே தேர்வு மையம் அமைத்துக் கொடு — RRB",
+  "date": "17 மார்ச் 2025",
+  "iso": "2025-03-17",
+  "img": "assets/images/activities/protests/2025-03-17-rrb-exam-centre-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0Hz6ks2QcYANGBYHPRtVLR9Uw7EzBusswzgUzC2HjCMNEXe2dLrATpENgwctNYtV6l/",
+  "page": "activities.html",
+  "sub": "employment",
+  "subLabel": "வேலைவாய்ப்பிற்கான போராட்டங்களில் DYFI"
+ },
+ {
+  "cat": "press",
+  "label": "பத்திரிகை செய்திகள்",
+  "title": "பத்திரிக்கைச் செய்தி — ரயில்வே தேர்வு வாரிய CBT தேர்வு 2-ஐத் தமிழ்நாட்டு இளைஞர்கள் அனைவரும் எழுதும் வகையில் தேர்வு மையத்தைத் தமிழ்நாட்டிலே அமைத்திட வேண்டும்",
+  "date": "16 மார்ச் 2025",
+  "iso": "2025-03-16",
+  "img": "assets/images/press/2025-03-16-press-rrb-cbt2-exam-centre-tamil-nadu-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid08GaMbFyY9fphn5hpWrojoirxkFhkRiB1JYVsxNgkFbdvxnc2CH3ykwtCt4ap7JQ1l/",
+  "page": "press.html",
+  "body": "*இந்திய ஜனநாயக வாலிபர் சங்கம்* *தமிழ்நாடு மாநில குழு*\n\n* *பத்திரிக்கை செய்தி* \n\n \n*இந்திய ஜனநாயக வாலிபர் சங்கத்தின் மாநில தலைவர் எஸ். கார்த்திக் \nமாநில செயலாளர் ஏ.வி சிங்காரவேலன் ஆகியோர் விடுத்துள்ள அறிக்கையில்...\n\n *ரயில்வே தேர்வு வாரியத்தால் நடத்தப்படும் சி.பி.டி தேர்வு 2 ஐ தமிழ்நாட்டின்   இளைஞர்கள் அனைவரும் தேர்வு எழுதக்கூடிய வகையில் தேர்வு மையத்தை தமிழ்நாட்டிலே அமைத்திட வேண்டும்*\n\nரயில்வே தேர்வு வாரியத்தால் நடத்தப்படும் லோகோ பைலட் (ரயில் ஓட்டுனர்) காலி இடங்களுக்கான தேர்வை ரயில்வே தேர்வு வாரியம் (RRB) நடத்தும் கணினி அடிப்படையிலான (computer Bosed Test)\nதேர்வு 1ல் தமிழகத்தைச் சேர்ந்த 6000க்கும் மேற்பட்ட இளைஞர்கள் தேர்ச்சி பெற்றுள்ளனர். அவர்களுக்கான சிபிடி தேர்வு 2 ஐ வருகின்ற மார்ச் 19ஆம் தேதி ரயில்வே தேர்வு வாரியம் நடத்த உள்ளது. இத்தேர்வை எழுதுவதற்கான தேர்வு மையங்கள் பெரும்பாலான மையங்கள் தமிழ்நாட்டிற்கு வெளியே அண்டை   மாநிலங்களில் ,  1500 க்கும்  மேற்பட்ட கிலோமீட்டர் பயணம் செய்து எழுதுவது போல் தேர்வு மையம் அமைக்கப்பட்டுள்ளது.\n\nஇதனால் தமிழ்நாட்டு இளைஞர்கள் நீண்ட பயணம் செய்து தேர்வு எழுத முடியாத சூழலும், மேலும் நிதிச் சுமையும் கடுமையான அலைச்சல் மற்றும் மன உளைச்சலுக்கு ஆளாக கூடிய நிலைமையை உருவாக்கியுள்ளது எனவே ஒன்றிய ரயில்வே அமைச்சகம் குறிப்பாக ரயில்வே அமைச்சர் அஸ்வினி வைஷ்ணவ் உடனடியாக இதன் மீது தலையீடு செய்து தமிழ்நாட்டு இளைஞர்கள் தமிழ்நாட்டுக்குள்ளேயே தேர்வு எழுதக்கூடிய வகையில் மையங்களை மாற்றி அமைத்திட வலியுறுத்தி நாளை 17/03/2025 தமிழ்நாட்டின் அனைத்து மாவட்டங்களிலும் 10க்கும் மேற்பட்ட மையங்களில் தபால் நிலையங்களில் தபால் அனுப்பக்கூடிய போராட்டமும் மேலும் ரயில்வே அமைச்சருக்கு உடனடியாக  தகவல் கிடைக்க கூடிய வகையில் மெயில் அனுப்பக்கூடிய இயக்கத்தையும் ஒருசேர நடத்திடுமாறு இந்திய ஜனநாயக வாலிபர் சங்கம் தமிழ்நாடு மாநில குழு சார்பாக கேட்டுக்கொள்கிறோம்."
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "செங்கம் அரசு தலைமை மருத்துவமனையில் மருத்துவர்கள் இல்லாமல் நோயாளிகளை அலைகழிக்கும் நிர்வாகத்தைக் கண்டித்து DYFI பேரணி மற்றும் நூதனக் கண்டன ஆர்ப்பாட்டம்",
+  "date": "14 மார்ச் 2025",
+  "iso": "2025-03-14",
+  "img": "assets/images/activities/protests/2025-03-14-chengam-govt-hospital-doctors-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0FynrBBcdpraT2ahMMRCc7JMbaKKVRPBbDhHMCeLE914UQvC7zbMiksmwzpG7CacAl/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "DYFI தியாகி இரத்தினசாமியின் 23-வது நினைவுதின நிகழ்வில் திருப்பூர் மாவட்டக்குழு சார்பில் அஞ்சலி",
+  "date": "14 மார்ச் 2025",
+  "iso": "2025-03-14",
+  "img": "assets/images/activities/memorial/2025-03-14-tiruppur-rathinasamy-martyr-memorial-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid033SEMZL8eKeCiSLfiSZ1VU5m5hBPv4qsEdNbj5kWrmj28eufk1BqCr2jyPFpheTgil/",
+  "page": "activities.html"
+ },
+ {
   "cat": "service",
   "label": "சேவைப் பணிகள்",
   "title": "கரூர் அரசு மருத்துவக் கல்லூரி இரத்த தான முகாம் (போதை கலாச்சாரத்திற்கு எதிராக)",
@@ -11346,6 +11575,68 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "blood",
   "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "போதை கலாச்சாரத்திற்கு எதிராக DYFI சார்பில் கரூர் அரசு மருத்துவக் கல்லூரியில் இரத்ததான முகாம்",
+  "date": "10 மார்ச் 2025",
+  "iso": "2025-03-10",
+  "img": "assets/images/activities/service/2025-03-10-karur-medical-college-blood-camp-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid067XiHCobAd8ryvtZTsgVc5rVJUZeKN9MXPizH2qvsE35aKZTCGzT17NYYVigwP5ql/",
+  "page": "activities.html",
+  "sub": "blood",
+  "subLabel": "இரத்ததான பணியில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "DYFI சிவகங்கை மாவட்டப் பொருளாளர் தோழர் இன்னாசி ராஜா திடீர் மறைவு — பிரியாவிடை",
+  "date": "9 மார்ச் 2025",
+  "iso": "2025-03-09",
+  "img": "assets/images/activities/memorial/2025-03-09-sivagangai-innasi-raja-death-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid032QbuyugoGjW7y3tF88q5a2HjQnPTwuc2zkxcPSRtvcxtARmiDmFKLSJ4CGvPKdJBl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "மங்கையராய் பிறப்பதற்கு நல்ல மாதவம் செய்திடல் வேண்டுமம்மா — சர்வதேச மகளிர் தின வாழ்த்துகள்",
+  "date": "8 மார்ச் 2025",
+  "iso": "2025-03-08",
+  "img": "assets/images/activities/culture/2025-03-08-international-womens-day-greetings-1-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02fECzCJRnyQNHxstiUHgmzkKN5Ksxt4sTiFp9incRoxzF75ahN8H2zTivH5s4Uyt2l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சம வேலைக்குச் சம ஊதியம், சம மரியாதை, சம பாதுகாப்பு — மார்ச் 8 சர்வதேச உழைக்கும் மகளிர் தினம்",
+  "date": "8 மார்ச் 2025",
+  "iso": "2025-03-08",
+  "img": "assets/images/activities/culture/2025-03-08-international-working-womens-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0qNXJqJ5sXhX9whtSG47dax68x8ymaPwT8cbVTapyTMukE4XHbqVdate9yxGhpF5Yl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தமுஎகச மாநிலத் துணைத்தலைவர் கவிஞர் நந்தலாலா மறைவு — DYFI இரங்கல்",
+  "date": "4 மார்ச் 2025",
+  "iso": "2025-03-04",
+  "img": "assets/images/activities/memorial/2025-03-04-poet-nandhalala-death-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02h9iAbzNazp45XUUhsRDkf1yeXULrp5RFBkfapkX839dmRQN7a2MYPbHd9bFnMTkkl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "11, 12 அரசு பொதுத்தேர்வு எழுதும் மாணவர்கள் அனைவருக்கும் வாழ்த்துகள்",
+  "date": "3 மார்ச் 2025",
+  "iso": "2025-03-03",
+  "img": "assets/images/activities/culture/2025-03-03-public-exam-students-wishes-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031GkQ9hahU1pJuftuKhKZ3uNTjbjsM8ABjWEXWREeGn2ppQAcvsmF3za82L2bHXoKl/",
+  "page": "activities.html"
  },
  {
   "cat": "conferences",
