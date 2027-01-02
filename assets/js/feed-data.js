@@ -8233,6 +8233,326 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "அரசியலமைப்புச் சட்டத்தைப் பாதுகாப்போம் கருத்தரங்கில் முன்னாள் நீதிபதி சந்துரு — 18-வது மாநில மாநாடு (18:59)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-justice-chandru-constitution-seminar-1859-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0YQkxXfS2n23LXHEvkWTePzHjiZs3H3hNeMoUpFqAnjB2tcXiGVkpD2bJugGcjeDwl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "அரசியலமைப்புச் சட்டத்தைப் பாதுகாப்போம் கருத்தரங்கில் முன்னாள் நீதிபதி சந்துரு — 18-வது மாநில மாநாடு (18:54)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-justice-chandru-constitution-seminar-1854-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0wHLJ2EZKqxJKwHR7Q4hGd4H6mYth6gYg1k9p2gbd49p7xoWbLcp5hgj7CetLwBVCl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு தீர்மானம் 1 — தனியார் துறையில் இடஒதுக்கீடு வழங்கிட வலியுறுத்தி தீர்மானம்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-state-conference-resolution-1-private-sector-reservation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0oQj4Wt1cL2ebB8rP66eKB2ikZbxqrSub8vkWncCqhrauvRzbd95HDSqMtmaKZEgkl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு, சமர் புரியும் வரலாறு — DYFI 18-வது மாநில மாநாடு (காணொளி, 17:18)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-samathuva-tamilnadu-history-video-1718-01.webp",
+  "fb": "https://facebook.com/reel/782799337858858/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் SFI மாநிலச் செயலாளர் தோழர் சம்சீர் அகமது வாழ்த்துரை",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-sfi-sameer-ahmed-greetings-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02FJUTTmNWLkuBog63oDD38dUrHNbomS97zGsfSqpunzD8iaPzLdF4JJrLkG5UALryl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு, சமர் புரியும் வரலாறு — DYFI 18-வது மாநில மாநாடு (17:00)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-samathuva-tamilnadu-history-1700-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02h6m9GWzfvvYCru6mxojmhpF7F72tVmoAakDkDYHLGUHnMDUSQTQPXBLu62ppjGjtl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மத்திய சென்னையிலிருந்து கொண்டுவரப்பட்ட வேலை உரிமைச் சுடரை மாநிலச் செயலாளர் தோழர் ஏ.வி. சிங்காரவேலன் பெற்றுக்கொண்டார் — 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-employment-rights-flame-central-chennai-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0wjSAWfwTioNH1v8gTJUWDdam5ChGcgRcVJ5p5VEAC8cbpqAskDZoFTGr9iwRU34Al/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு வரவேற்புக் குழுத் தலைவர் தோழர் இ. சேகர் வரவேற்புரை",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-reception-committee-e-sekar-welcome-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid026bhr92zBR1deZnY7yWM7cv4cRKnXyrH6scDkqyDQrCUbitAn2CxtapkJYQvmfnmMl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "நினைவுச் சுடர் — DYFI 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-memorial-flame-video-01.webp",
+  "fb": "https://facebook.com/reel/1577534136463043/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "தியாகம் போற்றுவோம் — DYFI 18-வது மாநில மாநாடு (காணொளி)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-honour-sacrifice-video-01.webp",
+  "fb": "https://facebook.com/reel/4196763873929703/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "எந்தச் சூழலையும் சவால்களையும் தமிழகத்தில் DYFI எதிர்கொள்ளும் — சு.பொ. அகத்தியலிங்கம், முன்னாள் மாநிலச் செயலாளர் (14:39)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-agathiyalingam-dyfi-face-challenges-1439-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid029uogVXZkRH2crigMesWAKSQawfVg8cTQoDdZda4GNXtyqf5Vipn1ST6n8BLWZTZil/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு, சமர் புரியும் வரலாறு — DYFI 18-வது மாநில மாநாடு (காணொளி, 14:16)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-samathuva-tamilnadu-history-video-1416-01.webp",
+  "fb": "https://facebook.com/reel/838000838565336/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "தமிழகத்தில் சாதி இருக்கிறது என்றால் அது மனித சாதி மட்டுமே, இதை DYFI உரக்கப் பேசும் — ஏ.ஏ. ரஹீம் MP, அகில இந்தியத் தலைவர்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-aa-rahim-human-caste-quote-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031zo36VWq3ois652Mhd58CetiPCdrwz4aGuehSXCNRkPw1MkDUgJhBePAj6ZN3MwLl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மாநாடு வளாகத்தில் அமைக்கப்பட்டுள்ள தியாகிகள் கண்காட்சியை முன்னாள் மாநிலச் செயலாளர் தோழர் சு.பொ. அகத்தியலிங்கம் பார்வையிட்டார் — 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-exhibition-agathiyalingam-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0jFvBRzpZGzfJMy8DrSGg57MLbBLVLuwwm3dkCNLPbyR4b9G1tevbQfXC7JKdscSul/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் அகில இந்தியத் தலைவர் தோழர் ஏ.ஏ. ரஹீம் துவக்கவுரை",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-aa-rahim-inaugural-address-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid035xgVu7ERGXGmAnkAnAnZxKWVbuoZ5h1oqL9zRLr8A95D4TP6XFCrHKR6ya5k8ueLl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் அமைப்பின் ஸ்தாபனக் கொடியை மாநிலத் தலைவர் தோழர் எஸ். கார்த்திக் ஏற்றி வைத்தார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-flag-hoisting-s-karthik-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02s4hgWGh6hdJRwnVYHMJ87HU5uxq2LuAEeJfY896aL2cMC1sLnkFBb1zp7whtknuVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தியாகிகள் நினைவு ஸ்தூபிக்கு மாநிலத் தலைவர் தோழர் எஸ். கார்த்தி அஞ்சலி செலுத்தினார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-memorial-tribute-s-karthi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Zx6EkzGQum2oE6KErvWLNcWJTMMJpZmPKCW42MLifMZMeN7dgZG6rz82V6PMMVTvl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தியாகிகள் நினைவு ஸ்தூபிக்கு மாநிலச் செயலாளர் தோழர் ஏ.வி. சிங்காரவேலன் அஞ்சலி செலுத்தினார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-memorial-tribute-singaravelan-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0xpzfJdCJ2xrkqLxjzBktU4BaeQvEj9Ux2tydsZmLvXw7BodVvkStLZozdSJpry8sl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தியாகிகள் நினைவு ஸ்தூபிக்கு முன்னாள் மாநிலச் செயலாளர் தோழர் சு.பொ. அகத்தியலிங்கம் அஞ்சலி செலுத்தினார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-memorial-tribute-agathiyalingam-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid037tJ1gzvzDmLXfDwS8GUZFNHHWS3G4TtYTqbiG1i4V8d4Q2kx4qiR1jrgBTw5SkfGl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தியாகிகள் நினைவு ஸ்தூபிக்கு மத்திய செயற்குழு உறுப்பினர் தோழர் ஜெய்க் சி. தாமஸ் அஞ்சலி செலுத்தினார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-memorial-tribute-jaick-thomas-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0emT9Sdn57dxsPxJPHL6Hp67LR6ZfJA6ob6gWYFdEm7exT9bK7PGNqHVeihuP2gUGl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் தியாகிகள் நினைவு ஸ்தூபிக்கு அகில இந்தியத் தலைவர் தோழர் ஏ.ஏ. ரஹீம் அஞ்சலி செலுத்தினார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-martyrs-memorial-tribute-aa-rahim-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid022dbia1m3LksNcZq23WHAqcZwYcU275g8WihVeDV2pV39p4d5kcBLpxx9Zsxsr3QXl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "எந்தச் சூழலையும் சவால்களையும் தமிழகத்தில் DYFI எதிர்கொள்ளும் — சு.பொ. அகத்தியலிங்கம், DYFI முன்னாள் மாநிலச் செயலாளர் (13:06)",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-agathiyalingam-dyfi-face-challenges-1306-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid034adZjneicLK7BEE4ZVTtb5fZEDZTZnkSTrzRrW1BmFTUgd6j2VwuD2NkUXVz4sjbl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் மாநிலத் தலைவர் எஸ். கார்த்தி தலைமையுரை",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-s-karthi-presidential-address-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid07rYqNfw7udcKszqFusQmXR6dGxWASZhggEcWGZncAzHeg92Es4aXdpFsvip5Yui9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு அஞ்சலித் தீர்மானம், ஓசூர்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-condolence-resolution-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid031CbgAmGAMBaGtLu7cuEATU1ZrJmZ5SVG42MthADn7zYT3G27p3m7ZrLKED1WMP77l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாட்டில் சென்னை மாற்று ஊடக மையத்தின் விண்ணதிரப் போர்ப் பறை முழக்கம்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-chennai-alternative-media-parai-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0uG3NtZyNmvAM3p9aNEFFnwGuuE9qViN7EnxQpu6qfKCJpKN8Hxqg8giBuFpSVD75l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கடலூரிலிருந்து கொண்டுவரப்பட்ட தியாகிகள் குமார், ஆனந்தன் நினைவு போதைக்கு எதிரான போராட்டச் சுடரை மாநில இணைச் செயலாளர் தோழர் செல்வராஜ் பெற்றுக்கொண்டார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-anti-drug-flame-cuddalore-selvaraj-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02o6rLsKbYRZHoAfEF3tUJ7S6idicEwtqptJJhywrit9z8BA4wMnLqs2NeZGq4aMCl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "மதுரை மாவட்டம் அரிட்டாபட்டி கிராமத்திலிருந்து கொண்டுவரப்பட்ட சுற்றுச்சூழல் சுடரை திண்டுக்கல் நாடாளுமன்ற உறுப்பினர் தோழர் ஆர். சச்சிதானந்தன் பெற்றுக்கொண்டார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-environment-flame-arittapatti-sachithanantham-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02apDdU1gy2rho6PbSu9cF4vbms2gFW35bTivdXoAyztbx8trg3iU831Q31kWRF5hyl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "சாதி ஆணவப் படுகொலைக்கு எதிரான தூத்துக்குடி கவின் நினைவுச் சுடரை மாநிலப் பொருளாளர் தோழர் எஸ். பாரதி பெற்றுக்கொண்டார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-kavin-memorial-flame-thoothukudi-bharathi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02LSqTHTJneTqM9pQ5cdk6vow4B8en7GkudTrxZSMbfuYkmT71S83kPDABqjwwTPBMl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "வடசென்னையிலிருந்து கொண்டுவரப்பட்ட பாலியல் ஒடுக்குமுறைக்கு எதிரான பாலின சமத்துவச் சுடரை மாநிலத் துணைத் தலைவர் தோழர் சந்துரு பெற்றுக்கொண்டார்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-gender-equality-flame-north-chennai-chandru-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02MQrtfRVAu6xHqHkqXCV2v8d3cPYZMzg41CjeRiXCXM4jiTpaVHCKk8ET4sThM2XEl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "வடலூரிலிருந்து கொண்டுவரப்பட்ட வள்ளலார் நினைவு சமத்துவச் சுடரை அகில இந்தியத் தலைவர் தோழர் ஏ.ஏ. ரஹீம் பெற்றுக்கொண்டார் — 18-வது மாநில மாநாடு",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-vallalar-equality-flame-vadalur-rahim-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0317FJQqHCrk9quMeKgXd2ogLSN6ScYQEzTCrCHmUHZXAiuHDtQjY2TDsSw2dD2mHpl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு இளைஞர்களின் எழுச்சிப் பேரணி, ஓசூர்",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-youth-upsurge-rally-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0u6KfFmSXzLnKoq7khMZTXqD9rFz6GUkGiKoCNn3kvbRtxnmkcG8fmYZqnwvPHdvSl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு பொதுக்கூட்டத்தில் அகில இந்தியத் தலைவர் தோழர் ஏ.ஏ. ரஹீம் சிறப்புரை",
+  "date": "13 அக்டோபர் 2025",
+  "iso": "2025-10-13",
+  "img": "assets/images/activities/conferences/2025-10-13-aa-rahim-public-meeting-special-address-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0orHHXYFyQhUEh1wCnhGNXzFdDQ33TQBanx4UHfpKuZ8Yit8WgNZXYf4CtszVpFcsl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "ஓசூர் மாநில மாநாடு பேரணி / பொதுக்கூட்டம்",
   "date": "12 அக்டோபர் 2025",
   "iso": "2025-10-12",
