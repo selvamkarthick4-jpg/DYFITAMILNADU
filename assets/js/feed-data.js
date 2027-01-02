@@ -8893,11 +8893,121 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (10 அக்டோபர், 11:59)",
+  "date": "10 அக்டோபர் 2025",
+  "iso": "2025-10-10",
+  "img": "assets/images/activities/conferences/2025-10-10-conference-rally-poster-1159-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0MAEAqVFXvuf23LgFq9ePMKHy7XD8kyU1LhvGGXY2Y9mYJhXCDFD9WUNNjQydUZBal/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (10 அக்டோபர், 08:28)",
+  "date": "10 அக்டோபர் 2025",
+  "iso": "2025-10-10",
+  "img": "assets/images/activities/conferences/2025-10-10-conference-rally-poster-0828-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0af3cnDC4UsSBC33vyaAsncQ38P8VSzBeDYyjQTjRmoe1zV9CRt3HDRvwB7RxdJV4l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கள்ளக்குறிச்சியிலிருந்து தியாகி அரசூர் சேட்டு நினைவுக் கொடி பயணம் — 18-வது மாநில மாநாடு, ஓசூர்",
+  "date": "9 அக்டோபர் 2025",
+  "iso": "2025-10-09",
+  "img": "assets/images/activities/conferences/2025-10-09-kallakurichi-arasur-settu-flag-journey-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02yk51su6bno3fTQ6HjXCUPHP3V6TWDByR4GGjcT7PtNPkZkMCQLuAecF4rqGM4BiVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (9 அக்டோபர், 18:07)",
+  "date": "9 அக்டோபர் 2025",
+  "iso": "2025-10-09",
+  "img": "assets/images/activities/conferences/2025-10-09-conference-rally-poster-1807-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02fUd6j443Wx74qvYkoT5MF6E3qJZFGZWshF2cY2Cg941zLzimgRpPJAU1CrYYCfD3l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (9 அக்டோபர், 11:57)",
+  "date": "9 அக்டோபர் 2025",
+  "iso": "2025-10-09",
+  "img": "assets/images/activities/conferences/2025-10-09-conference-rally-poster-1157-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0D5As8GJcRWznLT6JaWPPPevcNRZW9U3k9YEsFhx7jp6J3TJpKRsrbyJdrumB23fMl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (9 அக்டோபர், 08:41)",
+  "date": "9 அக்டோபர் 2025",
+  "iso": "2025-10-09",
+  "img": "assets/images/activities/conferences/2025-10-09-conference-rally-poster-0841-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0QbY32818N3rVNDX6M4TXhKVafHCNwja2Ti4PgMKWVRZ6onrEex8dghEXUPNpvYoDl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "18வது மாநில மாநாடு — கவின் நினைவு சுடர், ஓசூர்",
   "date": "8 அக்டோபர் 2025",
   "iso": "2025-10-08",
   "img": "assets/images/activities/conferences/2025-10-08-18th-state-conference-kavin-memorial-flame-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0WZjMe7EVcnJ3hQa7VwLwSNE4M4goAUZ15MupqNoq5MP2dDJjuptfAjXJL5nRFyLel",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (8 அக்டோபர், 18:46)",
+  "date": "8 அக்டோபர் 2025",
+  "iso": "2025-10-08",
+  "img": "assets/images/activities/conferences/2025-10-08-conference-rally-poster-1846-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0eUXM7Do1DQm9hjWfn2N3wWSneCkh6kbsU36i5zUkVxKg1Mg49qm2TrXkGz82UDoVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "தூத்துக்குடியிலிருந்து சாதி ஆணவப் படுகொலைகளுக்கு எதிராக தூத்துக்குடி கவின் நினைவுச் சுடர் — 18-வது மாநில மாநாடு (14:57)",
+  "date": "8 அக்டோபர் 2025",
+  "iso": "2025-10-08",
+  "img": "assets/images/activities/conferences/2025-10-08-thoothukudi-kavin-memorial-flame-1457-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0WsXsucXxcsJc7ehhNKvKDyABtpNj7eADnLHwAN3tCA2M5GVqxrLE7LFGp1L9XjMkl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (8 அக்டோபர், 13:02)",
+  "date": "8 அக்டோபர் 2025",
+  "iso": "2025-10-08",
+  "img": "assets/images/activities/conferences/2025-10-08-conference-rally-poster-1302-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ERakWZJdZSN48W1g26PieKrR6uKEKco5V7M5ngKMLPJddqh1y5LLpBSZJhhzE6o9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "திருப்பூரிலிருந்து DYFI தியாகிகள் நினைவுச்சுடர் — 18-வது மாநில மாநாடு (11:47)",
+  "date": "8 அக்டோபர் 2025",
+  "iso": "2025-10-08",
+  "img": "assets/images/activities/conferences/2025-10-08-tiruppur-martyrs-flame-1147-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02wct45HkpbBkxzd45mzBH9g5iXmUeQnuci1REXcBiWzisbH9ri2YTFDU8AEeWWCAVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "இன்னும் 4 நாட்கள் — DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம், அக். 12, 13, 14, ஓசூர்",
+  "date": "8 அக்டோபர் 2025",
+  "iso": "2025-10-08",
+  "img": "assets/images/activities/conferences/2025-10-08-conference-4-days-to-go-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02RQVhbHH9yJ5iN8TEePsEhoBGGy5mQToAKV67sx6uSz4ZZJCnFM8XM5ZyC935QCfgl/",
   "page": "activities.html"
  },
  {
@@ -8933,6 +9043,56 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "சமத்துவத் தமிழ்நாடு! சமர் புரியும் வரலாறு!! — DYFI 18-வது தமிழ்நாடு மாநில மாநாட்டு அழைப்பிதழ்",
+  "date": "7 அக்டோபர் 2025",
+  "iso": "2025-10-07",
+  "img": "assets/images/activities/conferences/2025-10-07-samathuva-tamilnadu-invitation-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02EsFG2x2ZtNPGieG5UYkC8v5TDy9vPJAx1VDitYv3nZFsWieYMjCa9541Pay7uGeel/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (7 அக்டோபர், 18:26)",
+  "date": "7 அக்டோபர் 2025",
+  "iso": "2025-10-07",
+  "img": "assets/images/activities/conferences/2025-10-07-conference-rally-poster-1826-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0359Po9MS1HHoucrNhFcomyoXEQfDeZDGg2mVJDkuxCX3KUZriHxGsHPmTXabK7vMtl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "கடலூரிலிருந்து தோழர்கள் குமார், ஆனந்தன் நினைவாக போதைக்கு எதிரான போராட்டச் சுடர் — 18-வது மாநில மாநாடு (15:27)",
+  "date": "7 அக்டோபர் 2025",
+  "iso": "2025-10-07",
+  "img": "assets/images/activities/conferences/2025-10-07-cuddalore-anti-drug-flame-1527-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0211TebKBK5vftL5h98omDATnj7tnNT13c42uUbYpks2WPoGdiCxURtvTFt28ux4ywl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (7 அக்டோபர், 14:45)",
+  "date": "7 அக்டோபர் 2025",
+  "iso": "2025-10-07",
+  "img": "assets/images/activities/conferences/2025-10-07-conference-rally-poster-1445-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02j3FMZGNY9qeCigUWDHHSHddqGePaMPZPsfi2SdQ8DnBJSZBwr1zK8cYSmhAhGPA7l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (7 அக்டோபர், 11:43)",
+  "date": "7 அக்டோபர் 2025",
+  "iso": "2025-10-07",
+  "img": "assets/images/activities/conferences/2025-10-07-conference-rally-poster-1143-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0ZNZj9E6sB2ffYpPU4wE4ADCT5KsS8Boej5E1uWbv4bGzBzXGtFLZxANxtUzksaT6l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "18வது மாநில மாநாடு — பேரணி, பொதுக்கூட்டம், அக் 12, 13, 14 ஓசூர்",
   "date": "6 அக்டோபர் 2025",
   "iso": "2025-10-06",
@@ -8943,11 +9103,175 @@ window.DYFI_FEED=[
  {
   "cat": "conferences",
   "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (6 அக்டோபர், 20:34)",
+  "date": "6 அக்டோபர் 2025",
+  "iso": "2025-10-06",
+  "img": "assets/images/activities/conferences/2025-10-06-conference-rally-poster-2034-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02XCRf6gqudotdsPpZzPt7SQL7mYJgAjFP3GCFWyvsMwP6Sxwapmgi1qXzWfreEzPNl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "பாலியல் ஒடுக்குமுறைக்கு எதிரான பாலின சமத்துவச்சுடர் — DYFI 18-வது மாநில மாநாடு, ஓசூர்",
+  "date": "6 அக்டோபர் 2025",
+  "iso": "2025-10-06",
+  "img": "assets/images/activities/conferences/2025-10-06-gender-equality-flame-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02ehQiouxFL9o5zpjgXiUd54MBsx6jWFJzFvucE9f5r5UzYGqc5VDiGgvTkXYPS2Drl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (6 அக்டோபர், 15:52)",
+  "date": "6 அக்டோபர் 2025",
+  "iso": "2025-10-06",
+  "img": "assets/images/activities/conferences/2025-10-06-conference-rally-poster-1552-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid03VWXR6DJspQb3LACDmKxvaaGbqSUZMVeDxdb9RVySNtB1kXi3AQR6fFGrjz613Yul/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (6 அக்டோபர், 11:42)",
+  "date": "6 அக்டோபர் 2025",
+  "iso": "2025-10-06",
+  "img": "assets/images/activities/conferences/2025-10-06-conference-rally-poster-1142-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0gYexCA16RTMf9e3J9RoqUCdTNKisguoNdwg7tVupgtN6N7pJFnNExJKR5TxrViQAl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (6 அக்டோபர், 07:55)",
+  "date": "6 அக்டோபர் 2025",
+  "iso": "2025-10-06",
+  "img": "assets/images/activities/conferences/2025-10-06-conference-rally-poster-0755-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0i1BdvFokpTa6wyVpdKuoMteEf1YLEXFYHs1mBNW6JEMfEEWWDHnKLms7j5MsDX3kl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
   "title": "18வது மாநில மாநாட்டை முன்னிட்டு வடசென்னையில் கட்டணமில்லா மருத்துவ முகாம் — மனிதநேய விழா",
   "date": "5 அக்டோபர் 2025",
   "iso": "2025-10-05",
   "img": "assets/images/activities/conferences/2025-10-05-north-chennai-pre-conference-medical-camp-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid0qmg2p5tb9aiqGNSZaZw2gCy4cMathx7mCvewHz4FqFnWLtiVAff32u7xdSrQ2hqDl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (5 அக்டோபர், 18:42)",
+  "date": "5 அக்டோபர் 2025",
+  "iso": "2025-10-05",
+  "img": "assets/images/activities/conferences/2025-10-05-conference-rally-poster-1842-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Jjthu5A5P2FK86sDUXjPMKey3zxC2F5TwDcfhPYfGpSihTzbexjWQU6i2Q6AugRfl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (5 அக்டோபர், 14:27)",
+  "date": "5 அக்டோபர் 2025",
+  "iso": "2025-10-05",
+  "img": "assets/images/activities/conferences/2025-10-05-conference-rally-poster-1427-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0EyuhrXxyx6SPdWnS7Rt6xcMjaf896nJjSwqLdP2NJkf6p65JCRi3sp7rknwHQhU9l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "service",
+  "label": "சேவைப் பணிகள்",
+  "title": "வடசென்னையில் மனிதநேய விழா — முத்தமிழ் நகர் கிளை, பெரம்பூர் பகுதி குழு சார்பாக கட்டணமில்லா மருத்துவ முகாம்",
+  "date": "5 அக்டோபர் 2025",
+  "iso": "2025-10-05",
+  "img": "assets/images/activities/service/2025-10-05-north-chennai-free-medical-camp-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02uSxjhcYgBGfNAE439SVwTcHzdAL4LzB53FRLM4mXERpn3s6xGEJQhqBuMoouVXFHl/",
+  "page": "activities.html",
+  "sub": "medical",
+  "subLabel": "மருத்துவப் பணியில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (5 அக்டோபர், 08:41)",
+  "date": "5 அக்டோபர் 2025",
+  "iso": "2025-10-05",
+  "img": "assets/images/activities/conferences/2025-10-05-conference-rally-poster-0841-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0owQy5q6HCg9fuJbxwq81iCvWdH8STf9bpkSkXsZRLFCzpL49aRaodjxo5is1PQmAl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு, பேரணி, பொதுக்கூட்டம் — அக். 12, 13, 14, ஓசூர் (4 அக்டோபர், 11:29)",
+  "date": "4 அக்டோபர் 2025",
+  "iso": "2025-10-04",
+  "img": "assets/images/activities/conferences/2025-10-04-conference-rally-poster-1129-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0kuhHayN1Hxr8xSLyWAFmmxCvdRy8fS9C9qoTF1YQksSq6PNJ724iBxfjeupoNJr3l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI 18-வது மாநில மாநாடு — அக். 12, 13, 14, ஓசூர் (4 அக்டோபர், 09:53)",
+  "date": "4 அக்டோபர் 2025",
+  "iso": "2025-10-04",
+  "img": "assets/images/activities/conferences/2025-10-04-conference-poster-0953-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0gzKTiYj2kPHM9RJ5N3VLGcRuAjV4LUSH3zhrUgnVNU4G26WyEENHcA9caB3ZCJCMl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "கொடுங்கையூர் குப்பை மேட்டை அகற்றக் கோரி DYFI இசை விழா — கறுப்பர் நகரத்தின் கனவுகளும் கவலைகளும்",
+  "date": "3 அக்டோபர் 2025",
+  "iso": "2025-10-03",
+  "img": "assets/images/activities/culture/2025-10-03-kodungaiyur-musical-festival-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0hJ7xYpPPuscxt7b8vAQ2N1yT4paK3Nq7QD3GansxfJCPU9MzpiRuWu1qHWQq9VBJl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "18-வது தமிழ்நாடு மாநில மாநாடு — அக். 12, 13, 14, ஓசூர் (3 அக்டோபர், 07:09)",
+  "date": "3 அக்டோபர் 2025",
+  "iso": "2025-10-03",
+  "img": "assets/images/activities/conferences/2025-10-03-conference-poster-0709-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0XCD3oWEXDHdBvaEgzfg7eCZQ5BDUaS4RpMNMRS9aESh8P4nVSgbgj2RXB9Lzrw3bl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "பாலக்கோடு பேருந்து நிலையத்தில் 18-வது மாநில மாநாடு மற்றும் பகத்சிங் பிறந்த தினத்தை முன்னிட்டு திறந்தவெளி கருத்தரங்கம், கலைநிகழ்ச்சிகள்",
+  "date": "2 அக்டோபர் 2025",
+  "iso": "2025-10-02",
+  "img": "assets/images/activities/conferences/2025-10-02-palacode-open-seminar-bhagat-singh-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid028GTwJbgVxBWXbeooNfJMeP6qgGrWr7pGXaAgTTU9y9sN8Jt3PeCfJzF3z2szLg2vl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "DYFI, AIDWA, AILU போராட்டத்திற்கு வெற்றி — பாலியல் வழக்கில் கைதுசெய்யப்பட்ட காவல்துறை குற்றவாளிகள் டிஸ்மிஸ் செய்யப்பட்டனர், திருவண்ணாமலை",
+  "date": "2 அக்டோபர் 2025",
+  "iso": "2025-10-02",
+  "img": "assets/images/activities/protests/2025-10-02-tiruvannamalai-police-dismissal-victory-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid032AQUDZa6avg6kaeBdwCQifRw6vGCkeksKTt1gnEVykazftvVhX2mCGVWZPJsC7rrl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "தகர்த்தெறிவோம் மதவாதத்தை! உயர்த்திப் பிடிப்போம் மதச்சார்பின்மையை! — அக். 2, மகாத்மா காந்தி பிறந்த தினம்",
+  "date": "2 அக்டோபர் 2025",
+  "iso": "2025-10-02",
+  "img": "assets/images/activities/memorial/2025-10-02-gandhi-birthday-secularism-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0mhEcnFSvasfz7et7hQobY91YBB9sZ1FWRpc7d7FqgmB7GNvdhbGo6tctgeybsLDfl/",
   "page": "activities.html"
  },
  {
