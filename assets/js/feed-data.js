@@ -10205,6 +10205,26 @@ window.DYFI_FEED=[
   "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "18 வயதில் பிரிட்டிஷ் ஏகாதிபத்தியத்தை எதிர்த்துத் தூக்குக் கயிற்றை முத்தமிட்ட மாவீரன் குதிராம் போஸ் நினைவு தினம் — ஆகஸ்ட் 11, 1908",
+  "date": "11 ஆகஸ்ட் 2025",
+  "iso": "2025-08-11",
+  "img": "assets/images/activities/memorial/2025-08-11-khudiram-bose-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02id1AaGpa4AuVnDaHzvFsgRp7C1YEbPmdCNrbo4xKT5UK3oHyxD1e2YGpUXNYZUoQl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI தென்சென்னை மாவட்ட 19வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள் தேர்வு",
+  "date": "11 ஆகஸ்ட் 2025",
+  "iso": "2025-08-11",
+  "img": "assets/images/activities/conferences/2025-08-11-south-chennai-19th-district-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02yBdmBhwY4i3o9G5HprcNTzEtJ7eq4yEzmotkYJapJFQmeW2cueuDZtnxmeQXMMKwl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "கரூர் மாவட்ட 13வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
@@ -10245,6 +10265,16 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "culture",
+  "label": "கலாச்சாரம் / விளையாட்டு",
+  "title": "சாதி ஆணவப் படுகொலைகளுக்கு எதிராகக் கலைக்குரல் எழுப்பிய கோபி, சுதாகர் இருவருக்கும் வாழ்த்துகள்",
+  "date": "6 ஆகஸ்ட் 2025",
+  "iso": "2025-08-06",
+  "img": "assets/images/activities/culture/2025-08-06-gopi-sudhakaran-art-voice-honour-killing-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02XK63T3tAGPHkunK5bUGcG5j45Mbt9jmrneLNFbXaHsReV3TXaHxyViJZyhT1PUoVl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "மத்திய சென்னை மாவட்ட 20வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள்",
@@ -10252,6 +10282,16 @@ window.DYFI_FEED=[
   "iso": "2025-08-04",
   "img": "assets/images/activities/conferences/2025-08-04-central-chennai-district-20th-conference-01.webp",
   "fb": "https://www.facebook.com/DyfiTamilNadu/posts/pfbid02mmVYNThmgSop7zki1FKcGPRuiAKjMc8C1hifGVPrUw7EDidmJ9JHPEDHMiMbdGgnl",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "நாகப்பட்டினம் மாவட்ட 19வது மாவட்ட மாநாடு — ஒருங்கிணைப்புக் குழு தேர்வு",
+  "date": "4 ஆகஸ்ட் 2025",
+  "iso": "2025-08-04",
+  "img": "assets/images/activities/conferences/2025-08-04-nagapattinam-19th-district-conference-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Lp8eND7wWyqkAeSSzRsDpSmYzjGY75Grfx2cKYo9zu8zCvJ4tVtjp7J3hD2WjwYel/",
   "page": "activities.html"
  },
  {
@@ -10287,6 +10327,72 @@ window.DYFI_FEED=[
   "page": "activities.html"
  },
  {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "தர்மபுரி மாவட்ட 16வது மாவட்ட மாநாடு — புதிய நிர்வாகிகள் தேர்வு",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/conferences/2025-08-02-dharmapuri-16th-district-conference-office-bearers-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02YexKPZ1UCJy2anBPXDAJ4pRyeQQpQjSEAn92Evd35hKixyRPVz1jh8ePc4svnxEQl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "சாதியின் பெயரால் நிகழ்த்தப்படும் ஆணவக் கொலைகளுக்கு எதிராகச் சாதியவாதிகளை ஒடுக்கும் நடவடிக்கையை அரசுகள் செய்ய வேண்டும் (காணொளி)",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/protests/2025-08-02-honour-killing-governments-must-act-video-01.webp",
+  "fb": "https://facebook.com/DyfiTamilNadu/videos/1918275088968242/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தூத்துக்குடி தலித் இளைஞர் கவின் சாதி ஆணவப் படுகொலையைக் கண்டித்தும், தனிச்சட்டம் இயற்ற வலியுறுத்தியும் கண்டன ஆர்ப்பாட்டம் — தென்சென்னை, மாநிலத் தலைவர் எஸ்.கார்த்தி உரை",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/protests/2025-08-02-kavin-protest-south-chennai-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0YgbPbpEFYpz5cmMi8BaoJrrDrfGyxNCgeqfoYUN2jFeGyzPDhMmPVY2CXdzKGf9rl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தூத்துக்குடி தலித் இளைஞர் கவின் சாதி ஆணவப் படுகொலையைக் கண்டித்தும், தனிச்சட்டம் இயற்ற வலியுறுத்தியும் கண்டன ஆர்ப்பாட்டம் — வடசென்னை மாதவரம், மாநிலச் செயலாளர் A.V.சிங்காரவேலன் உரை",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/protests/2025-08-02-kavin-protest-north-chennai-madhavaram-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0495TfaCgPy6k5T6PTrqa24eZFT1FQGbWnFfB1G8NvXgwem89LKkCnScPwr5hvQmAl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI திருப்பூர் 20வது மாவட்ட மாநாடு — பிரதிநிதிகள் மாநாடு, புதிய நிர்வாகிகள் தேர்வு",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/conferences/2025-08-02-tiruppur-20th-district-conference-delegates-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02xo8wmC74fGbYvFmh7Bn1LT9PWTDn5iEgyroYtpeBdJ3XA31BrGJpUeWkyhZDePuDl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI திருப்பூர் 20வது மாவட்ட மாநாடு — ஜூலை 27, 28 பொதுக்கூட்ட நிகழ்வுகள்",
+  "date": "2 ஆகஸ்ட் 2025",
+  "iso": "2025-08-02",
+  "img": "assets/images/activities/conferences/2025-08-02-tiruppur-20th-district-conference-public-meeting-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02TW9z3446B8ABkPLAMw6xN86GyjmCAvVNQ87UAEwoPwcAk2nPjucbpCwhprziwU5Nl/",
+  "page": "activities.html"
+ },
+ {
   "cat": "protests",
   "label": "போராட்டங்கள்",
   "title": "தமிழகம் முழுவதும் — மீண்டும் மீண்டும் அரங்கேறும் சாதி ஆணவப் படுகொலைகளைத் தடுக்க தனிச்சட்டம் இயற்ற வலியுறுத்தி கண்டன ஆர்ப்பாட்டம்",
@@ -10297,6 +10403,60 @@ window.DYFI_FEED=[
   "page": "activities.html",
   "sub": "state",
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கல்வியாளர், முற்போக்குச் சிந்தனையாளர் தோழர் வசந்திதேவி மறைவிற்கு DYFI அஞ்சலி",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/memorial/2025-08-01-vasanthidevi-tribute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02XV2THVZekMccKFWN6BHZUJKhYx3yF6jYJGFnjmDEtmk8QFWGxNLmnapEv3gznJcyl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "அஞ்சலி — தோழர் வசந்திதேவி",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/memorial/2025-08-01-tribute-vasanthidevi-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02TPbxW8QiK8VP4PVJVt295b3uSrMPCSmBXwHeZXJF1Qj9nxEcYWFRah5eiFz8qSAPl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தூத்துக்குடி தலித் இளைஞர் கவின் சாதி ஆணவப் படுகொலையைக் கண்டித்தும், தனிச்சட்டம் இயற்ற வலியுறுத்தியும் கண்டன ஆர்ப்பாட்டம் — திண்டுக்கல் மாநகர்",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/protests/2025-08-01-kavin-protest-dindigul-city-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid023rodbPVCUhZ7qHG2mtHURjx263zHFviJBeMDNMhtdom7qicD7taeyaYErUaau2ktl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தூத்துக்குடி தலித் இளைஞர் கவின் சாதி ஆணவப் படுகொலையைக் கண்டித்தும், தனிச்சட்டம் இயற்ற வலியுறுத்தியும் கண்டன ஆர்ப்பாட்டம் — திருக்கடையூர், மயிலாடுதுறை",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/protests/2025-08-01-kavin-protest-thirukkadaiyur-mayiladuthurai-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02yAsRWHf7ZiZwt3BUyeMY3pq1edPJrMfWt9u9i1GAUZtyX2E77RPsXPHXpWKZxdSkl/",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "சுதந்திரப் போராட்ட வீரர் தோழர் சுர்ஜித் நினைவு தினம் — ஆகஸ்ட் 1 (1916–2008)",
+  "date": "1 ஆகஸ்ட் 2025",
+  "iso": "2025-08-01",
+  "img": "assets/images/activities/memorial/2025-08-01-surjit-memorial-day-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02UXg7fWPG8uADuZurgM36tLK5noZ35uBqYo48oUs7zFkUnmG96o2pyVk5xsrG85c5l/",
+  "page": "activities.html"
  },
  {
   "cat": "protests",
@@ -10311,6 +10471,18 @@ window.DYFI_FEED=[
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
  },
  {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தாம்பரம் தேவநேசன்நகர் கிளைத் தலைவர் தோழர் மணிதாமஸ் மீதான தாக்குதலைக் கண்டித்து வடசென்னை, தென்சென்னை DYFI கண்டன ஆர்ப்பாட்டம்",
+  "date": "30 ஜூலை 2025",
+  "iso": "2025-07-30",
+  "img": "assets/images/activities/protests/2025-07-30-manithomas-attack-condemnation-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0TPPKmiAE3giabpVnuTAGiKkM7fs9LzgC4CEXNC4FHc1jTWsceCYi5QfzgAu1Xem1l/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
   "cat": "conferences",
   "label": "மாநாடுகள்",
   "title": "திருப்பூர் மாவட்ட 20வது மாநாடு — புதிய நிர்வாகிகள்",
@@ -10323,11 +10495,125 @@ window.DYFI_FEED=[
  {
   "cat": "protests",
   "label": "போராட்டங்கள்",
+  "title": "தமிழ்நாட்டிற்கு இத்தனை முறை வரும் பிரதமர் மோடி ஏன் கீழடியைப் பார்க்கவில்லை? வஞ்சக அரசியலின் கயமையை உடைத்தெறிவோம் (காணொளி)",
+  "date": "29 ஜூலை 2025",
+  "iso": "2025-07-29",
+  "img": "assets/images/activities/protests/2025-07-29-keeladi-modi-why-not-visited-reel-01.webp",
+  "fb": "https://facebook.com/reel/767565192448758/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கீழடியைப் பாதுகாப்போம் — கீழடி ஆய்வறிக்கையை ஒன்றிய அரசு உடனடியாக வெளியிட வலியுறுத்தி மாநிலம் முழுவதும் DYFI போராட்டம்",
+  "date": "29 ஜூலை 2025",
+  "iso": "2025-07-29",
+  "img": "assets/images/activities/protests/2025-07-29-protect-keeladi-statewide-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02srMM5kXnvXAAsCv674w7gPSqAg2LXPmvEp8FDAUffcCDfmb3tc4n3XDqPgkzQJnul/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "தரங்கம்பாடி ஒன்றியம் திருக்கடையூர்–சீதைசிந்தாமணி குண்டும் குழியுமான சாலையைச் சீரமைக்கக் கோரி DYFI புதுமையான போராட்டம் (பகிர்ந்த பதிவு)",
+  "date": "28 ஜூலை 2025",
+  "iso": "2025-07-28",
+  "img": "assets/images/activities/protests/2025-07-28-tharangambadi-road-repair-protest-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02wYBgcaJWfpx5Gt6ScgGoLVT2m8rAabe1xU6KgajEKFNtUNNLZchWVxcgW6BQQRjWl/",
+  "page": "activities.html",
+  "sub": "local",
+  "subLabel": "உள்ளூர் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கண்முன் நிற்கும் காலப்பெட்டகம் கீழடியைப் பாதுகாப்போம் — ஜூலை 29 ஒன்றிய அரசு அலுவலகங்கள் முற்றுகைப் போராட்ட அழைப்பு",
+  "date": "27 ஜூலை 2025",
+  "iso": "2025-07-27",
+  "img": "assets/images/activities/protests/2025-07-27-keeladi-report-siege-call-july29-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02Uz71jnfpe6HuxYt9UgtgtXqZYZv69JJc7T8qxswPFMgCTv8JTUkcVrXKF8oxbGmXl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI தமிழ்நாடு பக்கச் சுயவிவரப் படம் — 27 ஜூலை 2025",
+  "date": "27 ஜூலை 2025",
+  "iso": "2025-07-27",
+  "img": "assets/images/activities/conferences/2025-07-27-page-profile-photo-01.webp",
+  "fb": "https://facebook.com/photo.php?fbid=1164522835708783&set=a.356289199865488&type=3",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "கீழடி அகழாய்வு அறிக்கையைத் திருத்தமின்றி உடனடியாக வெளியிடு — ஜூலை 29 முற்றுகைப் போராட்டச் சுவரொட்டி",
+  "date": "27 ஜூலை 2025",
+  "iso": "2025-07-27",
+  "img": "assets/images/activities/protests/2025-07-27-keeladi-report-siege-poster-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02vZHaAz5vzEHxz3eifmm621bBu2LjRPef4MS2BDFqKfT9BaBSKxq7gAbQFh1RVZmCl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
   "title": "செங்கம் கண்டன ஆர்ப்பாட்டம் (தலித் இளைஞர் தாக்குதல்)",
   "date": "25 ஜூலை 2025",
   "iso": "2025-07-25",
   "img": "assets/images/activities/protests/2025-07-25-chengam-condemnation-protest-01.webp",
   "fb": "https://www.facebook.com/story.php?story_fbid=1163170869177313&id=100064532328725",
+  "page": "activities.html",
+  "sub": "state",
+  "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "வளமும் வரலாறும் என்றும் தமிழே — கீழடி அறிக்கையை வெளியிடக் கோரி ஜூலை 29 முற்றுகைப் போராட்ட அறிவிப்பு",
+  "date": "23 ஜூலை 2025",
+  "iso": "2025-07-23",
+  "img": "assets/images/activities/protests/2025-07-23-keeladi-report-siege-announcement-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid033jNpf9dG5Sajgz9RYgD8k4qLBpSmjAoyEaxnRy374t5sg3u6JQ75vJpEyyL2AyCxl/",
+  "page": "activities.html",
+  "sub": "national",
+  "subLabel": "தேசிய அரசியல் பிரச்சனைகளில் DYFI"
+ },
+ {
+  "cat": "memorial",
+  "label": "நினைவு / அஞ்சலி",
+  "title": "கேரள முன்னாள் முதல்வர் தோழர் V.S.அச்சுதானந்தன் மறைவு — செவ்வணக்கம்",
+  "date": "21 ஜூலை 2025",
+  "iso": "2025-07-21",
+  "img": "assets/images/activities/memorial/2025-07-21-vs-achuthanandan-tribute-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid02a2EwJgwrC1VLNNWbsQz8S5LqzJLZfz6nQratCw2cikr2kxyhNq4knki44g79e6q4l/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "conferences",
+  "label": "மாநாடுகள்",
+  "title": "DYFI அனைத்திந்திய மாநாடு — 19 ஜூலை 2025, HKS சுர்ஜித் பவன், புது தில்லி",
+  "date": "19 ஜூலை 2025",
+  "iso": "2025-07-19",
+  "img": "assets/images/activities/conferences/2025-07-19-dyfi-all-india-convention-new-delhi-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0zbYTkvtfmifh6ZzsWjkoh3dDAZeyh62qZzQsQTEjGzdjoBrVfXjaQVXmyzE5HadVl/",
+  "page": "activities.html"
+ },
+ {
+  "cat": "protests",
+  "label": "போராட்டங்கள்",
+  "title": "திருப்புவனம் காவல்நிலையத்தில் சித்ரவதை செய்து கொலை செய்யப்பட்ட இளைஞர் அஜித்திற்கு நீதி கேட்டுப் பாலகோட்டில் கண்டன ஆர்ப்பாட்டம்",
+  "date": "16 ஜூலை 2025",
+  "iso": "2025-07-16",
+  "img": "assets/images/activities/protests/2025-07-16-ajith-justice-protest-palacode-01.webp",
+  "fb": "https://facebook.com/100064532328725/posts/pfbid0jQ34Mtw1m9TVKvSvyULkkFAzfUQZEAP9rimQgPx61qnP1p43BuhAdFMWZAg4vVrl/",
   "page": "activities.html",
   "sub": "state",
   "subLabel": "மாநில அரசியல் பிரச்சனைகளில் DYFI"
